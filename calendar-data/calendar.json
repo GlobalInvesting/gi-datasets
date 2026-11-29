@@ -1,53 +1,33 @@
 {
-  "lastUpdate": "2026-11-28T22:06:44Z",
-  "generatedAt": "2026-11-28T22:06:44Z",
+  "lastUpdate": "2026-11-29T01:30:10Z",
+  "generatedAt": "2026-11-29T01:30:10Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
   "source": "Calendar feed",
   "errorMessage": null,
   "fetchErrors": [],
-  "rangeFrom": "2025-11-28",
-  "rangeTo": "2026-12-12",
-  "totalEvents": 8050,
+  "rangeFrom": "2025-11-30",
+  "rangeTo": "2026-12-13",
+  "totalEvents": 8037,
   "currencyCounts": {
-    "JPY": 628,
-    "EUR": 2423,
-    "CHF": 183,
-    "CAD": 444,
+    "JPY": 637,
     "AUD": 448,
+    "CHF": 181,
+    "EUR": 2403,
     "GBP": 702,
     "USD": 2558,
-    "NZD": 201,
+    "CAD": 441,
+    "NZD": 204,
     "SEK": 264,
     "NOK": 199
   },
   "impactCounts": {
-    "medium": 3169,
-    "high": 1653,
-    "low": 3228
+    "medium": 3167,
+    "high": 1634,
+    "low": 3236
   },
   "surpriseStats": {
-    "JPY/retail sales mom": {
-      "n": 5,
-      "mean": -0.24,
-      "std": 1.932097
-    },
-    "JPY/retail sales yoy": {
-      "n": 5,
-      "mean": 0.16,
-      "std": 1.30499
-    },
-    "JPY/industrial production mom": {
-      "n": 4,
-      "mean": -0.45,
-      "std": 0.858293
-    },
-    "JPY/industrial production yoy": {
-      "n": 3,
-      "mean": 1.333333,
-      "std": 1.41892
-    },
     "NZD/anz business confidence": {
       "n": 3,
       "mean": 5.466667,
@@ -1677,6 +1657,16 @@
       "n": 3,
       "mean": 1.833333,
       "std": 3.426855
+    },
+    "JPY/industrial production mom": {
+      "n": 2,
+      "mean": -0.75,
+      "std": 0.636396
+    },
+    "JPY/industrial production yoy": {
+      "n": 2,
+      "mean": 1.2,
+      "std": 1.979899
     },
     "JPY/capacity utilization rate": {
       "n": 2,
@@ -3433,6 +3423,16 @@
       "mean": 15.166667,
       "std": 17.92382
     },
+    "JPY/retail sales mom": {
+      "n": 3,
+      "mean": -1.166667,
+      "std": 0.907377
+    },
+    "JPY/retail sales yoy": {
+      "n": 3,
+      "mean": -0.2,
+      "std": 1.68226
+    },
     "JPY/industrial production mom prel": {
       "n": 2,
       "mean": -0.45,
@@ -4160,318 +4160,6 @@
     }
   },
   "events": [
-    {
-      "currency": "JPY",
-      "event": "Housing Starts YoY",
-      "dateISO": "2025-11-28",
-      "actual": "3.2%",
-      "forecast": "-5.2",
-      "previous": "-7.3",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "05:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Retail Sales YoY",
-      "dateISO": "2025-11-28",
-      "actual": "0.9%",
-      "forecast": "0.6",
-      "previous": "0.8",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Retail Sales MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.3%",
-      "forecast": "0.2",
-      "previous": "0.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Inflation Rate YoY",
-      "dateISO": "2025-11-28",
-      "actual": "0.9%",
-      "forecast": "1.0",
-      "previous": "0.9",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "07:45"
-    },
-    {
-      "currency": "EUR",
-      "event": "Inflation Rate MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.1%",
-      "forecast": "0.0",
-      "previous": "0.1",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "07:45"
-    },
-    {
-      "currency": "CHF",
-      "event": "GDP Growth Rate YoY",
-      "dateISO": "2025-11-28",
-      "actual": "0.8%",
-      "forecast": "0.8",
-      "previous": "1.5",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "08:00"
-    },
-    {
-      "currency": "CHF",
-      "event": "KOF Leading Indicators",
-      "dateISO": "2025-11-28",
-      "actual": "101.7",
-      "forecast": "101.5",
-      "previous": "101.5",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "08:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Unemployment Rate",
-      "dateISO": "2025-11-28",
-      "actual": "6.3%",
-      "forecast": "6.3",
-      "previous": "6.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "08:55"
-    },
-    {
-      "currency": "EUR",
-      "event": "Unemployed Persons",
-      "dateISO": "2025-11-28",
-      "actual": "2.973M",
-      "forecast": "2.985",
-      "previous": "2.973",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "08:55"
-    },
-    {
-      "currency": "EUR",
-      "event": "Unemployment Change",
-      "dateISO": "2025-11-28",
-      "actual": "1K",
-      "forecast": "5.0",
-      "previous": "-2.0",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "08:55"
-    },
-    {
-      "currency": "EUR",
-      "event": "Saxony CPI MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.2%",
-      "forecast": "",
-      "previous": "0.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Saxony CPI YoY",
-      "dateISO": "2025-11-28",
-      "actual": "2.2%",
-      "forecast": "",
-      "previous": "2.1",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Baden Wuerttemberg CPI YoY",
-      "dateISO": "2025-11-28",
-      "actual": "2.3%",
-      "forecast": "",
-      "previous": "2.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Baden Wuerttemberg CPI MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.3%",
-      "forecast": "",
-      "previous": "0.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Brandenburg CPI YoY",
-      "dateISO": "2025-11-28",
-      "actual": "2.6%",
-      "forecast": "",
-      "previous": "2.6",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Brandenburg CPI MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.2%",
-      "forecast": "",
-      "previous": "0.4",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Bavaria CPI YoY",
-      "dateISO": "2025-11-28",
-      "actual": "2.2%",
-      "forecast": "",
-      "previous": "2.2",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Bavaria CPI MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.2%",
-      "forecast": "",
-      "previous": "0.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Hesse CPI YoY",
-      "dateISO": "2025-11-28",
-      "actual": "2.5%",
-      "forecast": "",
-      "previous": "2.4",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Hesse CPI MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.2%",
-      "forecast": "",
-      "previous": "0.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "North Rhine Westphalia CPI YoY",
-      "dateISO": "2025-11-28",
-      "actual": "2.3%",
-      "forecast": "",
-      "previous": "2.3",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "North Rhine Westphalia CPI MoM",
-      "dateISO": "2025-11-28",
-      "actual": "-0.3%",
-      "forecast": "",
-      "previous": "0.4",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "09:00"
-    },
-    {
-      "currency": "EUR",
-      "event": "Unemployment Benefit Claims",
-      "dateISO": "2025-11-28",
-      "actual": "68.8K",
-      "forecast": "25.1",
-      "previous": "60.2",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "11:00"
-    },
-    {
-      "currency": "CAD",
-      "event": "GDP Growth Rate QoQ",
-      "dateISO": "2025-11-28",
-      "actual": "0.6%",
-      "forecast": "0.3",
-      "previous": "-0.5",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "13:30"
-    },
-    {
-      "currency": "CAD",
-      "event": "GDP Growth Rate Annualized",
-      "dateISO": "2025-11-28",
-      "actual": "2.6%",
-      "forecast": "0.5",
-      "previous": "-1.8",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "13:30"
-    },
-    {
-      "currency": "CAD",
-      "event": "GDP MoM",
-      "dateISO": "2025-11-28",
-      "actual": "0.2%",
-      "forecast": "0.2",
-      "previous": "-0.3",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "13:30"
-    },
     {
       "currency": "JPY",
       "event": "Capital Spending YoY",
@@ -106800,7 +106488,7 @@
       "event": "Finland Balance of Trade",
       "impact": "low",
       "actual": null,
-      "forecast": null,
+      "forecast": "-0.9B",
       "previous": "-1.19B"
     },
     {
@@ -107807,6 +107495,175 @@
       "actual": null,
       "forecast": null,
       "previous": null
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "21:30",
+      "country": "NZD",
+      "currency": "NZD",
+      "flag": "🇳🇿",
+      "event": "New Zealand BusinessNZ Services Index",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "51.7"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "21:45",
+      "country": "NZD",
+      "currency": "NZD",
+      "flag": "🇳🇿",
+      "event": "New Zealand Electronic Card Retail Sales m/m",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "1.4%",
+      "previous": "-0.7%"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "21:45",
+      "country": "NZD",
+      "currency": "NZD",
+      "flag": "🇳🇿",
+      "event": "New Zealand Electronic Card Retail Sales y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "1.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Large All Industry Capex",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "13.4%",
+      "previous": "11.3%"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Large Manufacturing Outlook",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "22",
+      "previous": "21"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Large Manufacturing Index",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "24",
+      "previous": "24"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Large Non-Manufacturing Outlook",
+      "impact": "low",
+      "actual": null,
+      "forecast": "29",
+      "previous": "30"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Large Non-Manufacturing Index",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "36",
+      "previous": "35"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Small All Industry Capex",
+      "impact": "low",
+      "actual": null,
+      "forecast": "0.2%",
+      "previous": "-4.7%"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Small Manufacturing Outlook",
+      "impact": "low",
+      "actual": null,
+      "forecast": "10",
+      "previous": "12"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Small Manufacturing Index",
+      "impact": "low",
+      "actual": null,
+      "forecast": "11",
+      "previous": "14"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Small Non-Manufacturing Outlook",
+      "impact": "low",
+      "actual": null,
+      "forecast": "9",
+      "previous": "10"
+    },
+    {
+      "date": "13 Dec",
+      "dateISO": "2026-12-13",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Tankan Small Non-Manufacturing Index",
+      "impact": "low",
+      "actual": null,
+      "forecast": "15",
+      "previous": "15"
     }
   ]
 }
