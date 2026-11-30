@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-11-30T08:03:16Z",
+  "generated_at": "2026-11-30T22:07:04Z",
   "signals": [
     {
-      "time": "08:01",
-      "priority": "warning",
-      "title": "USD/SEK — G10 Bilateral Theme + BEER Misvaluation",
-      "text": "USD is the top G10 performer over 1W with a +0.415% average gain across 9 pairs, while SEK is the laggard at −0.543% across 2 pairs, generating a 0.958% bilateral spread. USD/SEK trades at 10.262, maintaining an uptrend above its SMA20/50/200 cluster (SMA20 at 10.039). Fed policy rate at 4.00% vs Riksbank at 1.75% delivers a +225bp nominal rate advantage to USD, driving systematic divergence. The pair is rich vs fair value at z=+2.23σ, trading above its BEER model estimate of 10.0147, while SEK ESI sits at +17.2, signaling strong data beats. Trade bias: Bullish USD/SEK; broad dollar strength supports momentum despite structural overvaluation. Catalyst: Fed rate decision 9 Dec — hold expected. Risk: Riksbank Financial Stability Report today signals aggressive policy response to SEK weakness.",
+      "time": "22:00",
+      "priority": "critical",
+      "title": "USD/SEK — G10 Bilateral Theme + Monetary Divergence",
+      "text": "USD/SEK trades at 10.296, extending its structural uptrend above the SMA20/50/200 cluster (10.064/9.990/9.575) after closing above its prior 10-day high. G10 scorecard data confirms USD as the week's strongest currency at +0.583% (n=9) against SEK as the weakest at -0.457% (n=2), generating a 1.040% bilateral spread. The divergence is anchored by monetary policy: Fed stands at 4.00% (ON HOLD) while the Riksbank holds SEK at 1.75% (ON HOLD) with a dovish cut bias, creating a +225bp nominal policy rate differential favoring the dollar. Option markets reflect stretched pricing with USD/SEK at z=+2.23σ rich relative to BEER model fair value (10.0147), while retail positioning sits at an extreme 95% short. Trade bias: Bullish USD/SEK, driven by macro yield momentum despite overextended fair-value metrics. Catalyst: US ISM Manufacturing PMI and JOLTS Job Openings on 1 December. Risk: Riksbank hawkish pivot or US labor data miss compressing the 1.040% G10 bilateral spread.",
       "evidence": [
-        "USD 1W avg: +0.415% (n=9)",
-        "SEK 1W avg: -0.543% (n=2)",
-        "G10 spread: 0.958%"
+        "USD 1W avg: +0.583% (n=9)",
+        "SEK 1W avg: -0.457% (n=2)",
+        "G10 spread: 1.040%",
+        "Fed 4.00% vs SEK 1.75% — +225bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -19,42 +20,73 @@
       }
     },
     {
-      "time": "07:58",
+      "time": "21:56",
       "priority": "warning",
-      "title": "USD/JPY — Crowded Carry + BoJ Policy Clarification",
-      "text": "USD/JPY trades at 159.64, holding above its SMA20/50/200 cluster (SMA20 at 159.01) as 160.00 remains the key level for potential intervention warnings. OIS carry of +272bp (SOFR 3.95% vs TONA 1.23%) continues to favor USD, while BoJ Governor Ueda clarified today that his remarks are not intended to signal a December rate change. JPY COT Leveraged Funds net short sits at −29,545 contracts, which places positioning at the 85th percentile of its 52-week range, indicating carry trades remain crowded. Options skew reflects elevated downside hedging with 25d RR at −1.77, while VIX at 23.8 keeps risk-off unwinds contained until vol spikes higher. Trade bias: Bullish USD/JPY; substantial OIS carry advantage sustains upside while Ueda dampens near-term hike expectations. Catalyst: BoJ rate decision 18 Dec — market bias hike. Risk: A sustained breakout above 160.00 triggers official intervention or VIX spikes above 25 to force unwinds.",
+      "title": "USD/JPY — Crowded Carry + Downside Options Protection",
+      "text": "USD/JPY trades at 159.61, holding firm above its SMA20/50/200 cluster (159.09/158.35/158.93). The Fed 4.00% vs BoJ 1.25% policy rate spread provides a +275bp advantage (+272bp on OIS SOFR vs TONA), maintaining fundamental carry support. Positioning remains stretched with JPY net short at -13,909 contracts, placing it at the 96th percentile of its 52-week range (z=+1.52). However, institutional options markets flag hedging activity, with the 1M 25d Risk Reversal showing a strong put skew of -1.71 alongside a 1.3pt Volatility Risk Premium (IV 6.8% vs HV30 5.4%). Elevated VIX at 22.0 introduces macro tail risk while 160.00 remains the key level that has previously triggered verbal intervention warnings from Tokyo. Trade bias: Bullish USD/JPY, carry-driven while spot holds below intervention thresholds. Catalyst: Japan Capital Spending release at 23:50 UTC followed by US ISM Manufacturing PMI. Risk: Sustained break above 160.00 forcing Ministry of Finance foreign exchange intervention or a sudden risk-off spike in VIX.",
       "evidence": [
-        "USD/JPY: 159.64",
-        "OIS carry: +272bp",
-        "JPY COT pctl: 85 (net -29.5k)"
+        "SOFR 3.95% vs TONA 1.23% → +272bp",
+        "JPY COT LF net: -13,909 (pctl 96, z +1.52)",
+        "USDJPY 25d RR: -1.71",
+        "USD/JPY: 159.61"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "confirmed",
+        "verdict": "unconfirmed",
         "pair": "USD/JPY",
         "direction": 1,
         "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.1 ATR with it over five sessions"
+          "technical regime points with the stated direction"
         ],
         "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-11-27"
+          "asof": "2026-11-30"
         }
       }
     },
     {
-      "time": "07:55",
+      "time": "21:53",
       "priority": "warning",
-      "title": "EUR/USD — COT Extreme + BEER Misvaluation",
-      "text": "EUR/USD trades at 1.0917, holding below its SMA20/50/200 cluster (SMA20 at 1.1063) in a confirmed downtrend. Leveraged Funds net positioning for EUR stands at −105,891 contracts, placing it at the 2nd percentile of its 52-week range (z=−1.68σ), confirming a crowded speculative short position. The pair is cheap relative to its BEER fair value model at z=−2.04σ (spot 1.0917 vs fair value 1.1078), creating a tension between positioning momentum and structural valuation. OIS carry favors USD by +151bp (SOFR 3.95% vs €STR 2.45%), reinforcing the macro yield drag on EUR. Trade bias: Bearish EUR/USD; monetary policy carry and downtrend structure favor USD despite extreme spec short positioning. Catalyst: Euro Area CPI release today — forecast 3.6% y/y. Risk: Sharp upside surprise in Euro Area CPI triggers a squeeze on crowded speculative shorts toward SMA20.",
+      "title": "USD/CAD — COT vs Options Divergence + Labor Event Risk",
+      "text": "USD/CAD holds at 1.4278, trading above its SMA20/50/200 cluster (1.4222/1.4168/1.3942) in a confirmed uptrend. Fed 4.00% vs BoC 2.50% delivers a +150bp policy rate spread (+141bp OIS basis), supporting the pair's multi-week advance. CFTC data reflects heavy speculative positioning with CAD Leveraged Funds net short -75,127 contracts (23.6% long), yet the options market shows complete neutrality with the 1M 25d Risk Reversal flat at +0.09. This divergence between crowded futures shorts and unhedged options skew highlights vulnerability to a squeeze if Canadian data surprises to the upside. Retail sentiment reinforces reversal risks with traders 72% short USD/CAD. Trade bias: Bullish USD/CAD, macro rate differential supported, though vulnerable to positioning unwinds. Catalyst: US and Canadian Employment Reports on 5 December. Risk: Canadian labor data beat triggering a cover rally in CAD futures.",
       "evidence": [
-        "EUR COT pctl: 2 (z=-1.68)",
-        "EUR/USD BEER z: -2.04",
-        "OIS spread: +151bp USD"
+        "CAD COT LF net: -75,127 (long% 23.6%)",
+        "USDCAD 25d RR: +0.09",
+        "Fed 4.00% vs BoC 2.50% — +150bp",
+        "USD/CAD: 1.4278"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "caution",
+        "pair": "USD/CAD",
+        "direction": 1,
+        "supports": [
+          "technical regime points with the stated direction"
+        ],
+        "conflicts": [
+          "price moved 1.2 ATR against it over five sessions"
+        ],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-11-30"
+        }
+      }
+    },
+    {
+      "time": "21:48",
+      "priority": "info",
+      "title": "EUR/USD — Bearish Trend Structure + Inflation Catalyst",
+      "text": "EUR/USD trades at 1.0886, locked in a downtrend below its SMA20/50/200 cluster (1.1048/1.1167/1.1482) and extended 2.65 ATR below its 20-day moving average. Fed 4.00% vs ECB 2.65% gives USD a +135bp carry advantage (+151bp on OIS SOFR vs €STR), limiting structural upside for the euro. Speculative positioning shows EUR Leveraged Funds net short -82,591 contracts, sitting near the bottom of its historical range at pctl 19 (z=-1.05), though WoW flows showed +23,300 contracts covering. BEER model metrics highlight structural misvaluation with spot z=-2.04σ cheap relative to fair value (1.1078), while retail sentiment sits at 83% long. Trade bias: Bearish EUR/USD, driven by yield spreads and technical trend structure. Catalyst: Euro Area Flash CPI YoY release at 10:00 UTC on 1 December. Risk: Eurozone inflation overshoot forcing ECB rate expectations higher and triggering short covering toward the 1.1048 SMA20.",
+      "evidence": [
+        "SOFR 3.95% vs €STR 2.44% → +151bp",
+        "EUR/USD: 1.0886 (below SMA20 1.1048)",
+        "EUR COT pctl: 19 (z -1.05)",
+        "BEER Fair Value z: -2.04σ"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -69,34 +101,7 @@
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-11-27"
-        }
-      }
-    },
-    {
-      "time": "07:48",
-      "priority": "info",
-      "title": "NZD/USD — Retail Extreme Divergence",
-      "text": "NZD/USD trades at 0.5447, positioned below its SMA20/50/200 cluster (SMA20 at 0.5534) within an established downtrend. Retail sentiment shows an extreme long bias at 92% long vs 8% short, directly contrasting with institutional positioning where COT Leveraged Funds remain net short at −23,862 contracts (long% at 25.3%). OIS carry favors USD by +120bp (SOFR 3.95% vs RBNZ OCR 2.75%), supporting the fundamental downtrend. With retail fading the broader macro move at an extreme level, capitulation risk remains elevated if price extends lower. Trade bias: Bearish NZD/USD; retail long crowding exposes the pair to further downside pressure alongside institutional shorts. Catalyst: RBNZ meeting 9 Dec — market pricing hike bias. Risk: Strong RBNZ rate repricing forces institutional short covering, triggering a rapid counter-trend rally.",
-      "evidence": [
-        "NZD/USD retail: 92% long",
-        "NZD COT lev_net: -23,862",
-        "NZD/USD: 0.5447"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "unconfirmed",
-        "pair": "NZD/USD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-11-27"
+          "asof": "2026-11-30"
         }
       }
     }
