@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T02:52:57Z",
+  "generatedAt": "2026-11-30T19:37:43Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 74,
+  "aliasCount": 84,
   "aliases": [
     {
       "currency": "JPY",
@@ -519,25 +519,6 @@
       }
     },
     {
-      "currency": "GBP",
-      "primary_title": "United Kingdom CBI Industrial Trends Orders",
-      "yahoo_title": "CBI Trends - Orders",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-19",
-          "forecast_primary": -29.0,
-          "forecast_yahoo": null,
-          "actual_primary": -12.0,
-          "actual_yahoo": -12.0,
-          "previous_primary": -32.0,
-          "previous_yahoo": -32.0,
-          "actual_yahoo_raw": "-12",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-32"
-        }
-      }
-    },
-    {
       "currency": "NZD",
       "primary_title": "New Zealand Retail Sales q/q",
       "yahoo_title": "Retail Sales Volumes QQ",
@@ -572,25 +553,6 @@
           "actual_yahoo_raw": "3.5",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "3.3"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Chicago Fed National Activity Index",
-      "yahoo_title": "National Activity Index",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-23",
-          "forecast_primary": 0.1,
-          "forecast_yahoo": null,
-          "actual_primary": -0.06,
-          "actual_yahoo": -0.06,
-          "previous_primary": 0.07,
-          "previous_yahoo": 0.07,
-          "actual_yahoo_raw": "-0.06",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.07"
         }
       }
     },
@@ -1332,6 +1294,234 @@
           "actual_yahoo_raw": "-6.6",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "12.5"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Construction Orders y/y",
+      "yahoo_title": "Construction Orders YY*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": -8.8,
+          "forecast_yahoo": null,
+          "actual_primary": 39.9,
+          "actual_yahoo": 39.9,
+          "previous_primary": -11.1,
+          "previous_yahoo": -11.1,
+          "actual_yahoo_raw": "39.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-11.1"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Housing Starts y/y",
+      "yahoo_title": "Housing Starts YY*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": -10.4,
+          "forecast_yahoo": null,
+          "actual_primary": -10.0,
+          "actual_yahoo": -10.0,
+          "previous_primary": -2.7,
+          "previous_yahoo": -2.7,
+          "actual_yahoo_raw": "-10",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-2.7"
+        }
+      }
+    },
+    {
+      "currency": "CHF",
+      "primary_title": "Switzerland KOF Economic Barometer",
+      "yahoo_title": "KOF Indicator",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 104.0,
+          "forecast_yahoo": null,
+          "actual_primary": 106.1,
+          "actual_yahoo": 106.1,
+          "previous_primary": 107.6,
+          "previous_yahoo": 107.6,
+          "actual_yahoo_raw": "106.1",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "107.6"
+        }
+      }
+    },
+    {
+      "currency": "CHF",
+      "primary_title": "Switzerland GDP q/q",
+      "yahoo_title": "GDP QQ",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 1.0,
+          "forecast_yahoo": null,
+          "actual_primary": null,
+          "actual_yahoo": -0.1,
+          "previous_primary": 1.9,
+          "previous_yahoo": 1.9,
+          "actual_yahoo_raw": "-0.1",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "1.9"
+        }
+      }
+    },
+    {
+      "currency": "CHF",
+      "primary_title": "Switzerland GDP y/y",
+      "yahoo_title": "GDP YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 1.6,
+          "forecast_yahoo": null,
+          "actual_primary": null,
+          "actual_yahoo": 2.7,
+          "previous_primary": 2.8,
+          "previous_yahoo": 2.8,
+          "actual_yahoo_raw": "2.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.8"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom M4 Money Supply MoM",
+      "yahoo_title": "M4 Money Supply",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 0.2,
+          "forecast_yahoo": null,
+          "actual_primary": 0.2,
+          "actual_yahoo": 0.2,
+          "previous_primary": 0.0,
+          "previous_yahoo": 0.1,
+          "actual_yahoo_raw": "0.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.1"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada GDP q/q",
+      "yahoo_title": "GDP QQ",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 0.0,
+          "forecast_yahoo": null,
+          "actual_primary": 0.5,
+          "actual_yahoo": 0.5,
+          "previous_primary": 0.8,
+          "previous_yahoo": 0.8,
+          "actual_yahoo_raw": "0.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.8"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada GDP Implicit Price Index q/q",
+      "yahoo_title": "GDP Implicit Price QQ",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 1.5,
+          "forecast_yahoo": null,
+          "actual_primary": -0.1,
+          "actual_yahoo": -0.1,
+          "previous_primary": 2.5,
+          "previous_yahoo": 2.5,
+          "actual_yahoo_raw": "-0.1",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.5"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada GDP Annualized q/q",
+      "yahoo_title": "GDP QQ Annualized",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 0.8,
+          "forecast_yahoo": null,
+          "actual_primary": 2.2,
+          "actual_yahoo": 2.2,
+          "previous_primary": 3.3,
+          "previous_yahoo": 3.3,
+          "actual_yahoo_raw": "2.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.3"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada GDP m/m",
+      "yahoo_title": "GDP MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 0.0,
+          "forecast_yahoo": null,
+          "actual_primary": -0.3,
+          "actual_yahoo": -0.3,
+          "previous_primary": 0.0,
+          "previous_yahoo": 0.0,
+          "actual_yahoo_raw": "-0.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States MNI Chicago Business Barometer",
+      "yahoo_title": "Chicago PMI*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 60.9,
+          "forecast_yahoo": null,
+          "actual_primary": 57.4,
+          "actual_yahoo": 57.4,
+          "previous_primary": 55.3,
+          "previous_yahoo": 55.3,
+          "actual_yahoo_raw": "57.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "55.3"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "Dallas Fed Manufacturing Index",
+      "yahoo_title": "Dallas Fed Mfg Bus Idx*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 7.3,
+          "forecast_yahoo": null,
+          "actual_primary": 6.8,
+          "actual_yahoo": 6.8,
+          "previous_primary": 13.4,
+          "previous_yahoo": 13.4,
+          "actual_yahoo_raw": "6.8",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "13.4"
         }
       }
     },
