@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-11-30T11:02:47Z",
-  "generatedAt": "2026-11-30T11:02:47Z",
+  "lastUpdate": "2026-11-30T11:24:42Z",
+  "generatedAt": "2026-11-30T11:24:42Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -3604,9 +3604,9 @@
       "std": 0.781025
     },
     "EUR/portugal unemployment rate": {
-      "n": 2,
-      "mean": 0.05,
-      "std": 0.070711
+      "n": 3,
+      "mean": 0.033333,
+      "std": 0.057735
     },
     "EUR/ireland retail sales mom": {
       "n": 3,
@@ -3619,14 +3619,14 @@
       "std": 2.251666
     },
     "EUR/portugal inflation rate yoy prel": {
-      "n": 2,
-      "mean": 0.1,
-      "std": 0.141421
+      "n": 3,
+      "mean": 0.0,
+      "std": 0.2
     },
     "EUR/portugal inflation rate mom prel": {
-      "n": 2,
-      "mean": 0.1,
-      "std": 0.141421
+      "n": 3,
+      "mean": 0.0,
+      "std": 0.2
     },
     "USD/goods trade balance": {
       "n": 3,
@@ -3764,14 +3764,14 @@
       "std": 19.59605
     },
     "EUR/ireland harmonised inflation rate mom prel": {
-      "n": 2,
-      "mean": 0.0,
-      "std": 0.0
+      "n": 3,
+      "mean": -0.2,
+      "std": 0.34641
     },
     "EUR/ireland harmonised inflation rate yoy prel": {
-      "n": 2,
-      "mean": 0.1,
-      "std": 0.0
+      "n": 3,
+      "mean": 0.0,
+      "std": 0.173205
     },
     "USD/s&p global manufacturing pmi final": {
       "n": 2,
@@ -100647,7 +100647,7 @@
       "flag": "🇪🇺",
       "event": "Portugal Inflation Rate YoY Prel",
       "impact": "low",
-      "actual": null,
+      "actual": "3.4%",
       "forecast": "3.6%",
       "previous": "3.8%"
     },
@@ -100658,22 +100658,9 @@
       "country": "EUR",
       "currency": "EUR",
       "flag": "🇪🇺",
-      "event": "Latvia Retail Sales MoM",
-      "impact": "low",
-      "actual": null,
-      "forecast": "0.1%",
-      "previous": "0.7%"
-    },
-    {
-      "date": "30 Nov",
-      "dateISO": "2026-11-30",
-      "timeUTC": "11:00",
-      "country": "EUR",
-      "currency": "EUR",
-      "flag": "🇪🇺",
       "event": "Portugal GDP Growth Rate QoQ Final",
       "impact": "low",
-      "actual": null,
+      "actual": "0.3%",
       "forecast": "0.2%",
       "previous": "0.9%"
     },
@@ -100686,7 +100673,7 @@
       "flag": "🇪🇺",
       "event": "Portugal GDP Growth Rate YoY Final",
       "impact": "low",
-      "actual": null,
+      "actual": "2.4%",
       "forecast": "2.4%",
       "previous": "2.6%"
     },
@@ -100697,22 +100684,9 @@
       "country": "EUR",
       "currency": "EUR",
       "flag": "🇪🇺",
-      "event": "Latvia Retail Sales YoY",
-      "impact": "low",
-      "actual": null,
-      "forecast": "3.9%",
-      "previous": "4.5%"
-    },
-    {
-      "date": "30 Nov",
-      "dateISO": "2026-11-30",
-      "timeUTC": "11:00",
-      "country": "EUR",
-      "currency": "EUR",
-      "flag": "🇪🇺",
       "event": "Ireland Harmonised Inflation Rate MoM Prel",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.5%",
       "forecast": "0.1%",
       "previous": "0.7%"
     },
@@ -100725,7 +100699,7 @@
       "flag": "🇪🇺",
       "event": "Ireland Harmonised Inflation Rate YoY Prel",
       "impact": "low",
-      "actual": null,
+      "actual": "4%",
       "forecast": "4.2%",
       "previous": "4.2%"
     },
@@ -100738,7 +100712,7 @@
       "flag": "🇪🇺",
       "event": "Portugal Inflation Rate MoM Prel",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.7%",
       "forecast": "-0.5%",
       "previous": "0.2%"
     },
@@ -100751,9 +100725,9 @@
       "flag": "🇪🇺",
       "event": "Portugal Unemployment Rate",
       "impact": "low",
-      "actual": null,
+      "actual": "5.7%",
       "forecast": "5.7%",
-      "previous": "5.6%"
+      "previous": "5.5%"
     },
     {
       "date": "30 Nov",
@@ -102016,6 +101990,32 @@
       "actual": null,
       "forecast": null,
       "previous": "3.14%"
+    },
+    {
+      "date": "1 Dec",
+      "dateISO": "2026-12-01",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Latvia Retail Sales MoM",
+      "impact": "low",
+      "actual": null,
+      "forecast": "0.1%",
+      "previous": "0.7%"
+    },
+    {
+      "date": "1 Dec",
+      "dateISO": "2026-12-01",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Latvia Retail Sales YoY",
+      "impact": "low",
+      "actual": null,
+      "forecast": "3.9%",
+      "previous": "4.5%"
     },
     {
       "date": "1 Dec",
