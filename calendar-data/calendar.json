@@ -1,417 +1,37 @@
 {
-  "lastUpdate": "2026-11-30T23:32:44Z",
-  "generatedAt": "2026-11-30T23:32:44Z",
+  "lastUpdate": "2026-12-01T00:01:00Z",
+  "generatedAt": "2026-12-01T00:01:00Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
   "source": "Calendar feed",
   "errorMessage": null,
   "fetchErrors": [],
-  "rangeFrom": "2025-11-30",
-  "rangeTo": "2026-12-14",
-  "totalEvents": 8060,
+  "rangeFrom": "2025-12-01",
+  "rangeTo": "2026-12-15",
+  "totalEvents": 8104,
   "currencyCounts": {
-    "JPY": 640,
     "AUD": 448,
-    "CHF": 181,
-    "EUR": 2414,
-    "GBP": 702,
-    "USD": 2560,
-    "CAD": 449,
-    "NZD": 204,
+    "CHF": 183,
+    "EUR": 2437,
+    "GBP": 701,
+    "USD": 2568,
+    "JPY": 644,
+    "CAD": 452,
+    "NZD": 208,
     "SEK": 264,
-    "NOK": 198
+    "NOK": 199
   },
   "impactCounts": {
-    "medium": 3171,
-    "high": 1634,
-    "low": 3255
+    "medium": 3185,
+    "high": 1636,
+    "low": 3283
   },
   "surpriseStats": {
-    "EUR/ireland aib manufacturing pmi": {
-      "n": 3,
-      "mean": 0.866667,
-      "std": 0.650641
-    },
-    "JPY/au jibun bank manufacturing pmi": {
-      "n": 4,
-      "mean": 0.125,
-      "std": 1.105667
-    },
-    "AUD/building approvals mom": {
-      "n": 3,
-      "mean": -1.766667,
-      "std": 7.457435
-    },
-    "EUR/netherlands retail sales yoy": {
-      "n": 3,
-      "mean": 0.333333,
-      "std": 0.585947
-    },
-    "EUR/netherlands inflation rate yoy prel": {
-      "n": 3,
-      "mean": 0.066667,
-      "std": 0.152753
-    },
-    "EUR/netherlands nevi manufacturing pmi": {
-      "n": 3,
-      "mean": 0.4,
-      "std": 1.473092
-    },
-    "EUR/finland harmonised inflation rate mom prel": {
-      "n": 3,
-      "mean": -0.033333,
-      "std": 0.493288
-    },
-    "EUR/finland harmonised inflation rate yoy prel": {
-      "n": 3,
-      "mean": 0.0,
-      "std": 0.519615
-    },
-    "JPY/consumer confidence index": {
-      "n": 3,
-      "mean": -0.9,
-      "std": 0.964365
-    },
-    "JPY/consumer confidence": {
-      "n": 3,
-      "mean": -0.133333,
-      "std": 0.568624
-    },
-    "EUR/germany retail sales mom": {
-      "n": 4,
-      "mean": -1.65,
-      "std": 2.568398
-    },
-    "EUR/germany retail sales yoy": {
-      "n": 4,
-      "mean": -1.55,
-      "std": 1.841195
-    },
-    "EUR/inflation rate yoy flash": {
-      "n": 3,
-      "mean": 0.133333,
-      "std": 0.057735
-    },
-    "EUR/core inflation rate yoy flash": {
-      "n": 3,
-      "mean": -0.133333,
-      "std": 0.057735
-    },
-    "EUR/inflation rate mom flash": {
-      "n": 3,
-      "mean": 0.066667,
-      "std": 0.057735
-    },
-    "GBP/nationwide hpi mom": {
-      "n": 4,
-      "mean": -0.225,
-      "std": 0.15
-    },
-    "GBP/nationwide hpi yoy": {
-      "n": 4,
-      "mean": -1.025,
-      "std": 0.55
-    },
-    "GBP/nationwide housing prices mom": {
-      "n": 3,
-      "mean": -0.033333,
-      "std": 0.23094
-    },
-    "GBP/nationwide housing prices yoy": {
-      "n": 3,
-      "mean": -0.433333,
-      "std": 0.305505
-    },
-    "AUD/rba index of commodity prices yoy": {
-      "n": 2,
-      "mean": -0.85,
-      "std": 1.202082
-    },
-    "CHF/retail sales yoy": {
-      "n": 4,
-      "mean": 1.0,
-      "std": 0.993311
-    },
-    "SEK/silf/swedbank manufacturing pmi": {
-      "n": 3,
-      "mean": 1.5,
-      "std": 1.9
-    },
-    "EUR/austria inflation rate mom prel": {
-      "n": 3,
-      "mean": 0.066667,
-      "std": 0.208167
-    },
-    "EUR/austria inflation rate yoy prel": {
-      "n": 3,
-      "mean": 0.1,
-      "std": 0.173205
-    },
-    "EUR/austria harmonised inflation rate yoy prel": {
-      "n": 3,
-      "mean": 0.133333,
-      "std": 0.208167
-    },
-    "EUR/austria harmonised inflation rate mom prel": {
-      "n": 3,
-      "mean": 0.133333,
-      "std": 0.208167
-    },
-    "EUR/austria unemployed persons": {
-      "n": 3,
-      "mean": -1.5,
-      "std": 8.444525
-    },
-    "EUR/austria unemployment rate": {
-      "n": 3,
-      "mean": 0.133333,
-      "std": 0.23094
-    },
-    "EUR/spain s&p global manufacturing pmi": {
-      "n": 2,
-      "mean": 1.65,
-      "std": 2.616295
-    },
-    "CHF/procure.ch manufacturing pmi": {
-      "n": 2,
-      "mean": 5.15,
-      "std": 2.899138
-    },
-    "EUR/italy s&p global manufacturing pmi": {
-      "n": 2,
-      "mean": -1.5,
-      "std": 1.131371
-    },
-    "EUR/france s&p global manufacturing pmi": {
-      "n": 4,
-      "mean": -0.2,
-      "std": 1.735896
-    },
-    "EUR/germany s&p global manufacturing pmi": {
-      "n": 4,
-      "mean": -0.4,
-      "std": 0.938083
-    },
-    "EUR/greece s&p global manufacturing pmi": {
-      "n": 3,
-      "mean": 0.233333,
-      "std": 0.288675
-    },
-    "EUR/italy gdp qoq": {
-      "n": 2,
-      "mean": 0.0,
-      "std": 0.0
-    },
-    "EUR/italy gdp yoy": {
-      "n": 2,
-      "mean": -0.1,
-      "std": 0.141421
-    },
-    "EUR/s&p global manufacturing pmi": {
-      "n": 4,
-      "mean": 0.1,
-      "std": 0.365148
-    },
-    "EUR/italy unemployment rate": {
-      "n": 3,
-      "mean": -0.033333,
-      "std": 0.378594
-    },
-    "GBP/boe consumer credit mom": {
-      "n": 3,
-      "mean": 0.127,
-      "std": 0.520061
-    },
-    "GBP/boe m4 money supply mom": {
-      "n": 3,
-      "mean": -0.266667,
-      "std": 0.472582
-    },
-    "GBP/boe mortgage approvals": {
-      "n": 3,
-      "mean": -0.950333,
-      "std": 3.654549
-    },
-    "GBP/boe mortgage lending mom": {
-      "n": 3,
-      "mean": -1.107667,
-      "std": 0.575188
-    },
-    "GBP/boe net lending to individuals mom": {
-      "n": 3,
-      "mean": -0.814,
-      "std": 1.47571
-    },
-    "GBP/s&p global/cips manufacturing pmi": {
-      "n": 2,
-      "mean": 0.05,
-      "std": 0.212132
-    },
-    "GBP/boe consumer credit": {
-      "n": 5,
-      "mean": 0.023,
-      "std": 0.363445
-    },
-    "GBP/mortgage approvals": {
-      "n": 4,
-      "mean": -1.1425,
-      "std": 2.054075
-    },
-    "GBP/mortgage lending": {
-      "n": 4,
-      "mean": -0.085,
-      "std": 0.334813
-    },
-    "EUR/croatia inflation rate mom prel": {
-      "n": 3,
-      "mean": 0.2,
-      "std": 0.264575
-    },
-    "EUR/croatia inflation rate yoy prel": {
-      "n": 3,
-      "mean": 0.266667,
-      "std": 0.305505
-    },
-    "EUR/italy cpi mom": {
-      "n": 7,
-      "mean": 0.014286,
-      "std": 0.617599
-    },
-    "EUR/italy cpi yoy": {
-      "n": 7,
-      "mean": 0.385714,
-      "std": 0.561036
-    },
-    "EUR/italy hicp mom": {
-      "n": 7,
-      "mean": -0.071429,
-      "std": 0.615668
-    },
-    "EUR/italy hicp yoy": {
-      "n": 7,
-      "mean": 0.257143,
-      "std": 0.568205
-    },
-    "EUR/core cpi mom": {
-      "n": 6,
-      "mean": -0.033333,
-      "std": 0.136626
-    },
-    "EUR/core cpi yoy": {
-      "n": 6,
-      "mean": 0.033333,
-      "std": 0.05164
-    },
-    "EUR/unemployment rate": {
-      "n": 3,
-      "mean": 0.0,
-      "std": 0.1
-    },
-    "EUR/cpi excl. energy and unprocessed food mom": {
-      "n": 6,
-      "mean": 0.1,
-      "std": 0.126491
-    },
-    "EUR/cpi excl. energy and unprocessed food yoy": {
-      "n": 6,
-      "mean": -0.016667,
-      "std": 0.040825
-    },
-    "EUR/inflation rate yoy": {
-      "n": 4,
-      "mean": 0.525,
-      "std": 0.411299
-    },
-    "EUR/portugal industrial production mom": {
-      "n": 3,
-      "mean": -1.033333,
-      "std": 2.196209
-    },
-    "EUR/portugal industrial production yoy": {
-      "n": 3,
-      "mean": -0.9,
-      "std": 1.014889
-    },
-    "CAD/s&p global manufacturing pmi": {
-      "n": 3,
-      "mean": -0.733333,
-      "std": 1.594783
-    },
-    "USD/s&p global manufacturing pmi": {
-      "n": 2,
-      "mean": 0.85,
-      "std": 3.464823
-    },
-    "USD/construction spending mom": {
-      "n": 5,
-      "mean": -0.48,
-      "std": 1.731185
-    },
-    "USD/ism manufacturing pmi": {
-      "n": 3,
-      "mean": -0.433333,
-      "std": 1.159023
-    },
-    "USD/ism manufacturing prices paid": {
-      "n": 3,
-      "mean": 1.233333,
-      "std": 6.557693
-    },
-    "USD/ism manufacturing employment": {
-      "n": 3,
-      "mean": -0.8,
-      "std": 2.861818
-    },
-    "USD/ism manufacturing new orders": {
-      "n": 3,
-      "mean": -1.666667,
-      "std": 3.089229
-    },
-    "USD/jolts job openings": {
-      "n": 4,
-      "mean": 0.11575,
-      "std": 0.429006
-    },
-    "USD/dallas fed services revenues": {
-      "n": 3,
-      "mean": -2.4,
-      "std": 5.632051
-    },
-    "USD/dallas fed services business activity": {
-      "n": 3,
-      "mean": 1.766667,
-      "std": 4.579665
-    },
-    "NZD/gdt price index": {
-      "n": 6,
-      "mean": 0.95,
-      "std": 1.69204
-    },
     "AUD/gdp growth rate qoq": {
-      "n": 3,
-      "mean": 0.066667,
-      "std": 0.152753
-    },
-    "AUD/gdp growth rate yoy": {
-      "n": 2,
-      "mean": 0.4,
-      "std": 0.141421
-    },
-    "NZD/building consents mom": {
-      "n": 2,
-      "mean": -0.2,
-      "std": 7.071068
-    },
-    "NZD/rbnz interest rate decision": {
       "n": 2,
       "mean": 0.0,
-      "std": 0.0
-    },
-    "JPY/boj monetary base yoy": {
-      "n": 3,
-      "mean": 0.066667,
-      "std": 1.553491
+      "std": 0.141421
     },
     "EUR/spain unemployment change": {
       "n": 3,
@@ -1863,6 +1483,11 @@
       "mean": 4.05,
       "std": 14.778532
     },
+    "NZD/gdt price index": {
+      "n": 5,
+      "mean": 1.24,
+      "std": 1.716974
+    },
     "JPY/adjusted trade balance": {
       "n": 3,
       "mean": 257.966667,
@@ -1972,6 +1597,26 @@
       "n": 3,
       "mean": 0.1,
       "std": 0.0
+    },
+    "EUR/italy cpi mom": {
+      "n": 6,
+      "mean": -0.033333,
+      "std": 0.662319
+    },
+    "EUR/italy cpi yoy": {
+      "n": 6,
+      "mean": 0.3,
+      "std": 0.562139
+    },
+    "EUR/italy hicp mom": {
+      "n": 6,
+      "mean": -0.133333,
+      "std": 0.650128
+    },
+    "EUR/italy hicp yoy": {
+      "n": 6,
+      "mean": 0.25,
+      "std": 0.622093
     },
     "EUR/italy cpi foi excl. tobacco mom": {
       "n": 3,
@@ -2173,6 +1818,21 @@
       "mean": 0.033333,
       "std": 0.057735
     },
+    "EUR/core cpi mom": {
+      "n": 5,
+      "mean": 0.02,
+      "std": 0.044721
+    },
+    "EUR/core cpi yoy": {
+      "n": 5,
+      "mean": 0.04,
+      "std": 0.054772
+    },
+    "EUR/inflation rate yoy": {
+      "n": 3,
+      "mean": 0.7,
+      "std": 0.264575
+    },
     "EUR/cpi excl. tobacco mom": {
       "n": 3,
       "mean": -0.066667,
@@ -2182,6 +1842,16 @@
       "n": 3,
       "mean": 0.133333,
       "std": 0.378594
+    },
+    "EUR/cpi excl. energy and unprocessed food mom": {
+      "n": 5,
+      "mean": 0.06,
+      "std": 0.089443
+    },
+    "EUR/cpi excl. energy and unprocessed food yoy": {
+      "n": 5,
+      "mean": 0.0,
+      "std": 0.0
     },
     "EUR/core inflation rate yoy final": {
       "n": 2,
@@ -2643,6 +2313,21 @@
       "mean": -0.1,
       "std": 0.608276
     },
+    "EUR/france s&p global manufacturing pmi": {
+      "n": 3,
+      "mean": -0.133333,
+      "std": 2.119748
+    },
+    "EUR/germany s&p global manufacturing pmi": {
+      "n": 3,
+      "mean": -0.6,
+      "std": 1.03923
+    },
+    "EUR/s&p global manufacturing pmi": {
+      "n": 3,
+      "mean": 0.166667,
+      "std": 0.416333
+    },
     "EUR/s&p global composite pmi flash": {
       "n": 2,
       "mean": 0.5,
@@ -2687,6 +2372,11 @@
       "n": 2,
       "mean": 1.1,
       "std": 1.697056
+    },
+    "JPY/au jibun bank manufacturing pmi": {
+      "n": 3,
+      "mean": -0.333333,
+      "std": 0.757188
     },
     "JPY/s&p global manufacturing pmi flash": {
       "n": 2,
@@ -3173,6 +2863,46 @@
       "mean": -1.5,
       "std": 1.081665
     },
+    "GBP/boe consumer credit mom": {
+      "n": 2,
+      "mean": 0.0475,
+      "std": 0.709228
+    },
+    "GBP/boe m4 money supply mom": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 0.141421
+    },
+    "GBP/boe mortgage approvals": {
+      "n": 2,
+      "mean": 0.9185,
+      "std": 2.399213
+    },
+    "GBP/boe mortgage lending mom": {
+      "n": 2,
+      "mean": -0.972,
+      "std": 0.742462
+    },
+    "GBP/boe net lending to individuals mom": {
+      "n": 2,
+      "mean": -0.466,
+      "std": 1.904946
+    },
+    "GBP/boe consumer credit": {
+      "n": 4,
+      "mean": -0.02275,
+      "std": 0.402702
+    },
+    "GBP/mortgage approvals": {
+      "n": 3,
+      "mean": -0.406667,
+      "std": 1.755031
+    },
+    "GBP/mortgage lending": {
+      "n": 3,
+      "mean": -0.01,
+      "std": 0.366606
+    },
     "GBP/m4 money supply mom": {
       "n": 3,
       "mean": 0.1,
@@ -3328,10 +3058,25 @@
       "mean": 4.833333,
       "std": 10.710898
     },
+    "USD/jolts job openings": {
+      "n": 2,
+      "mean": 0.3585,
+      "std": 0.545179
+    },
     "USD/jolts job quits": {
       "n": 2,
       "mean": 0.1905,
       "std": 0.17607
+    },
+    "USD/dallas fed services revenues": {
+      "n": 2,
+      "mean": -4.8,
+      "std": 5.374012
+    },
+    "USD/dallas fed services business activity": {
+      "n": 2,
+      "mean": 2.5,
+      "std": 6.22254
     },
     "USD/dallas fed services index": {
       "n": 2,
@@ -3377,6 +3122,11 @@
       "n": 3,
       "mean": -6.733333,
       "std": 12.035503
+    },
+    "AUD/building approvals mom": {
+      "n": 2,
+      "mean": -2.3,
+      "std": 10.46518
     },
     "AUD/rba private sector credit mom": {
       "n": 2,
@@ -3478,6 +3228,16 @@
       "mean": -5.58,
       "std": 4.907341
     },
+    "EUR/germany retail sales mom": {
+      "n": 2,
+      "mean": 0.1,
+      "std": 2.687006
+    },
+    "EUR/germany retail sales yoy": {
+      "n": 2,
+      "mean": -0.15,
+      "std": 1.484924
+    },
     "EUR/germany import price index mom": {
       "n": 3,
       "mean": 1.166667,
@@ -3502,6 +3262,16 @@
       "n": 3,
       "mean": 0.3,
       "std": 0.173205
+    },
+    "GBP/nationwide hpi mom": {
+      "n": 3,
+      "mean": -0.3,
+      "std": 0.0
+    },
+    "GBP/nationwide hpi yoy": {
+      "n": 3,
+      "mean": -1.3,
+      "std": 0.0
     },
     "EUR/france consumer spending mom": {
       "n": 3,
@@ -3748,15 +3518,70 @@
       "mean": 0.1,
       "std": 0.282843
     },
+    "EUR/ireland aib manufacturing pmi": {
+      "n": 2,
+      "mean": 0.85,
+      "std": 0.919239
+    },
     "JPY/s&p global manufacturing pmi final": {
       "n": 2,
       "mean": -0.55,
       "std": 0.777817
     },
+    "EUR/netherlands retail sales yoy": {
+      "n": 2,
+      "mean": 0.45,
+      "std": 0.777817
+    },
+    "EUR/netherlands nevi manufacturing pmi": {
+      "n": 2,
+      "mean": 1.05,
+      "std": 1.343503
+    },
+    "GBP/nationwide housing prices mom": {
+      "n": 2,
+      "mean": -0.1,
+      "std": 0.282843
+    },
+    "GBP/nationwide housing prices yoy": {
+      "n": 2,
+      "mean": -0.4,
+      "std": 0.424264
+    },
     "AUD/commodity prices yoy": {
       "n": 2,
       "mean": -1.05,
       "std": 2.192031
+    },
+    "CHF/retail sales yoy": {
+      "n": 2,
+      "mean": 0.6,
+      "std": 1.414214
+    },
+    "SEK/silf/swedbank manufacturing pmi": {
+      "n": 2,
+      "mean": 2.45,
+      "std": 1.343503
+    },
+    "EUR/austria unemployment rate": {
+      "n": 2,
+      "mean": 0.2,
+      "std": 0.282843
+    },
+    "EUR/austria unemployed persons": {
+      "n": 2,
+      "mean": 2.45,
+      "std": 7.000357
+    },
+    "EUR/greece s&p global manufacturing pmi": {
+      "n": 2,
+      "mean": 0.15,
+      "std": 0.353553
+    },
+    "EUR/italy unemployment rate": {
+      "n": 2,
+      "mean": -0.25,
+      "std": 0.070711
     },
     "EUR/s&p global manufacturing pmi final": {
       "n": 2,
@@ -3768,6 +3593,11 @@
       "mean": -0.05,
       "std": 0.070711
     },
+    "EUR/unemployment rate": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 0.141421
+    },
     "USD/challenger job cuts": {
       "n": 2,
       "mean": -20.8625,
@@ -3778,15 +3608,55 @@
       "mean": -0.2,
       "std": 0.34641
     },
+    "EUR/portugal industrial production mom": {
+      "n": 2,
+      "mean": -0.35,
+      "std": 2.616295
+    },
     "EUR/ireland harmonised inflation rate yoy prel": {
       "n": 3,
       "mean": 0.0,
       "std": 0.173205
     },
+    "EUR/portugal industrial production yoy": {
+      "n": 2,
+      "mean": -1.45,
+      "std": 0.494975
+    },
+    "CAD/s&p global manufacturing pmi": {
+      "n": 2,
+      "mean": -1.4,
+      "std": 1.555635
+    },
     "USD/s&p global manufacturing pmi final": {
       "n": 2,
       "mean": -1.1,
       "std": 0.0
+    },
+    "USD/ism manufacturing pmi": {
+      "n": 2,
+      "mean": -0.35,
+      "std": 1.626346
+    },
+    "USD/ism manufacturing prices paid": {
+      "n": 2,
+      "mean": -1.95,
+      "std": 5.020458
+    },
+    "USD/ism manufacturing employment": {
+      "n": 2,
+      "mean": 0.85,
+      "std": 0.212132
+    },
+    "USD/ism manufacturing new orders": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 1.555635
+    },
+    "USD/construction spending mom": {
+      "n": 4,
+      "mean": -0.525,
+      "std": 1.99562
     },
     "USD/ism manufacturing prices": {
       "n": 2,
@@ -3823,6 +3693,46 @@
       "mean": 0.15,
       "std": 1.06066
     },
+    "JPY/boj monetary base yoy": {
+      "n": 2,
+      "mean": 0.7,
+      "std": 1.555635
+    },
+    "EUR/netherlands inflation rate yoy prel": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 0.141421
+    },
+    "EUR/finland harmonised inflation rate yoy prel": {
+      "n": 2,
+      "mean": 0.3,
+      "std": 0.0
+    },
+    "EUR/finland harmonised inflation rate mom prel": {
+      "n": 2,
+      "mean": 0.25,
+      "std": 0.070711
+    },
+    "EUR/austria harmonised inflation rate yoy prel": {
+      "n": 2,
+      "mean": 0.1,
+      "std": 0.282843
+    },
+    "EUR/austria harmonised inflation rate mom prel": {
+      "n": 2,
+      "mean": 0.1,
+      "std": 0.282843
+    },
+    "EUR/austria inflation rate yoy prel": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "EUR/austria inflation rate mom prel": {
+      "n": 2,
+      "mean": -0.05,
+      "std": 0.070711
+    },
     "GBP/new car sales yoy": {
       "n": 2,
       "mean": -2.75,
@@ -3837,6 +3747,31 @@
       "n": 3,
       "mean": -14.474667,
       "std": 0.27999
+    },
+    "EUR/croatia inflation rate mom prel": {
+      "n": 2,
+      "mean": 0.3,
+      "std": 0.282843
+    },
+    "EUR/croatia inflation rate yoy prel": {
+      "n": 2,
+      "mean": 0.4,
+      "std": 0.282843
+    },
+    "EUR/inflation rate yoy flash": {
+      "n": 2,
+      "mean": 0.15,
+      "std": 0.070711
+    },
+    "EUR/core inflation rate yoy flash": {
+      "n": 2,
+      "mean": -0.1,
+      "std": 0.0
+    },
+    "EUR/inflation rate mom flash": {
+      "n": 2,
+      "mean": 0.1,
+      "std": 0.0
     },
     "EUR/cpi flash": {
       "n": 2,
@@ -3872,6 +3807,16 @@
       "n": 2,
       "mean": 0.0,
       "std": 0.282843
+    },
+    "JPY/consumer confidence index": {
+      "n": 2,
+      "mean": -0.7,
+      "std": 1.272792
+    },
+    "JPY/consumer confidence": {
+      "n": 2,
+      "mean": -0.45,
+      "std": 0.212132
     },
     "EUR/s&p global composite pmi final": {
       "n": 2,
@@ -4170,18 +4115,6 @@
     }
   },
   "events": [
-    {
-      "currency": "JPY",
-      "event": "Capital Spending YoY",
-      "dateISO": "2025-11-30",
-      "actual": "2.9%",
-      "forecast": "5.9",
-      "previous": "7.6",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "23:50"
-    },
     {
       "currency": "AUD",
       "event": "Company Gross Profits QoQ",
@@ -89700,19 +89633,6 @@
       "source": "secondary-calendar"
     },
     {
-      "date": "9 Nov",
-      "dateISO": "2026-11-09",
-      "timeUTC": "00:00",
-      "country": "EUR",
-      "currency": "EUR",
-      "flag": "🇪🇺",
-      "event": "Euro Area Eurogroup Meeting",
-      "impact": "medium",
-      "actual": null,
-      "forecast": null,
-      "previous": null
-    },
-    {
       "date": "2026-11-09",
       "dateISO": "2026-11-09",
       "timeUTC": "00:30",
@@ -90048,19 +89968,6 @@
     {
       "date": "9 Nov",
       "dateISO": "2026-11-09",
-      "timeUTC": "13:40",
-      "country": "USD",
-      "currency": "USD",
-      "flag": "🇺🇸",
-      "event": "Fed Governor Bowman Speech",
-      "impact": "medium",
-      "actual": null,
-      "forecast": null,
-      "previous": null
-    },
-    {
-      "date": "9 Nov",
-      "dateISO": "2026-11-09",
       "timeUTC": "13:56",
       "country": "EUR",
       "currency": "EUR",
@@ -90221,19 +90128,6 @@
     {
       "date": "9 Nov",
       "dateISO": "2026-11-09",
-      "timeUTC": "17:30",
-      "country": "GBP",
-      "currency": "GBP",
-      "flag": "🇬🇧",
-      "event": "BoE Gov Bailey Speech",
-      "impact": "medium",
-      "actual": null,
-      "forecast": null,
-      "previous": null
-    },
-    {
-      "date": "9 Nov",
-      "dateISO": "2026-11-09",
       "timeUTC": "18:00",
       "country": "USD",
       "currency": "USD",
@@ -90325,19 +90219,6 @@
       "forecast": "0.1%",
       "previous": "-3.1%",
       "source": "secondary-calendar"
-    },
-    {
-      "date": "9 Nov",
-      "dateISO": "2026-11-09",
-      "timeUTC": "23:50",
-      "country": "JPY",
-      "currency": "JPY",
-      "flag": "🇯🇵",
-      "event": "BoJ Summary of Opinions",
-      "impact": "medium",
-      "actual": null,
-      "forecast": null,
-      "previous": null
     },
     {
       "date": "9 Nov",
@@ -107973,6 +107854,647 @@
       "actual": null,
       "forecast": null,
       "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "06:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Finland Inflation Rate YoY",
+      "impact": "low",
+      "actual": null,
+      "forecast": "3.5%",
+      "previous": "3.1%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "06:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Finland Inflation Rate MoM",
+      "impact": "low",
+      "actual": null,
+      "forecast": "0.2%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "07:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Germany Wholesale Price Index m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "07:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Germany Wholesale Price Index y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "07:00",
+      "country": "NOK",
+      "currency": "NOK",
+      "flag": "🇳🇴",
+      "event": "Norway Goods Trade Balance",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "105.025B",
+      "previous": "121.418B",
+      "vendorImpact": "low"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "07:30",
+      "country": "CHF",
+      "currency": "CHF",
+      "flag": "🇨🇭",
+      "event": "Switzerland PPI m/m",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "vendorImpact": "low"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "07:30",
+      "country": "CHF",
+      "currency": "CHF",
+      "flag": "🇨🇭",
+      "event": "Switzerland PPI y/y",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "vendorImpact": "low"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Slovakia Core Inflation Rate YoY",
+      "impact": "low",
+      "actual": null,
+      "forecast": "1.9%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Slovakia Core Inflation Rate MoM",
+      "impact": "low",
+      "actual": null,
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Slovakia Inflation Rate MoM",
+      "impact": "low",
+      "actual": null,
+      "forecast": "0.3%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Slovakia Inflation Rate YoY",
+      "impact": "low",
+      "actual": null,
+      "forecast": "3.0%",
+      "previous": "3.0%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Spain CPI m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-0.6%",
+      "previous": "-0.6%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Spain CPI y/y",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Spain HICP m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-0.7%",
+      "previous": "-0.7%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Spain HICP y/y",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "4.1%",
+      "previous": "4.1%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Croatia Inflation Rate MoM Final",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Belgium Balance of Trade",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Greece Construction Output YoY",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "7.1%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Croatia Inflation Rate YoY Final",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Austria ATB Auction",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Euro Area Industrial Production m/m",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "0.3%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Euro Area Industrial Production y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-2.0%",
+      "previous": "-1.5%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:05",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Germany ZEW Economic Sentiment Indicator",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:05",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Germany ZEW Economic Situation",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "10:05",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Euro Area ZEW Economic Sentiment Indicator",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Ireland Balance of Trade",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Euro Area Official Reserve Assets",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "1762.490B"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "13:15",
+      "country": "CAD",
+      "currency": "CAD",
+      "flag": "🇨🇦",
+      "event": "Canada CMHC Housing Starts",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "260.157K",
+      "previous": "244.558K"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "13:30",
+      "country": "CAD",
+      "currency": "CAD",
+      "flag": "🇨🇦",
+      "event": "Canada Wholesale Trade m/m",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "1.1%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "13:30",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States PPI m/m",
+      "impact": "high",
+      "actual": null,
+      "forecast": "0.4%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "13:30",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States Core PPI m/m",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "0.3%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "13:30",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States PPI y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "5.5%",
+      "previous": "6.5%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "13:30",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States Core PPI y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "5.3%",
+      "previous": "5.0%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "13:30",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "NY Fed Empire State Manufacturing Index",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "3.4",
+      "previous": "7.8"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "14:00",
+      "country": "NZD",
+      "currency": "NZD",
+      "flag": "🇳🇿",
+      "event": "New Zealand GDT Price Index",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "21:00",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States TIC Net Long-Term Transactions",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "21:00",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States TIC Net Long-Term Transactions incl. Swaps",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "21:00",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States TIC Overall Net Capital Flow",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "21:00",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States TIC Net Foreign Purchases of Domestic Treasury Bonds & Notes",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "21:45",
+      "country": "NZD",
+      "currency": "NZD",
+      "flag": "🇳🇿",
+      "event": "New Zealand Current Account",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "-3.573B",
+      "previous": "-1.670B",
+      "vendorImpact": "low"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "21:45",
+      "country": "NZD",
+      "currency": "NZD",
+      "flag": "🇳🇿",
+      "event": "New Zealand Current Account 12-Months",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "-14.231B",
+      "previous": "-14.583B"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "21:45",
+      "country": "NZD",
+      "currency": "NZD",
+      "flag": "🇳🇿",
+      "event": "New Zealand Current Account - GDP Ratio",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-3.2%",
+      "previous": "-3.2%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "23:26",
+      "country": "CAD",
+      "currency": "CAD",
+      "flag": "🇨🇦",
+      "event": "BoC Governor Macklem Speech",
+      "impact": "high",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Adjusted Trade Balance",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "-856.7B",
+      "previous": "-767.2B"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Trade Balance",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "62.4B",
+      "previous": "-476.5B"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Imports y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "22.5%",
+      "previous": "21.6%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Exports y/y",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "15.1%",
+      "previous": "20.5%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Core Machinery Orders m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": "4.8%",
+      "previous": "-0.3%"
+    },
+    {
+      "date": "15 Dec",
+      "dateISO": "2026-12-15",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Core Machinery Orders y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "9.2%",
+      "previous": "13.4%"
     }
   ]
 }
