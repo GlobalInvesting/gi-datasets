@@ -1,53 +1,47 @@
 {
-  "generated_at": "2026-12-01T00:03:37Z",
+  "generated_at": "2026-12-01T08:06:22Z",
   "signals": [
     {
-      "time": "23:58",
+      "time": "07:58",
       "priority": "critical",
-      "title": "USD/JPY — Intervention Risk + Downside Put Skew",
-      "text": "USD/JPY trades at 159.61, holding above its SMA20/50/200 cluster at 159.09, 158.35, and 158.93 with an intact daily uptrend. SOFR at 3.98% vs TONA at 1.23% generates a +275bp carry spread supporting the dollar, but 160.00 remains the key level that has previously triggered official verbal warnings. JPY speculative positioning shows Leveraged Funds net short at −13,909 contracts, sitting at the 96th percentile of its 52-week range (z +1.52), reflecting stretched spec short exposure. The options market is heavily pricing downside tail risk rather than upside continuation, with the 1-month 25-delta Risk Reversal printing a strong put skew of −1.71 alongside an implied volatility of 6.8% versus 30-day realized volatility of 5.4%. This sharp divergence between spot grinding higher and options paying up for downside protection points to acute asymmetry around the 160.00 barrier. Trade bias: Neutral USD/JPY; carry upside capped by intervention sensitivity. Catalyst: next BoJ meeting (mkt: 69% hike priced) on 18 Dec determines the policy rate path. Risk: Sustained break above 160.00 without official pushback allows carry momentum to extend.",
+      "title": "USD/JPY — Crowded Carry + Intervention Risk",
+      "text": "USD/JPY trades at 159.75, holding above its SMA20/50/200 cluster at 159.09/158.35/159.00 in a sustained uptrend. The SOFR 3.98% vs TONA 1.23% OIS carry differential provides a +275bp yield cushion that sustains the baseline bid, but 160.00 remains the key level that has previously triggered BoJ verbal warnings and intervention risk rises on a break above that boundary. Option markets reflect this elevated downside risk with 25d risk reversals printing at −1.71, indicating heavy demand for JPY call/USD put protection despite the bullish spot momentum. CFTC data shows Leveraged Funds net short JPY at −13,909 contracts, representing the 96th percentile of its 52-week range (z=+1.52σ), which confirms carry positioning is heavily crowded. With VIX at 22.0 (elevated volatility), cross-asset stress is heightened, leaving the crowded carry trade vulnerable to a sharp unwind if intervention materializes. Trade bias: Long USD/JPY, carry-supported but constrained by intervention risk at 160.00. Catalyst: US ISM Manufacturing PMI today at 15:00 UTC. Risk: Verbal or direct BoJ intervention forces an aggressive unwinding of spec shorts back toward 158.00.",
       "evidence": [
-        "USD/JPY: 159.61",
-        "USDJPY 25d RR: -1.71",
-        "SOFR 3.98% vs TONA 1.23% — +275bp"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "not_directional",
-        "pair": "USD/JPY"
-      }
-    },
-    {
-      "time": "23:55",
-      "priority": "warning",
-      "title": "USD/SEK — G10 Bilateral Theme + Policy Divergence",
-      "text": "The G10 Currency Strength Scorecard flags a bilateral theme as USD leads the G10 basket with a 1-week average gain of +0.583% across 9 pairs, while SEK lags at −0.456% across 2 pairs, generating an active spread of 1.039%. USD/SEK spot trades at 10.296, positioned above its SMA20 at 10.064, SMA50 at 9.990, and SMA200 at 9.575 with the daily uptrend firmly established. Central bank policy stances directly reinforce this wedge: the Fed holds rates at 4.00% with a market hike bias, whereas the Riksbank holds at 1.75% with a market bias toward cuts, generating a 225bp nominal policy advantage for the dollar. While SEK maintains a strong positive Economic Surprise Index of +17.2, broad dollar momentum driven by tighter Fed rate expectations continues to dominate cross-asset flows. Trade bias: Long USD/SEK; policy rate divergence supports continued strength. Catalyst: Next Riksbank meeting on 22 Dec where cut pricing will be tested. Risk: Bilateral scorecard spread compresses below 0.80% as US rates soften.",
-      "evidence": [
-        "USD 1W avg: +0.583% (n=9)",
-        "SEK 1W avg: -0.456% (n=2)",
-        "G10 spread: 1.039%"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "unverified",
-        "pair": "USD/SEK",
-        "direction": 1
-      }
-    },
-    {
-      "time": "23:52",
-      "priority": "warning",
-      "title": "NZD/USD — Retail Divergence + BEER Undervaluation",
-      "text": "NZD/USD trades at 0.5429, pinned below its falling SMA20 at 0.5524, SMA50 at 0.5597, and SMA200 at 0.5784 in an entrenched downtrend. CFTC positioning shows institutional Leveraged Funds hold a net short position of −21,334 contracts (27.8% long), while retail sentiment on Retail sentiment data prints an extreme 91% long bias. This severe divergence between institutional positioning and retail bottom-fishing creates an acute squeeze risk if the prevailing downtrend extends. The fundamental backdrop leans against the pair as SOFR at 3.98% vs OCR at 2.75% yields a +123bp carry advantage favoring the dollar, reinforced by a negative New Zealand ESI reading of −12.6. Counter-trend mean reversion is flagged by the BEER misvaluation model, which classifies the pair as cheap at z = −2.71σ against fair value of 0.5544. Trade bias: Bearish NZD/USD; retail capitulation risk points toward continued downside pressure. Catalyst: next RBNZ meeting (mkt: 76% hike priced) on 9 Dec. Risk: A close back above the 20-day moving average at 0.5524 invalidates the bearish momentum setup.",
-      "evidence": [
-        "NZD/USD: 0.5429",
-        "NZD retail sentiment: 91% long",
-        "NZD COT LF net: -21,334"
+        "USD/JPY OIS spread: +275bp (SOFR 3.98% vs TONA 1.23%)",
+        "JPY COT LF net: −13,909 (pctl 96, z +1.52)",
+        "USD/JPY 25d RR: −1.71"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "unconfirmed",
-        "pair": "NZD/USD",
+        "pair": "USD/JPY",
+        "direction": 1,
+        "supports": [
+          "technical regime points with the stated direction"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-11-30"
+        }
+      }
+    },
+    {
+      "time": "07:55",
+      "priority": "warning",
+      "title": "EUR/USD — Rates Divergence + BEER Misvaluation",
+      "text": "EUR/USD trades at 1.0911, remaining below its SMA20/50/200 cluster at 1.1048/1.1167/1.1479 with the falling 20-day moving average reinforcing the broader downtrend. The rate gap heavily favors the dollar, as Fed policy at 4.00% vs ECB at 2.65% generates a +135bp carry advantage (+154bp on an OIS basis via SOFR 3.98% vs €STR 2.44%). However, spot has stretched to a BEER fair-value misvaluation of z=−2.58σ (spot 1.0911 vs model fair value 1.1070), signaling significant structural undervaluation. CFTC Leveraged Funds are net short EUR at −82,591 contracts, but a WoW shift of +23,300 contracts indicates short covering is emerging at these lower bounds. Trade bias: Bearish EUR/USD, driven by CB rate differentials, though stretched model valuation limits downside momentum. Catalyst: Euro Area CPI at 10:00 UTC today. Risk: Euro Area inflation surprises higher, triggering aggressive short covering toward the SMA20 at 1.1048.",
+      "evidence": [
+        "EUR/USD OIS spread: +154bp (SOFR 3.98% vs €STR 2.44%)",
+        "EUR/USD BEER z-score: −2.58σ (spot 1.0911 vs FV 1.1070)",
+        "EUR COT LF net: −82,591 (WoW +23,300)"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unconfirmed",
+        "pair": "EUR/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction"
@@ -62,19 +56,46 @@
       }
     },
     {
-      "time": "23:48",
+      "time": "07:51",
       "priority": "warning",
-      "title": "EUR/USD — Carry Disadvantage + Technical Breakdown",
-      "text": "EUR/USD trades at 1.0887, extending below its falling SMA20 at 1.1048, SMA50 at 1.1167, and SMA200 at 1.1482, remaining extended 2.65 ATR beneath the 20-day moving average. Overnight index swap differentials heavily favor the dollar, with SOFR at 3.98% versus €STR at 2.44%, yielding for USD. Real policy rates further accentuate this divide, standing at +1.89% in the US against +0.52% in the Eurozone. CFTC data shows institutional Leveraged Funds net short EUR by −82,591 contracts, though WoW covering of +23,300 contracts has pulled the 52-week percentile to 19 (z −1.05). With the 1-month 25-delta Risk Reversal maintaining a mild put skew of −0.36 and ATM implied volatility at 6.0% against HV30 of 5.5% (VRP +0.5%), the options market reflects steady demand for downside hedges into major upcoming event risk. Trade bias: Bearish EUR/USD; persistent carry drag favors dollar upside on rallies. Catalyst: Euro Area CPI y/y release at 10:00 UTC followed by US ISM Manufacturing at 15:00 UTC. Risk: Eurozone headline inflation prints significantly above the 3.6% forecast, forcing an aggressive hawkish repricing for the ECB.",
+      "title": "AUD/USD — Positioning Exhaustion + Options Skew",
+      "text": "AUD/USD trades at 0.6646, positioned below its SMA20/50/200 cluster at 0.6764/0.6905/0.7033 with the downtrend firmly intact. While RBA policy at 4.85% vs Fed at 4.00% offers an 85bp AUD carry premium (87bp via AONIA 4.85% vs SOFR 3.98%), spot price action continues to drift lower. CFTC data shows Leveraged Funds net long AUD at +23,902 contracts, sitting at just the 13th percentile of its 52-week range (z=−1.18σ) after a WoW reduction of −2,241 contracts, confirming institutional positioning liquidation. Options markets show a 25d risk reversal of −1.22, reflecting persistent downside put demand. Furthermore, retail sentiment sits at 77% long while ESI prints at −10.1, indicating macro data weakness is overpowering the nominal carry advantage. Trade bias: Bearish AUD/USD, as institutional long liquidation overrides carry support. Catalyst: Australia GDP q/q at 00:30 UTC. Risk: Australia GDP beats expectations, halting long liquidation and prompting a bounce toward 0.6700.",
       "evidence": [
-        "SOFR 3.98% vs €STR 2.44% — +154bp",
-        "EUR/USD: 1.0887",
-        "EUR LF net: -82,591 (pctl 19)"
+        "AUD OIS spread: −87bp (SOFR 3.98% vs AONIA 4.85%)",
+        "AUD COT LF net: +23,902 (pctl 13, z −1.18)",
+        "AUD/USD 25d RR: −1.22"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "unconfirmed",
-        "pair": "EUR/USD",
+        "pair": "AUD/USD",
+        "direction": -1,
+        "supports": [
+          "technical regime points with the stated direction"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-11-30"
+        }
+      }
+    },
+    {
+      "time": "07:46",
+      "priority": "info",
+      "title": "NZD/USD — Retail Divergence + Vol Risk Premium",
+      "text": "NZD/USD holds at 0.5438, trading below its SMA20/50/200 cluster at 0.5524/0.5597/0.5782 as the primary downtrend accelerates. Fed policy at 4.00% vs RBNZ at 2.75% provides a +125bp USD carry premium, reinforcing structural downside pressures. Retail sentiment data retail sentiment shows an extreme 91% long positioning, sharply diverging from CFTC Leveraged Funds who maintain a net short of −21,334 contracts. This institutional vs retail divergence highlights strong contrarian capitulation risk for retail longs if lower lows are cleared. BEER model metrics rank NZD/USD as severely cheap at z=−2.71σ (spot 0.5438 vs fair value 0.5544), while ESI prints at −12.6, illustrating persistent economic data misses. Trade bias: Bearish NZD/USD, aligned with institutional positioning and negative carry against retail sentiment. Catalyst: US ISM Manufacturing PMI today at 15:00 UTC. Risk: Oversold technical conditions and BEER model mean-reversion trigger a short-squeeze back toward 0.5500.",
+      "evidence": [
+        "NZD/USD retail sentiment: 91% long / 9% short",
+        "NZD COT LF net: −21,334 (pctl 37)",
+        "NZD/USD BEER z-score: −2.71σ"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unconfirmed",
+        "pair": "NZD/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction"
