@@ -1,143 +1,10 @@
 {
-  "generatedAt": "2026-11-30T23:31:06Z",
+  "generatedAt": "2026-12-01T04:49:01Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 84,
+  "aliasCount": 77,
   "aliases": [
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Coincident Index",
-      "secondary_title": "Japan Coincident Index Prel",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-09",
-          "forecast_primary": 120.0,
-          "forecast_secondary": 118.0,
-          "actual_primary": 119.5,
-          "actual_secondary": 119.5,
-          "previous_primary": 118.8,
-          "previous_secondary": 118.8,
-          "actual_secondary_raw": "119.5",
-          "forecast_secondary_raw": "118",
-          "previous_secondary_raw": "118.8"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Leading Index",
-      "secondary_title": "Japan Leading Economic Index Prel",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-09",
-          "forecast_primary": 118.4,
-          "forecast_secondary": 117.0,
-          "actual_primary": 116.4,
-          "actual_secondary": 116.4,
-          "previous_primary": 118.0,
-          "previous_secondary": 118.0,
-          "actual_secondary_raw": "116.4",
-          "forecast_secondary_raw": "117",
-          "previous_secondary_raw": "118.0"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Wholesale Inventories m/m",
-      "secondary_title": "United States Wholesale Inventories MoM",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-09",
-          "forecast_primary": 0.6,
-          "forecast_secondary": 0.6,
-          "actual_primary": 0.7,
-          "actual_secondary": 0.7,
-          "previous_primary": 0.6,
-          "previous_secondary": 0.6,
-          "actual_secondary_raw": "0.7%",
-          "forecast_secondary_raw": "0.6%",
-          "previous_secondary_raw": "0.6%"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Wholesale Sales m/m",
-      "secondary_title": "United States Wholesale Sales MoM",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-09",
-          "forecast_primary": 1.3,
-          "forecast_secondary": null,
-          "actual_primary": 2.8,
-          "actual_secondary": 2.8,
-          "previous_primary": 1.8,
-          "previous_secondary": 2.0,
-          "actual_secondary_raw": "2.8%",
-          "forecast_secondary_raw": null,
-          "previous_secondary_raw": "2%"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Household Spending y/y",
-      "secondary_title": "Japan Household Spending YoY",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-09",
-          "forecast_primary": -2.1,
-          "forecast_secondary": 0.1,
-          "actual_primary": -6.8,
-          "actual_secondary": -6.8,
-          "previous_primary": -3.1,
-          "previous_secondary": -3.1,
-          "actual_secondary_raw": "-6.8%",
-          "forecast_secondary_raw": "0.1%",
-          "previous_secondary_raw": "-3.1%"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Household Spending m/m",
-      "secondary_title": "Japan Household Spending MoM",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-09",
-          "forecast_primary": 0.8,
-          "forecast_secondary": 0.3,
-          "actual_primary": -2.8,
-          "actual_secondary": -2.8,
-          "previous_primary": 0.1,
-          "previous_secondary": 0.1,
-          "actual_secondary_raw": "-2.8%",
-          "forecast_secondary_raw": "0.3%",
-          "previous_secondary_raw": "0.1%"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "BoJ Bank Lending y/y",
-      "secondary_title": "Japan Bank Lending YoY",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-09",
-          "forecast_primary": 5.3,
-          "forecast_secondary": 5.4,
-          "actual_primary": 5.2,
-          "actual_secondary": 5.2,
-          "previous_primary": 5.3,
-          "previous_secondary": 5.2,
-          "actual_secondary_raw": "5.2%",
-          "forecast_secondary_raw": "5.4%",
-          "previous_secondary_raw": "5.2%"
-        }
-      }
-    },
     {
       "currency": "JPY",
       "primary_title": "Japan Economy Watchers Index for Current Conditions",
@@ -1203,44 +1070,6 @@
       }
     },
     {
-      "currency": "NZD",
-      "primary_title": "New Zealand ANZ Business Confidence",
-      "yahoo_title": "ANZ Business Outlook*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-30",
-          "forecast_primary": 43.0,
-          "forecast_yahoo": null,
-          "actual_primary": 57.0,
-          "actual_yahoo": 57.0,
-          "previous_primary": 52.5,
-          "previous_yahoo": 52.5,
-          "actual_yahoo_raw": "57",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "52.5"
-        }
-      }
-    },
-    {
-      "currency": "NZD",
-      "primary_title": "New Zealand ANZ Activity Outlook",
-      "yahoo_title": "ANZ Own Activity*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-30",
-          "forecast_primary": 43.8,
-          "forecast_yahoo": null,
-          "actual_primary": 49.6,
-          "actual_yahoo": 49.6,
-          "previous_primary": 46.2,
-          "previous_yahoo": 46.2,
-          "actual_yahoo_raw": "49.6",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "46.2"
-        }
-      }
-    },
-    {
       "currency": "AUD",
       "primary_title": "Australia Business Inventories q/q",
       "yahoo_title": "Business Inventories",
@@ -1522,6 +1351,44 @@
           "actual_yahoo_raw": "6.8",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "13.4"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Unemployment Rate",
+      "yahoo_title": "Unemployment Rate",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 2.4,
+          "actual_yahoo": 2.4,
+          "previous_primary": null,
+          "previous_yahoo": 2.4,
+          "actual_yahoo_raw": "2.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.4"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Jobs to Applicants Ratio",
+      "yahoo_title": "Jobs/Applicants Ratio",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-30",
+          "forecast_primary": 1.19,
+          "forecast_yahoo": null,
+          "actual_primary": 1.19,
+          "actual_yahoo": 1.19,
+          "previous_primary": 1.19,
+          "previous_yahoo": 1.19,
+          "actual_yahoo_raw": "1.19",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "1.19"
         }
       }
     },
