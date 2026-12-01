@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T04:49:01Z",
+  "generatedAt": "2026-12-01T10:07:06Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 77,
+  "aliasCount": 81,
   "aliases": [
     {
       "currency": "JPY",
@@ -1389,6 +1389,82 @@
           "actual_yahoo_raw": "1.19",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "1.19"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Nationwide Housing Prices MoM",
+      "yahoo_title": "Nationwide house price mm*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-01",
+          "forecast_primary": -0.1,
+          "forecast_yahoo": null,
+          "actual_primary": -0.2,
+          "actual_yahoo": -0.2,
+          "previous_primary": -0.1,
+          "previous_yahoo": 0.0,
+          "actual_yahoo_raw": "-0.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Nationwide Housing Prices YoY",
+      "yahoo_title": "Nationwide house price yy*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-01",
+          "forecast_primary": 0.3,
+          "forecast_yahoo": null,
+          "actual_primary": 0.0,
+          "actual_yahoo": 0.0,
+          "previous_primary": 0.5,
+          "previous_yahoo": 0.5,
+          "actual_yahoo_raw": "0",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.5"
+        }
+      }
+    },
+    {
+      "currency": "SEK",
+      "primary_title": "Sweden Silf/Swedbank Manufacturing PMI",
+      "yahoo_title": "PMI Manufacturing Sect",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-01",
+          "forecast_primary": 58.8,
+          "forecast_yahoo": null,
+          "actual_primary": 59.9,
+          "actual_yahoo": 59.9,
+          "previous_primary": 60.5,
+          "previous_yahoo": 60.5,
+          "actual_yahoo_raw": "59.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "60.5"
+        }
+      }
+    },
+    {
+      "currency": "CHF",
+      "primary_title": "Switzerland procure.ch Manufacturing PMI",
+      "yahoo_title": "Manufacturing PMI",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-01",
+          "forecast_primary": 56.3,
+          "forecast_yahoo": null,
+          "actual_primary": 56.7,
+          "actual_yahoo": 56.7,
+          "previous_primary": 56.7,
+          "previous_yahoo": 56.7,
+          "actual_yahoo_raw": "56.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "56.7"
         }
       }
     },
