@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-01T08:18:48Z",
-  "generatedAt": "2026-12-01T08:18:48Z",
+  "lastUpdate": "2026-12-01T08:46:49Z",
+  "generatedAt": "2026-12-01T08:46:49Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -4121,6 +4121,11 @@
     "EUR/spain s&p global manufacturing pmi": {
       "n": 2,
       "mean": 3.0,
+      "std": 0.707107
+    },
+    "EUR/italy s&p global manufacturing pmi": {
+      "n": 2,
+      "mean": -0.2,
       "std": 0.707107
     },
     "EUR/slovakia harmonised inflation rate yoy prel": {
@@ -101591,7 +101596,7 @@
       "flag": "🇪🇺",
       "event": "Italy S&P Global Manufacturing PMI",
       "impact": "medium",
-      "actual": null,
+      "actual": "50.6",
       "forecast": "50.3",
       "previous": "49.4"
     },
