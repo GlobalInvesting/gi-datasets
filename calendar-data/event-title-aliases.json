@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T12:32:39Z",
+  "generatedAt": "2026-12-02T16:58:06Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 88,
+  "aliasCount": 81,
   "aliases": [
     {
       "currency": "AUD",
@@ -368,115 +368,20 @@
     },
     {
       "currency": "USD",
-      "primary_title": "United States Durable Goods Orders m/m",
-      "yahoo_title": "Durable Goods *",
+      "primary_title": "United States Core PCE Price Index m/m",
+      "yahoo_title": "Monthly Home Price MM",
       "evidence": {
         "yahoo": {
           "dateISO": "2026-11-25",
-          "forecast_primary": -0.7,
+          "forecast_primary": 0.3,
           "forecast_yahoo": null,
-          "actual_primary": 0.2,
-          "actual_yahoo": 0.2,
-          "previous_primary": 1.8,
-          "previous_yahoo": 1.9,
-          "actual_yahoo_raw": "0.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "1.9"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Durable Goods Orders excl. Defense m/m",
-      "yahoo_title": "Durables Ex-Defense MM *",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 0.4,
-          "forecast_yahoo": null,
-          "actual_primary": 0.4,
-          "actual_yahoo": 0.4,
-          "previous_primary": 2.2,
-          "previous_yahoo": 2.3,
-          "actual_yahoo_raw": "0.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "2.3"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Core PCE Price Index y/y",
-      "yahoo_title": "Core PCE Price Index YY*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 3.1,
-          "forecast_yahoo": null,
-          "actual_primary": 3.3,
-          "actual_yahoo": 3.3,
-          "previous_primary": 3.1,
-          "previous_yahoo": 3.1,
-          "actual_yahoo_raw": "3.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "3.1"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States PCE Price Index y/y",
-      "yahoo_title": "PCE Price Index YY *",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 3.6,
-          "forecast_yahoo": null,
-          "actual_primary": 3.8,
-          "actual_yahoo": 3.8,
-          "previous_primary": 3.6,
-          "previous_yahoo": 3.6,
-          "actual_yahoo_raw": "3.8",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "3.6"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Personal Income m/m",
-      "yahoo_title": "Personal Income MM*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 0.4,
-          "forecast_yahoo": null,
-          "actual_primary": 0.7,
-          "actual_yahoo": 0.7,
-          "previous_primary": 0.2,
-          "previous_yahoo": 0.2,
-          "actual_yahoo_raw": "0.7",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.2"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Real PCE m/m",
-      "yahoo_title": "Personal Consump Real MM*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 0.2,
-          "forecast_yahoo": null,
-          "actual_primary": 0.0,
+          "actual_primary": 0.3,
           "actual_yahoo": 0.0,
-          "previous_primary": 0.0,
-          "previous_yahoo": 0.0,
+          "previous_primary": 0.3,
+          "previous_yahoo": 0.3,
           "actual_yahoo_raw": "0",
           "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0"
+          "previous_yahoo_raw": "0.3"
         }
       }
     },
@@ -553,25 +458,6 @@
           "actual_yahoo_raw": "2.6",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "1.7"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States New Home Sales m/m",
-      "yahoo_title": "New Home Sales Chg MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 2.1,
-          "forecast_yahoo": null,
-          "actual_primary": 14.2,
-          "actual_yahoo": 14.2,
-          "previous_primary": -0.6,
-          "previous_yahoo": -0.6,
-          "actual_yahoo_raw": "14.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.6"
         }
       }
     },
@@ -1085,25 +971,6 @@
           "actual_yahoo_raw": "2.2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "3.3"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada GDP m/m",
-      "yahoo_title": "GDP MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-30",
-          "forecast_primary": 0.0,
-          "forecast_yahoo": null,
-          "actual_primary": -0.3,
-          "actual_yahoo": -0.3,
-          "previous_primary": 0.0,
-          "previous_yahoo": 0.0,
-          "actual_yahoo_raw": "-0.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0"
         }
       }
     },
