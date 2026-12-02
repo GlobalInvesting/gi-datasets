@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T03:19:27Z",
+  "generatedAt": "2026-12-02T08:09:38Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 87,
+  "aliasCount": 88,
   "aliases": [
     {
       "currency": "AUD",
@@ -1553,7 +1553,7 @@
           "dateISO": "2026-12-02",
           "forecast_primary": -0.1,
           "forecast_yahoo": null,
-          "actual_primary": null,
+          "actual_primary": 3.1,
           "actual_yahoo": 3.1,
           "previous_primary": -0.3,
           "previous_yahoo": -0.3,
@@ -1572,13 +1572,32 @@
           "dateISO": "2026-12-02",
           "forecast_primary": 0.4,
           "forecast_yahoo": null,
-          "actual_primary": null,
+          "actual_primary": 0.6,
           "actual_yahoo": 0.6,
           "previous_primary": 0.5,
           "previous_yahoo": 0.5,
           "actual_yahoo_raw": "0.6",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.5"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Consumer Confidence Index",
+      "yahoo_title": "Consumer Confid. Index*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-02",
+          "forecast_primary": 34.8,
+          "forecast_yahoo": null,
+          "actual_primary": 34.5,
+          "actual_yahoo": 34.5,
+          "previous_primary": 35.0,
+          "previous_yahoo": 35.0,
+          "actual_yahoo_raw": "34.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "35"
         }
       }
     },
