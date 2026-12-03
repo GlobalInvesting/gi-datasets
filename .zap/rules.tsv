@@ -1,11 +1,11 @@
-# ZAP Scan Rules — Supresiones para globalinvesting.github.io
-# Formato: ID<TAB>IGNORE/WARN/FAIL<TAB>URL regex<TAB>Alert name
+# ZAP scan rules - suppressions for global-investing.pages.dev
+# Format: ID<TAB>IGNORE/WARN/FAIL<TAB>URL regex<TAB>Alert name
 # Ref: https://www.zaproxy.org/docs/alerts/
 
-# AdSense carga third-party scripts — informativo, no crítico
+# Third-party ad scripts - informational only
 10098	IGNORE	.*pagead2.googlesyndication.*	Cross-Domain JavaScript Source File Inclusion
-# GitHub Pages no permite configurar headers custom — will be fixed with Netlify
-10038	WARN	.*globalinvesting.github.io.*	Content Security Policy (CSP) Header Not Set
-10020	WARN	.*globalinvesting.github.io.*	Missing Anti-clickjacking Header
-# Google Fonts — fuente externa conocida y segura
+# Response headers on the static host are tracked as warnings until a headers file is added
+10038	WARN	.*global-investing.pages.dev.*	Content Security Policy (CSP) Header Not Set
+10020	WARN	.*global-investing.pages.dev.*	Missing Anti-clickjacking Header
+# Google Fonts - known external source
 10098	IGNORE	.*fonts.googleapis.*	Cross-Domain JavaScript Source File Inclusion
