@@ -1,67 +1,10 @@
 {
-  "generatedAt": "2026-12-02T16:58:06Z",
+  "generatedAt": "2026-12-03T08:02:05Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 81,
+  "aliasCount": 79,
   "aliases": [
-    {
-      "currency": "AUD",
-      "primary_title": "Australia Home Loans m/m",
-      "secondary_title": "Australia Home Loans QoQ",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-11",
-          "forecast_primary": 1.1,
-          "forecast_secondary": -6.0,
-          "actual_primary": -5.3,
-          "actual_secondary": -5.3,
-          "previous_primary": -1.9,
-          "previous_secondary": -2.0,
-          "actual_secondary_raw": "-5.3%",
-          "forecast_secondary_raw": "-6.0%",
-          "previous_secondary_raw": "-2.0%"
-        }
-      }
-    },
-    {
-      "currency": "AUD",
-      "primary_title": "Australia Investment Housing Loans m/m",
-      "secondary_title": "Australia Investment Lending for Homes",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-11",
-          "forecast_primary": null,
-          "forecast_secondary": -14.0,
-          "actual_primary": -32.3,
-          "actual_secondary": -32.3,
-          "previous_primary": -10.2,
-          "previous_secondary": -11.2,
-          "actual_secondary_raw": "-32.3%",
-          "forecast_secondary_raw": "-14.0%",
-          "previous_secondary_raw": "-11.2%"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Machine Tool Orders y/y",
-      "secondary_title": "Japan Machine Tool Orders YoY",
-      "evidence": {
-        "secondary": {
-          "dateISO": "2026-11-11",
-          "forecast_primary": null,
-          "forecast_secondary": 54.5,
-          "actual_primary": 42.5,
-          "actual_secondary": 42.5,
-          "previous_primary": 60.4,
-          "previous_secondary": 60.4,
-          "actual_secondary_raw": "42.5%",
-          "forecast_secondary_raw": "54.5%",
-          "previous_secondary_raw": "60.4%"
-        }
-      }
-    },
     {
       "currency": "GBP",
       "primary_title": "United Kingdom GDP Growth Rate YoY Prel",
@@ -1465,6 +1408,25 @@
           "actual_yahoo_raw": "34.5",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "35"
+        }
+      }
+    },
+    {
+      "currency": "SEK",
+      "primary_title": "Sweden Silf/Swedbank Services PMI",
+      "yahoo_title": "PMI Services*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-03",
+          "forecast_primary": 56.6,
+          "forecast_yahoo": null,
+          "actual_primary": 53.7,
+          "actual_yahoo": 53.7,
+          "previous_primary": 55.7,
+          "previous_yahoo": 55.7,
+          "actual_yahoo_raw": "53.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "55.7"
         }
       }
     },
