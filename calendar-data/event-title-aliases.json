@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T15:13:19Z",
+  "generatedAt": "2026-12-04T19:20:02Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 82,
+  "aliasCount": 86,
   "aliases": [
     {
       "currency": "JPY",
@@ -1446,6 +1446,82 @@
           "actual_yahoo_raw": "64.7",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "64.8"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Michigan Consumer Sentiment",
+      "yahoo_title": "U Mich Sentiment Prelim",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-04",
+          "forecast_primary": 53.8,
+          "forecast_yahoo": null,
+          "actual_primary": 55.7,
+          "actual_yahoo": 55.7,
+          "previous_primary": 51.5,
+          "previous_yahoo": 51.5,
+          "actual_yahoo_raw": "55.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "51.5"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Michigan Consumer Expectations",
+      "yahoo_title": "U Mich Expectations Prelim",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-04",
+          "forecast_primary": 49.4,
+          "forecast_yahoo": null,
+          "actual_primary": 58.8,
+          "actual_yahoo": 58.8,
+          "previous_primary": 52.9,
+          "previous_yahoo": 52.9,
+          "actual_yahoo_raw": "58.8",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "52.9"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Michigan Current Conditions",
+      "yahoo_title": "U Mich Conditions Prelim",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-04",
+          "forecast_primary": 48.5,
+          "forecast_yahoo": null,
+          "actual_primary": 50.8,
+          "actual_yahoo": 50.8,
+          "previous_primary": 49.4,
+          "previous_yahoo": 49.4,
+          "actual_yahoo_raw": "50.8",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "49.4"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Michigan 5-Year Inflation Expectations",
+      "yahoo_title": "U Mich 5-Yr Inf Prelim",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-04",
+          "forecast_primary": 3.4,
+          "forecast_yahoo": null,
+          "actual_primary": 3.2,
+          "actual_yahoo": 3.2,
+          "previous_primary": 3.3,
+          "previous_yahoo": 3.3,
+          "actual_yahoo_raw": "3.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.3"
         }
       }
     },
