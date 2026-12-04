@@ -1,30 +1,22 @@
 {
-  "netPosition": 100524,
-  "longPositions": 122585,
-  "shortPositions": 22061,
+  "netPosition": 92562,
+  "longPositions": 121284,
+  "shortPositions": 28722,
   "positionCategory": "Managed Money (speculative)",
   "secondaryCategory": "Swap Dealers",
   "tertiaryCategory": "Producer/Merchant/Processor/User (commercial hedgers)",
   "assetClass": "commodity",
   "displayName": "Gold",
-  "openInterestTotal": 521746,
+  "openInterestTotal": 511186,
   "contractMultiplier": 100,
   "contractUnit": "TROY OUNCES",
-  "assetManagerNet": -170451,
-  "assetManagerLong": 20294,
-  "assetManagerShort": 190745,
-  "dealerNet": -6070,
-  "dealerLong": 16322,
-  "dealerShort": 22392,
+  "assetManagerNet": -167745,
+  "assetManagerLong": 25173,
+  "assetManagerShort": 192918,
+  "dealerNet": 791,
+  "dealerLong": 16904,
+  "dealerShort": 16113,
   "history": [
-    {
-      "weekEnding": "2016-11-29",
-      "levNet": 103392,
-      "levLong": 159758,
-      "levShort": 56366,
-      "assetManagerNet": -72487,
-      "dealerNet": -87500
-    },
     {
       "weekEnding": "2016-12-06",
       "levNet": 80814,
@@ -4192,12 +4184,20 @@
       "levShort": 22061,
       "assetManagerNet": -170451,
       "dealerNet": -6070
+    },
+    {
+      "weekEnding": "2026-12-01",
+      "levNet": 92562,
+      "levLong": 121284,
+      "levShort": 28722,
+      "assetManagerNet": -167745,
+      "dealerNet": 791
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/other_lof.htm",
-  "reportDate": "2026-12-01",
-  "lastUpdate": "2026-12-01",
-  "weekEnding": "2026-11-24"
+  "reportDate": "2026-12-04",
+  "lastUpdate": "2026-12-04",
+  "weekEnding": "2026-12-01"
 }

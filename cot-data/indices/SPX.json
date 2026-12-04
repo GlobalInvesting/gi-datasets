@@ -1,21 +1,21 @@
 {
-  "netPosition": -197038,
-  "longPositions": 229791,
-  "shortPositions": 426829,
+  "netPosition": -217247,
+  "longPositions": 190781,
+  "shortPositions": 408028,
   "positionCategory": "Leveraged Funds (speculative)",
   "secondaryCategory": "Asset Manager/Institutional",
   "tertiaryCategory": "Dealer/Intermediary",
   "assetClass": "equityIndex",
   "displayName": "S&P 500",
-  "openInterestTotal": 3351814,
+  "openInterestTotal": 3137454,
   "contractMultiplier": 50,
   "contractUnit": "USD",
-  "assetManagerNet": 908206,
-  "assetManagerLong": 1143470,
-  "assetManagerShort": 235264,
-  "dealerNet": -856784,
-  "dealerLong": 192420,
-  "dealerShort": 1049204,
+  "assetManagerNet": 931557,
+  "assetManagerLong": 1151675,
+  "assetManagerShort": 220118,
+  "dealerNet": -824582,
+  "dealerLong": 158696,
+  "dealerShort": 983278,
   "history": [
     {
       "weekEnding": "2022-02-08",
@@ -2024,12 +2024,20 @@
       "levShort": 426829,
       "assetManagerNet": 908206,
       "dealerNet": -856784
+    },
+    {
+      "weekEnding": "2026-12-01",
+      "levNet": -217247,
+      "levLong": 190781,
+      "levShort": 408028,
+      "assetManagerNet": 931557,
+      "dealerNet": -824582
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/financial_lof.htm",
-  "reportDate": "2026-12-01",
-  "lastUpdate": "2026-12-01",
-  "weekEnding": "2026-11-24"
+  "reportDate": "2026-12-04",
+  "lastUpdate": "2026-12-04",
+  "weekEnding": "2026-12-01"
 }

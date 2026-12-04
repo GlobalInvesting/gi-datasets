@@ -1,30 +1,22 @@
 {
-  "netPosition": -75127,
-  "longPositions": 33528,
-  "shortPositions": 108655,
+  "netPosition": -68617,
+  "longPositions": 30824,
+  "shortPositions": 99441,
   "positionCategory": "Leveraged Funds (speculative)",
   "secondaryCategory": "Asset Manager/Institutional",
   "tertiaryCategory": "Dealer/Intermediary",
   "assetClass": "currency",
   "displayName": null,
-  "openInterestTotal": 437104,
+  "openInterestTotal": 396728,
   "contractMultiplier": 100000,
   "contractUnit": "CAD",
-  "assetManagerNet": 9979,
-  "assetManagerLong": 114876,
-  "assetManagerShort": 104897,
-  "dealerNet": 69406,
-  "dealerLong": 151027,
-  "dealerShort": 81621,
+  "assetManagerNet": -26987,
+  "assetManagerLong": 78017,
+  "assetManagerShort": 105004,
+  "dealerNet": 99827,
+  "dealerLong": 163135,
+  "dealerShort": 63308,
   "history": [
-    {
-      "weekEnding": "2016-11-29",
-      "levNet": -28278,
-      "levLong": 10635,
-      "levShort": 38913,
-      "assetManagerNet": 14292,
-      "dealerNet": 21687
-    },
     {
       "weekEnding": "2016-12-06",
       "levNet": -23701,
@@ -4192,12 +4184,20 @@
       "levShort": 108655,
       "assetManagerNet": 9979,
       "dealerNet": 69406
+    },
+    {
+      "weekEnding": "2026-12-01",
+      "levNet": -68617,
+      "levLong": 30824,
+      "levShort": 99441,
+      "assetManagerNet": -26987,
+      "dealerNet": 99827
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/financial_lof.htm",
-  "reportDate": "2026-12-01",
-  "lastUpdate": "2026-12-01",
-  "weekEnding": "2026-11-24"
+  "reportDate": "2026-12-04",
+  "lastUpdate": "2026-12-04",
+  "weekEnding": "2026-12-01"
 }
