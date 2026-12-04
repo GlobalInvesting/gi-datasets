@@ -1,15 +1,18 @@
 {
-  "generated_at": "2026-12-04T16:05:22Z",
+  "generated_at": "2026-12-04T22:08:22Z",
   "signals": [
     {
-      "time": "15:58",
+      "time": "20:56",
       "priority": "critical",
-      "title": "USD/CHF — G10 Bilateral Theme + Carry",
-      "text": "USD outperforms the G10 basket with a 1W average gain of +1.080% across 9 pairs, while CHF anchors the laggard board at -1.107% across 6 pairs, generating a wide 2.187% bilateral spread. USD/CHF trades at 0.8508, holding entirely above its rising SMA20/50/200 moving-average cluster at 0.8374, 0.8314, and 0.8065 in an established uptrend. A massive nominal policy differential between Fed 4.00% and SNB 0.00% delivers a +400bp carry advantage to the dollar, reinforced by a real rate gap of +1.81% versus -1.02%. CFTC positioning highlights persistent CHF vulnerability with Leveraged Funds net short -18,502 contracts at the 10th percentile of its 52-week range. Although November US Nonfarm Payrolls missed expectations at -6k versus 37k expected, prompt dollar dips found swift absorption as the structural carry imbalance remains decisive. Trade bias: Long USD/CHF; massive policy carry spread sustains upward trend structure. Catalyst: SNB meeting 10 Dec — hold priced. Risk: A daily close below the SMA20 at 0.8374 invalidates near-term upside momentum.",
+      "title": "USD/CHF — G10 Bilateral Theme + Policy Divergence",
+      "text": "USD outperforms all G10 peers while CHF lags sharply across the board, driving USD/CHF Friday close to 0.8525 amid an extreme 2.415% bilateral performance spread. Substantial carry divergence supports the upside through a +400bp policy rate differential and a +450bp 2Y yield advantage, though BEER model valuation shows spot extended at +2.91σ above fair value alongside a surprise November US non-farm payroll contraction of -6k. The Fed meeting on 9 Dec resolves policy trajectory heading into year-end. Trade bias: Bullish USD/CHF into the open; carry buffer and bilateral momentum favor base strength. Catalyst: Fed meeting on 9 Dec with market hike bias. Risk: Fed signals policy pause on back of -6k payroll contraction, triggering rich BEER misvaluation mean-reversion below 0.8390 SMA20.",
       "evidence": [
-        "USD 1W avg: +1.080% (n=9)",
-        "CHF 1W avg: -1.107% (n=6)",
-        "G10 spread: 2.187%"
+        "USD 1W avg: +1.203% (n=9)",
+        "CHF 1W avg: -1.212% (n=6)",
+        "G10 spread: 2.415%",
+        "USD/CHF carry: +400bp (Fed 4.00% vs SNB 0.00%)",
+        "US Nov NFP: -6K vs +90K exp",
+        "USD/CHF BEER misvaluation: z=+2.91σ"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -18,98 +21,122 @@
         "direction": 1,
         "supports": [
           "technical regime points with the stated direction",
-          "price moved 3.1 ATR with it over five sessions"
+          "price moved 2.8 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-12-03"
+          "asof": "2026-12-04"
         }
       }
     },
     {
-      "time": "15:55",
-      "priority": "critical",
-      "title": "USD/JPY — Carry Premium + Elevated Options Vol",
-      "text": "USD/JPY trades at 160.54, holding above its breakout resistance and the SMA20/50/200 cluster at 159.47, 158.51, and 159.07. Spot remains above the critical 160.00 threshold where Ministry of Finance verbal pushback previously emerged, keeping intervention risk elevated on sustained extension. Fed 4.00% against BoJ 1.25% provides a +276bp OIS carry spread (SOFR 3.99% versus TONA 1.23%) that anchors the long-carry structure. Options markets are pricing significant defense, with 1M implied volatility running at 7.6% against a 4.5% 30-day realized volatility, generating an elevated vol risk premium of +3.1%. Concurrently, 25-delta risk reversals print at -1.43, demonstrating active institutional demand for downside put protection despite the prevailing spot uptrend. Trade bias: Long USD/JPY; robust carry differential dominates while VIX sits at 21.0. Catalyst: BoJ meeting 18 Dec — hike pricing active. Risk: A sharp reversal breaking below the SMA20 at 159.47 confirms intervention or acute carry liquidation.",
-      "evidence": [
-        "Fed 4.00% vs BoJ 1.25% — 275bp",
-        "USD/JPY IV: 7.6% vs HV30: 4.5% (VRP +3.1%)",
-        "USD/JPY: 160.54"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/JPY",
-        "direction": 1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.7 ATR with it over five sessions"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-03"
-        }
-      }
-    },
-    {
-      "time": "15:52",
+      "time": "20:30",
       "priority": "warning",
-      "title": "EUR/USD — Trend Exhaustion + Real Yield Drag",
-      "text": "EUR/USD trades at 1.0842, remaining trapped below its declining SMA20/50/200 moving-average structure at 1.0991, 1.1133, and 1.1464 with trend structure extended 2.94 ATR below the 20-day average. The Fed policy rate at 4.00% against the ECB at 2.65% maintains a +135bp nominal yield advantage for the dollar, alongside a +155bp OIS spread favoring SOFR over €STR. The 2Y sovereign yield differential stands at -176bp against the euro, widening by 15bp in the dollar's favor over the trailing 5 sessions. On the positioning front, CFTC data shows EUR Leveraged Funds net short -82,591 contracts, though a WoW short covering of +23,300 contracts highlights fading downward momentum following weak US Nonfarm Payrolls at -6k. Spot holds below the 20-day moving average, confirming that broader policy divergence keeps technical rallies contained. Trade bias: Bearish EUR/USD; persistent rate spread caps counter-trend rebounds. Catalyst: ECB meeting 17 Dec — rate decision. Risk: A sustained daily close back above the SMA20 at 1.0991 halts the broader medium-term downtrend.",
+      "title": "EUR/USD — Crowded Leveraged Net Short Unwind Risk",
+      "text": "EUR COT leveraged funds net short stands at -91,490 contracts (32.6% long, 15th percentile), creating crowded-short squeeze risk after EUR/USD closed Friday at 1.0831. Bearish trend structure remains intact with spot trading below its 20-day, 50-day, and 200-day SMAs, but BEER fair value model flags EUR/USD as undervalued at -1.86σ below model fair value of 1.0939. The upcoming ECB meeting on 17 Dec and Fed meeting on 9 Dec will settle the 155bp OIS carry imbalance. Trade bias: Bullish EUR/USD squeeze into Monday open; stretched short positioning limits fresh downside momentum. Catalyst: Fed meeting on 9 Dec following -6K payroll contraction. Risk: Break below 1.0800 psychological support invalidates squeeze setup and resumes multi-week trend descent.",
       "evidence": [
-        "Fed 4.00% vs ECB 2.65% — 135bp",
-        "DE-US 2Y spread: -176bp (5D Δ -15bp)",
-        "EUR LF net: -82,591 (WoW +23,300)"
+        "EUR COT LF net: -91,490 (32.6% long, pctl 15)",
+        "EUR/USD Friday close: 1.0831",
+        "EUR/USD BEER model: z=-1.86σ vs fair value 1.0939",
+        "OIS carry: +155bp favoring USD (SOFR 3.99% vs ESTR 2.44%)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "confirmed",
+        "verdict": "conflicted",
         "pair": "EUR/USD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 2.6 ATR with it over five sessions"
+        "direction": 1,
+        "supports": [],
+        "conflicts": [
+          "technical regime (trend) points against the stated direction",
+          "price moved 1.7 ATR against it over five sessions",
+          "close is already below the last swing low"
         ],
-        "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-12-03"
+          "asof": "2026-12-04"
         }
       }
     },
     {
-      "time": "15:48",
+      "time": "20:30",
       "priority": "warning",
-      "title": "NZD/USD — Retail Extreme + Downtrend Extension",
-      "text": "NZD/USD trades at 0.5389, remaining locked in a pronounced downtrend below its falling SMA20/50/200 cluster at 0.5495, 0.5580, and 0.5773. Leveraged Funds positioning reflects institutional bearishness, sitting net short -21,334 contracts (CFTC, week ending Nov 24) with long interest depressed at 27.8%. In sharp contrast, retail sentiment has reached an extreme reading of 94% long versus 6% short, heavily fading the structural trend. This creates a severe institutional-versus-retail divergence that compounds downside squeeze vulnerability as dip buyers face capitulation. Fundamental headwind is reinforced by a -12.6 Economic Surprise Index read for the kiwi and a +125bp nominal rate differential favoring the Fed (4.00%) over the RBNZ (2.75%). Trade bias: Short NZD/USD; retail long crowding creates capitulation risk into technical downtrend. Catalyst: RBNZ meeting 9 Dec — hike pricing in focus. Risk: A close back above the SMA20 at 0.5495 relieves near-term positioning pressure.",
+      "title": "USD/CAD — Displaced Leveraged Short Crowding",
+      "text": "CAD COT leveraged funds net short stands at -68,617 contracts (23.7% long) as USD/CAD closed Friday at 1.4232, vulnerable to a short squeeze following divergent domestic employment releases. Canada added 23.9k jobs against an unexpected US payroll contraction of -6k, compressing relative growth expectations despite a +144bp OIS carry advantage backing the dollar. The BoC meeting on 9 Dec and Fed meeting on 9 Dec determine whether rate differentials remain wide enough to preserve the pair's uptrend. Trade bias: Bearish USD/CAD into the open; resilient Canadian employment challenges dollar carry dominance. Catalyst: BoC meeting on 9 Dec alongside Fed rate decision. Risk: A rebound above 1.4267 SMA20 reinstates broad dollar strength and neutralizes short-squeeze pressure.",
       "evidence": [
-        "NZD/USD retail sentiment: 94% long",
-        "NZD LF net: -21,334 (long% 27.8%)",
-        "Fed 4.00% vs RBNZ 2.75% — 125bp"
+        "CAD COT LF net: -68,617 (23.7% long, pctl 44)",
+        "USD/CAD Friday close: 1.4232",
+        "Canada Nov Employment Change: +23.9K vs 20.0K exp",
+        "US Nov NFP: -6K vs +90K exp",
+        "OIS carry: +144bp favoring USD (SOFR 3.99% vs CORRA 2.55%)"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "caution",
+        "pair": "USD/CAD",
+        "direction": -1,
+        "supports": [],
+        "conflicts": [
+          "technical regime (pullback) points against the stated direction"
+        ],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-12-04"
+        }
+      }
+    },
+    {
+      "time": "20:30",
+      "priority": "warning",
+      "title": "USD/JPY — Stretched Option Hedging and Carry Tension",
+      "text": "JPY COT leveraged funds net short of -35,535 contracts saw aggressive weekly selling of -21,626 contracts as USD/JPY settled Friday at 160.71. Spot trades above all major moving averages supported by a 276bp OIS carry advantage, yet FX options show heightened hedging demand against base weakness via a -1.43 25-delta risk reversal and an elevated vol risk premium of +3.1% (IV 7.6% vs HV30 4.5%). The upcoming RBA meeting on 8 Dec sets the tone for regional cross-flows ahead of the BoJ meeting on 18 Dec. Trade bias: Neutral USD/JPY into the open; robust carry support clashes with heavy downside put protection and intervention sensitivity above 160.00. Catalyst: BoJ meeting on 18 Dec with market hike bias. Risk: Break below 159.58 SMA20 triggers accelerated option delta-hedging and speculative liquidation.",
+      "evidence": [
+        "JPY COT LF net: -35,535 (WoW -21,626 contracts)",
+        "USD/JPY Friday close: 160.71",
+        "OIS carry: +276bp favoring USD (SOFR 3.99% vs TONA 1.23%)",
+        "USD/JPY 25d RR: -1.43 put skew",
+        "USD/JPY VRP: +3.1% (IV 7.6% vs HV30 4.5%)",
+        "USD/JPY BEER misvaluation: z=+1.54σ"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "not_directional",
+        "pair": "USD/JPY"
+      }
+    },
+    {
+      "time": "20:30",
+      "priority": "info",
+      "title": "AUD/USD — Positioning Exhaustion Ahead of RBA",
+      "text": "AUD COT leveraged funds net positioning collapsed by -25,790 contracts to turn net short at -1,888 contracts (49.2% long, 2nd percentile, z=-3.14σ), signaling positioning exhaustion after AUD/USD closed Friday at 0.6586. Persistent data underperformance shown by an AUD ESI of -9.6 weighs on the currency, while an 86bp OIS carry premium in favor of the Aussie provides underlying structural yield defense. The RBA meeting on 8 Dec delivers the decisive policy verdict on whether current 4.85% restrictive rates stay on hold. Trade bias: Bearish AUD/USD into the open; multi-timeframe downtrend dominates despite extreme positioning stretch. Catalyst: RBA meeting on 8 Dec with hold bias. Risk: Hawkish RBA forward guidance initiates a violent short covering rally toward 0.6700 SMA20.",
+      "evidence": [
+        "AUD COT LF net: -1,888 (pctl 2, z=-3.14σ, WoW -25,790)",
+        "AUD/USD Friday close: 0.6586",
+        "AUD ESI: -9.6",
+        "OIS carry: -86bp favoring AUD (AONIA 4.85% vs SOFR 3.99%)",
+        "AUD/USD 25d RR: -1.25 put skew"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "confirmed",
-        "pair": "NZD/USD",
+        "pair": "AUD/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction",
-          "price moved 1.9 ATR with it over five sessions"
+          "price moved 1.3 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-12-03"
+          "asof": "2026-12-04"
         }
       }
     }
