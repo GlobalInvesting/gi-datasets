@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-04T09:24:51Z",
-  "generatedAt": "2026-12-04T09:24:51Z",
+  "lastUpdate": "2026-12-04T09:54:48Z",
+  "generatedAt": "2026-12-04T09:54:48Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -3654,9 +3654,9 @@
       "std": 0.212132
     },
     "EUR/slovenia balance of trade": {
-      "n": 2,
-      "mean": 613.95,
-      "std": 1123.521965
+      "n": 3,
+      "mean": -16.266667,
+      "std": 1350.062941
     },
     "GBP/s&p global composite pmi final": {
       "n": 3,
@@ -3784,9 +3784,9 @@
       "std": 3.530345
     },
     "GBP/s&p global construction pmi": {
-      "n": 2,
-      "mean": -0.95,
-      "std": 2.192031
+      "n": 3,
+      "mean": -1.066667,
+      "std": 1.563117
     },
     "EUR/retail sales mom": {
       "n": 4,
@@ -4072,6 +4072,16 @@
       "n": 2,
       "mean": -0.05,
       "std": 0.212132
+    },
+    "GBP/dmp 1y cpi expectations": {
+      "n": 2,
+      "mean": 0.1,
+      "std": 0.141421
+    },
+    "GBP/dmp 3m output price expectations": {
+      "n": 2,
+      "mean": 0.05,
+      "std": 0.070711
     },
     "USD/employment cost index qoq": {
       "n": 2,
@@ -102290,7 +102300,7 @@
       "impact": "low",
       "actual": "53.3",
       "forecast": "52.0",
-      "previous": "52.8"
+      "previous": null
     },
     {
       "date": "3 Dec",
@@ -102303,7 +102313,7 @@
       "impact": "low",
       "actual": "53.4",
       "forecast": "52.3",
-      "previous": "52.9"
+      "previous": null
     },
     {
       "date": "3 Dec",
@@ -102795,9 +102805,9 @@
       "flag": "🇪🇺",
       "event": "Slovenia Balance of Trade",
       "impact": "low",
-      "actual": null,
+      "actual": "-781.7M",
       "forecast": "495.0M",
-      "previous": "398.4M"
+      "previous": "292.9M"
     },
     {
       "date": "4 Dec",
@@ -102808,7 +102818,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom DMP 1Y CPI Expectations",
       "impact": "low",
-      "actual": null,
+      "actual": "3.7%",
       "forecast": "3.5%",
       "previous": "3.4%"
     },
@@ -102821,7 +102831,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom S&P Global Construction PMI",
       "impact": "medium",
-      "actual": null,
+      "actual": "43.0",
       "forecast": "44.3",
       "previous": "43.6"
     },
@@ -102834,7 +102844,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom DMP 3M Output Price Expectations",
       "impact": "low",
-      "actual": null,
+      "actual": "3.8%",
       "forecast": "3.8%",
       "previous": "3.8%"
     },
