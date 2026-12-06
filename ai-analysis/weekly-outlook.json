@@ -1,110 +1,308 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T06:12:01Z",
-  "week_of": "2026-11-30",
-  "ai_complete": false,
+  "generated_at": "2026-12-06T06:11:06Z",
+  "week_of": "2026-12-07",
+  "ai_complete": true,
   "view": {
-    "headline": "Mixed G10 performance against the USD ahead of JPY Retail Sales m/m",
-    "summary": "CAD led and JPY lagged the G10 last week (+0.71% and -0.67% against the USD). Cross-asset, the DXY moved +0.17% while the US 2Y yield changed -17.0bp to 4.63%. The DXY closed at 104.01, in the upper fifth of its 52-week range and 3.67% above its SMA200. The US 5Y yield moved -24bp over five sessions, made up of -14bp in the real yield and -10bp in breakeven inflation (mixed). The terminal's Risk Monitor reads RISK-OFF, a composite of +1.87σ as of 2026-11-27, led by Equity Trend and FX Risk. Volatility moved -0.77% in the MOVE index and -33.66% in the VIX. Other high-impact releases: USD ADP Nonfarm Employment Change (Wed 02 Dec); USD Unemployment Rate (Fri 04 Dec); USD Nonfarm Payrolls (Fri 04 Dec).",
-    "source": "deterministic"
+    "headline": "Mixed G10 performance against the USD into the USD central bank decision on 9 Dec",
+    "summary": "The US dollar advanced alongside front-end yields over the week, lifting the DXY index to 104.94, which stands 96% of the way up its 52-week range (low 95.75, high 105.31) in the upper fifth of that band, against a broader RISK-OFF composite reading of +0.79σ driven by Equity Trend (+2.32σ) and FX Risk (+1.57σ) stress blocks, with HY OAS at 348bp (96th percentile) and IG OAS at 93bp (95th percentile) as of 2026-12-03. The coming sessions center on policy decisions from the RBA on 8 Dec, the RBNZ, BoC, and Fed on 9 Dec, and the SNB alongside US CPI on 10 Dec. A hawkish Fed delivery paired with elevated core inflation would reinforce the dollar's high-range posture, whereas a dovish policy pivot accompanied by soft US inflation prints would reverse it.",
+    "source": "engine-ai-primary"
   },
   "order": [
-    "GBP/NZD",
-    "EUR/CAD",
-    "USD/JPY"
+    "USD/CAD",
+    "NZD/CHF",
+    "AUD/CHF"
   ],
   "universe": [
-    "GBP/NZD",
-    "EUR/CAD",
-    "USD/JPY"
+    "USD/CAD",
+    "NZD/CHF",
+    "AUD/CHF"
   ],
   "pairs": {
-    "GBP/NZD": {
-      "paragraph": "GBP/NZD closed at 2.3956 (+0.11% on the week), above its SMA20 and SMA50 and SMA200. The terminal's directional read is Bullish, low conviction. Recent price structure is aligned with the fundamental direction. Trend structure: counter-trend pullback inside a larger uptrend. The overnight OIS differential is 124bp in favour of GBP. The 2Y yield spread (GBP minus NZD) stands at 98bp, +12bp over the last 20 sessions. CFTC leveraged funds are 60.4% long GBP, the 38th percentile of its 52-week range (net 23,730 contracts, -11,856 on the week). Asset managers are net short GBP (13.8% long) while leveraged funds are net long. The terminal fair-value model reads a z-score of +0.64: spot is within one standard deviation of the model estimate. A close above 20D high / 52W high at 2.4179 would ease the current setup, whereas a break below SMA20 at 2.3930 would extend it.",
-      "source": "deterministic",
-      "updated": "2026-11-29T06:12:01Z",
-      "close": 2.3956,
-      "asof": "2026-11-27",
-      "week_pct": 0.11,
-      "stance": "Above SMA20/50/200",
+    "USD/CAD": {
+      "paragraph": "USD/CAD is in focus with 100% hike pricing for the USD central bank on 9 Dec, 85% hike pricing for the CAD central bank on 9 Dec, and a shift in technical alignment. Spot closed at 1.4222 (-0.18% over 1W), positioned above SMA50 (1.4179) and SMA200 (1.3954) but below SMA20 (1.4267), reflecting a counter-trend pullback inside a larger uptrend; the technical alignment shifted from above to below SMA20. The directional read is Bullish, low conviction. Descriptive US 5Y yield decomposition shows a 5D nominal move of +27bp led by real yields (+25bp real vs +2bp breakeven). The OIS carry differential sits at 139bp favoring USD, while leveraged funds are 23.7% long CAD (44th percentile). Resistance lies at 1.4267 and 1.4385, with support at 1.4179 and 1.4073; crossing 1.4267 would reinforce the bullish read, while breaking below 1.4179 would invalidate it.",
+      "source": "engine-ai-primary",
+      "updated": "2026-12-06T06:11:06Z",
+      "close": 1.4222,
+      "asof": "2026-12-04",
+      "week_pct": -0.18,
+      "stance": "Above SMA50/200 · Below SMA20",
       "bias": "Bullish",
       "conviction": "low",
       "bias_state": "fundamental",
       "technical_alignment": "aligned",
       "bias_basis": [
         "counter-trend pullback inside a larger uptrend",
-        "supports GBP: overnight OIS carry 124bp in favour of GBP",
-        "supports GBP: 2Y spread +12bp over 20 sessions"
+        "higher swing highs and lows",
+        "supports USD: overnight OIS carry 139bp in favour of USD",
+        "supports USD: fair-value z-score -1.00 (below one standard deviation)"
       ],
       "crowding": null,
-      "sma_bias": "Bullish",
+      "sma_bias": "Mixed",
       "invalidation": {
         "label": "swing low",
-        "level": 2.3773,
+        "level": 1.4186,
         "rule": "daily close below"
       },
       "resistance": [
         {
+          "label": "SMA20",
+          "value": 1.4267
+        },
+        {
           "label": "20D high / 52W high",
-          "value": 2.4179
+          "value": 1.4385
         }
       ],
       "support": [
         {
-          "label": "SMA20",
-          "value": 2.393
+          "label": "SMA50",
+          "value": 1.4179
         },
         {
           "label": "20D low",
-          "value": 2.3765
+          "value": 1.4073
         }
       ],
-      "carry_bp": 124,
+      "carry_bp": 139,
       "spread_2y": {
-        "bp": 98,
-        "chg_bp": 12,
+        "bp": 141,
+        "chg_bp": 7,
         "sessions": 20,
-        "asof": "2026-11-27"
+        "asof": "2026-12-04"
       },
-      "hv_20d": 5.0,
-      "iv_1m": null,
-      "rr_25d": null,
+      "hv_20d": 4.7,
+      "iv_1m": 4.75,
+      "rr_25d": 0.1,
       "valuation": {
-        "z": 0.64,
-        "zone": "within",
+        "z": -1.0,
+        "zone": "below",
         "fit": "Solid",
-        "fair_value": 2.3902,
-        "asof": "2026-11-28"
+        "fair_value": 1.4285,
+        "asof": "2026-12-05"
       },
-      "vol_profile": null,
-      "reasons": [],
-      "deltas": [],
-      "events": [],
-      "meetings": [],
+      "vol_profile": {
+        "iv_term": {
+          "1W": 6.56,
+          "1M": 4.75,
+          "3M": 4.86,
+          "6M": 4.89,
+          "1Y": 4.99
+        },
+        "rr_term": {
+          "1W": 0.07,
+          "1M": 0.1,
+          "3M": 0.09,
+          "1Y": 0.0
+        },
+        "iv_slope_1m_1y": 0.24,
+        "iv_minus_hv": 0.0,
+        "rr_slope_1m_3m": -0.01
+      },
+      "reasons": [
+        "USD central bank 9 Dec: 100% hike priced",
+        "CAD central bank 9 Dec: 85% hike priced",
+        "technical alignment changed vs last week"
+      ],
+      "deltas": [
+        "technical alignment changed from above_sma20_above_sma50_above_sma200 to below_sma20_above_sma50_above_sma200"
+      ],
+      "events": [
+        {
+          "date": "2026-12-09",
+          "time": "14:45",
+          "ccy": "CAD",
+          "event": "BoC Interest Rate Decision",
+          "forecast": null,
+          "previous": "2.50%",
+          "impact": "high"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:00",
+          "ccy": "USD",
+          "event": "Fed Interest Rate Decision",
+          "forecast": null,
+          "previous": "4.00%",
+          "impact": "high"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "13:30",
+          "ccy": "USD",
+          "event": "CPI m/m",
+          "forecast": "0.1%",
+          "previous": "0.4%",
+          "impact": "high"
+        }
+      ],
+      "meetings": [
+        {
+          "ccy": "USD",
+          "next_meeting": "9 Dec",
+          "days_out": 3,
+          "bias": "hike",
+          "prob": 100,
+          "in_window": true
+        },
+        {
+          "ccy": "CAD",
+          "next_meeting": "9 Dec",
+          "days_out": 3,
+          "bias": "hike",
+          "prob": 85,
+          "in_window": true
+        }
+      ],
       "status": {
         "state": "active",
-        "close": 2.4141,
+        "close": 1.4222,
         "asof": "2026-12-04"
       }
     },
-    "EUR/CAD": {
-      "paragraph": "EUR/CAD closed at 1.5576 (-1.00% on the week), below its SMA20 and SMA50 and SMA200. The terminal's directional read is Mixed. The fundamental evidence has no clear direction. Trend structure: downtrend in force (falling 20-day average below the 200-day); lower swing highs and lows; close below the prior 10-day closing low on the latest session; latest bar trades entirely below its 20-day moving average. The overnight OIS differential is 10bp in favour of CAD. The 2Y yield spread (EUR minus CAD) stands at -16bp, +7bp over the last 20 sessions. CFTC leveraged funds are 30.4% long EUR, the 2nd percentile of its 52-week range (net -105,891 contracts, -7,287 on the week). Asset managers are net long EUR (60.1% long) while leveraged funds are net short. The terminal fair-value model reads a z-score of -2.27: spot trades more than one standard deviation below the model estimate. A close above SMA20 at 1.5710 would ease the current setup, whereas a break below 20D low at 1.5559 would extend it.",
-      "source": "deterministic",
-      "updated": "2026-11-29T06:12:01Z",
-      "close": 1.5576,
-      "asof": "2026-11-27",
-      "week_pct": -1.0,
+    "NZD/CHF": {
+      "paragraph": "NZD/CHF draws focus as the RBNZ meets 9 Dec with an 86% hike priced (+21bp expected), followed by the SNB on 10 Dec, after a +0.36% weekly move with a 279bp OIS carry gap. Spot closed at 0.4584, trading below SMA20 (0.4600), SMA50 (0.4634), and SMA200 (0.4649) within a range-bound structure. The fundamental directional read is Bullish, low conviction, which runs counter-trend to this positioning below the moving averages. Overnight OIS carry favors NZD by 279bp. Leveraged funds sit 30.8% long NZD (up from 25.3%, 44th percentile) versus 28.3% long CHF (up from 18.3%, 25th percentile), while NZD asset managers are 13.8% long (15th percentile) against CHF asset managers at 37.4% long (94th percentile). Reclaiming resistance at 0.4600 would reinforce the bullish posture, whereas dropping below support at 0.4517 would invalidate it.",
+      "source": "engine-ai-primary",
+      "updated": "2026-12-06T06:11:06Z",
+      "close": 0.4584,
+      "asof": "2026-12-04",
+      "week_pct": 0.36,
+      "stance": "Below SMA20/50/200",
+      "bias": "Bullish",
+      "conviction": "low",
+      "bias_state": "fundamental",
+      "technical_alignment": "technical_neutral",
+      "bias_basis": [
+        "range-bound: tight 20-session box and flat 20-day average",
+        "supports NZD: overnight OIS carry 279bp in favour of NZD",
+        "supports NZD: NZD 86% hike priced"
+      ],
+      "crowding": null,
+      "sma_bias": "Bearish",
+      "invalidation": {
+        "label": "swing low",
+        "level": 0.4517,
+        "rule": "daily close below"
+      },
+      "resistance": [
+        {
+          "label": "SMA20",
+          "value": 0.46
+        },
+        {
+          "label": "SMA50",
+          "value": 0.4634
+        }
+      ],
+      "support": [
+        {
+          "label": "20D low",
+          "value": 0.4517
+        },
+        {
+          "label": "52W low",
+          "value": 0.4501
+        }
+      ],
+      "carry_bp": 279,
+      "spread_2y": {
+        "bp": 357,
+        "chg_bp": 8,
+        "sessions": 20,
+        "asof": "2026-12-04"
+      },
+      "hv_20d": 7.5,
+      "iv_1m": null,
+      "rr_25d": null,
+      "valuation": {
+        "z": -0.92,
+        "zone": "within",
+        "fit": "Solid",
+        "fair_value": 0.4606,
+        "asof": "2026-12-05"
+      },
+      "vol_profile": null,
+      "reasons": [
+        "NZD central bank 9 Dec: 86% hike priced",
+        "CHF central bank 10 Dec",
+        "1W +0.36%",
+        "OIS carry gap 279bp"
+      ],
+      "deltas": [
+        "NZD leveraged-fund long% moved from 25.3% to 30.8%",
+        "CHF leveraged-fund long% moved from 18.3% to 28.3%"
+      ],
+      "events": [
+        {
+          "date": "2026-12-09",
+          "time": "01:00",
+          "ccy": "NZD",
+          "event": "RBNZ Interest Rate Decision",
+          "forecast": null,
+          "previous": "2.75%",
+          "impact": "high"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "08:30",
+          "ccy": "CHF",
+          "event": "SNB Interest Rate Decision",
+          "forecast": null,
+          "previous": "0.00%",
+          "impact": "high"
+        },
+        {
+          "date": "2026-12-10",
+          "time": "09:30",
+          "ccy": "CHF",
+          "event": "SNB News Conference",
+          "forecast": null,
+          "previous": null,
+          "impact": "high"
+        }
+      ],
+      "meetings": [
+        {
+          "ccy": "NZD",
+          "next_meeting": "9 Dec",
+          "days_out": 3,
+          "bias": "hike",
+          "prob": 86,
+          "in_window": true
+        },
+        {
+          "ccy": "CHF",
+          "next_meeting": "10 Dec",
+          "days_out": 4,
+          "bias": "hold",
+          "prob": null,
+          "in_window": true
+        }
+      ],
+      "status": {
+        "state": "active",
+        "close": 0.4584,
+        "asof": "2026-12-04"
+      }
+    },
+    "AUD/CHF": {
+      "paragraph": "AUD/CHF is in focus ahead of the RBA decision on 8 Dec and the SNB on 10 Dec, following a +0.93% weekly rise, AUD leveraged positioning at its 2nd percentile, and a 489bp OIS carry gap. Spot settled at 0.5610, remaining below SMA20 (0.5618), SMA50 (0.5712), and SMA200 (0.5660) within a counter-trend pullback inside a larger downtrend. The directional read is Mixed, indicating that fundamental evidence offers no clear direction. Overnight OIS carry offers 489bp favoring AUD. Leveraged funds are 49.2% long AUD (down from 61.0%, 2nd percentile) compared to 28.3% long CHF (up from 18.3%, 25th percentile), while asset managers are 24.4% long AUD (8th percentile) versus 37.4% long CHF (94th percentile). Pushing through resistance at 0.5618 would reinforce the recovery, while breaching support at 0.5438 would invalidate it.",
+      "source": "engine-ai-primary",
+      "updated": "2026-12-06T06:11:06Z",
+      "close": 0.561,
+      "asof": "2026-12-04",
+      "week_pct": 0.93,
       "stance": "Below SMA20/50/200",
       "bias": "Mixed",
       "conviction": null,
       "bias_state": "no_edge",
       "technical_alignment": "technical_neutral",
       "bias_basis": [
-        "downtrend in force (falling 20-day average below the 200-day)",
+        "counter-trend pullback inside a larger downtrend",
         "lower swing highs and lows",
-        "close below the prior 10-day closing low on the latest session",
-        "latest bar trades entirely below its 20-day moving average",
-        "supports EUR: fair-value z-score -2.27 (below one standard deviation)"
+        "price near a steep 200-day average leaning against the move",
+        "supports AUD: overnight OIS carry 489bp in favour of AUD",
+        "supports CHF: 2Y spread -26bp over 20 sessions"
       ],
       "crowding": null,
       "sma_bias": "Bearish",
@@ -112,278 +310,178 @@
       "resistance": [
         {
           "label": "SMA20",
-          "value": 1.571
+          "value": 0.5618
         },
         {
-          "label": "SMA50",
-          "value": 1.5825
+          "label": "SMA200",
+          "value": 0.566
         }
       ],
       "support": [
         {
           "label": "20D low",
-          "value": 1.5559
+          "value": 0.5438
         },
         {
           "label": "52W low",
-          "value": 1.5548
+          "value": 0.5222
         }
       ],
-      "carry_bp": -10,
+      "carry_bp": 489,
       "spread_2y": {
-        "bp": -16,
-        "chg_bp": 7,
+        "bp": 441,
+        "chg_bp": -26,
         "sessions": 20,
-        "asof": "2026-11-27"
+        "asof": "2026-12-04"
       },
-      "hv_20d": 4.3,
+      "hv_20d": 9.3,
       "iv_1m": null,
       "rr_25d": null,
-      "valuation": {
-        "z": -2.27,
-        "zone": "below",
-        "fit": "Solid",
-        "fair_value": 1.571,
-        "asof": "2026-11-28"
-      },
+      "valuation": null,
       "vol_profile": null,
       "reasons": [
-        "1W -1.00%",
-        "EUR leveraged-fund positioning at 2nd percentile",
-        "technical alignment changed vs last week"
+        "AUD central bank 8 Dec",
+        "CHF central bank 10 Dec",
+        "1W +0.93%",
+        "AUD leveraged-fund positioning at 2nd percentile",
+        "OIS carry gap 489bp"
       ],
       "deltas": [
-        "technical alignment changed from above_sma20_below_sma50_below_sma200 to below_sma20_below_sma50_below_sma200"
+        "AUD leveraged-fund long% moved from 61.0% to 49.2%",
+        "CHF leveraged-fund long% moved from 18.3% to 28.3%"
       ],
       "events": [
         {
-          "date": "2026-11-30",
-          "time": "14:30",
-          "ccy": "EUR",
-          "event": "ECB President Lagarde Speech",
+          "date": "2026-12-08",
+          "time": "04:30",
+          "ccy": "AUD",
+          "event": "RBA Interest Rate Decision",
           "forecast": null,
           "previous": null,
           "impact": "high"
         },
         {
-          "date": "2026-12-01",
-          "time": "10:00",
-          "ccy": "EUR",
-          "event": "CPI y/y",
-          "forecast": "3.6%",
-          "previous": "4.0%",
+          "date": "2026-12-10",
+          "time": "08:30",
+          "ccy": "CHF",
+          "event": "SNB Interest Rate Decision",
+          "forecast": null,
+          "previous": "0.00%",
           "impact": "high"
         },
         {
-          "date": "2026-12-02",
-          "time": "08:40",
-          "ccy": "EUR",
-          "event": "ECB President Lagarde Speech",
+          "date": "2026-12-10",
+          "time": "09:30",
+          "ccy": "CHF",
+          "event": "SNB News Conference",
           "forecast": null,
           "previous": null,
           "impact": "high"
         }
       ],
-      "meetings": []
-    },
-    "USD/JPY": {
-      "paragraph": "USD/JPY closed at 159.560 (+0.67% on the week), above its SMA20 and SMA50 and SMA200. The terminal's directional read is Mixed. The fundamental evidence has no clear direction. Trend structure: uptrend in force (rising 20-day average above the 200-day); latest bar trades entirely above its 20-day moving average. The overnight OIS differential is 272bp in favour of USD. The 2Y yield spread (USD minus JPY) stands at 287bp, -9bp over the last 20 sessions. CFTC leveraged funds are 42.8% long JPY, the 85th percentile of its 52-week range (net -29,545 contracts, -5,632 on the week). Asset managers are net long JPY (66.5% long) while leveraged funds are net short. The terminal fair-value model reads a z-score of -0.49: spot is within one standard deviation of the model estimate. 1M implied volatility is 6.8% against 5.5% realised over 20 sessions and the 1M 25-delta risk reversal at -1.77. A close above 20D high at 160.188 would ease the current setup, whereas a break below SMA20 at 159.000 would extend it.",
-      "source": "deterministic",
-      "updated": "2026-11-29T06:12:01Z",
-      "close": 159.56,
-      "asof": "2026-11-27",
-      "week_pct": 0.67,
-      "stance": "Above SMA20/50/200",
-      "bias": "Mixed",
-      "conviction": null,
-      "bias_state": "no_edge",
-      "technical_alignment": "technical_neutral",
-      "bias_basis": [
-        "uptrend in force (rising 20-day average above the 200-day)",
-        "latest bar trades entirely above its 20-day moving average",
-        "supports USD: overnight OIS carry 272bp in favour of USD"
-      ],
-      "crowding": null,
-      "sma_bias": "Bullish",
-      "invalidation": null,
-      "resistance": [
+      "meetings": [
         {
-          "label": "20D high",
-          "value": 160.188
+          "ccy": "AUD",
+          "next_meeting": "8 Dec",
+          "days_out": 2,
+          "bias": "hold",
+          "prob": null,
+          "in_window": true
         },
         {
-          "label": "52W high",
-          "value": 163.988
+          "ccy": "CHF",
+          "next_meeting": "10 Dec",
+          "days_out": 4,
+          "bias": "hold",
+          "prob": null,
+          "in_window": true
         }
-      ],
-      "support": [
-        {
-          "label": "SMA20",
-          "value": 159.0
-        },
-        {
-          "label": "SMA200",
-          "value": 158.91
-        }
-      ],
-      "carry_bp": 272,
-      "spread_2y": {
-        "bp": 287,
-        "chg_bp": -9,
-        "sessions": 20,
-        "asof": "2026-11-27"
-      },
-      "hv_20d": 5.5,
-      "iv_1m": 6.8,
-      "rr_25d": -1.77,
-      "valuation": {
-        "z": -0.49,
-        "zone": "within",
-        "fit": "Solid",
-        "fair_value": 159.903,
-        "asof": "2026-11-28"
-      },
-      "vol_profile": {
-        "iv_term": {
-          "1W": 6.4,
-          "1M": 6.8,
-          "3M": 7.39,
-          "6M": 7.83,
-          "1Y": 8.16
-        },
-        "rr_term": {
-          "1W": -1.69,
-          "1M": -1.77,
-          "3M": -1.71,
-          "1Y": -0.61
-        },
-        "iv_slope_1m_1y": 1.36,
-        "iv_minus_hv": 1.3,
-        "rr_slope_1m_3m": 0.06
-      },
-      "reasons": [
-        "1W +0.67%",
-        "technical alignment changed vs last week",
-        "OIS carry gap 272bp"
-      ],
-      "deltas": [
-        "technical alignment changed from below_sma20_above_sma50_below_sma200 to above_sma20_above_sma50_above_sma200"
-      ],
-      "events": [
-        {
-          "date": "2026-12-02",
-          "time": "13:15",
-          "ccy": "USD",
-          "event": "ADP Nonfarm Employment Change",
-          "forecast": "88K",
-          "previous": "86K",
-          "impact": "high"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "13:30",
-          "ccy": "USD",
-          "event": "Unemployment Rate",
-          "forecast": "4.1%",
-          "previous": "4.1%",
-          "impact": "high"
-        },
-        {
-          "date": "2026-12-04",
-          "time": "13:30",
-          "ccy": "USD",
-          "event": "Nonfarm Payrolls",
-          "forecast": "37K",
-          "previous": "165K",
-          "impact": "high"
-        }
-      ],
-      "meetings": []
+      ]
     }
   },
   "cross_asset": [
     {
       "key": "dxy",
       "label": "DXY",
-      "level": 104.01,
-      "chg": 0.17,
+      "level": 104.94,
+      "chg": 0.9,
       "unit": "pct",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     },
     {
       "key": "us2y",
       "label": "US 2Y",
-      "level": 4.63,
-      "chg": -17.0,
+      "level": 4.86,
+      "chg": 23.0,
       "unit": "bp",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     },
     {
       "key": "us10y",
       "label": "US 10Y",
-      "level": 4.94,
-      "chg": -11.6,
+      "level": 5.02,
+      "chg": 8.6,
       "unit": "bp",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     },
     {
       "key": "vix",
       "label": "VIX",
-      "level": 23.81,
-      "chg": -33.66,
+      "level": 21.67,
+      "chg": -8.99,
       "unit": "pct",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     },
     {
       "key": "move",
       "label": "MOVE",
-      "level": 95.3,
-      "chg": -0.77,
+      "level": 90.43,
+      "chg": -5.11,
       "unit": "pct",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     },
     {
       "key": "spx",
       "label": "S&P 500",
-      "level": 7297.49,
-      "chg": 1.7,
+      "level": 7297.07,
+      "chg": -0.01,
       "unit": "pct",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     },
     {
       "key": "brent",
       "label": "Brent",
-      "level": 90.84,
-      "chg": -1.24,
+      "level": 91.63,
+      "chg": -3.99,
       "unit": "pct",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     },
     {
       "key": "gold",
       "label": "Gold",
-      "level": 3674.7,
-      "chg": 4.53,
+      "level": 3783.3,
+      "chg": 2.96,
       "unit": "pct",
-      "asof": "2026-11-27"
+      "asof": "2026-12-04"
     }
   ],
   "dollar_anchor": {
-    "level": 104.01,
-    "asof": "2026-11-27",
-    "range_low": 95.55,
-    "range_high": 104.53,
-    "range_pos_pct": 94,
+    "level": 104.94,
+    "asof": "2026-12-04",
+    "range_low": 95.75,
+    "range_high": 105.31,
+    "range_pos_pct": 96,
     "zone": "upper_fifth",
-    "sma50": 102.36,
-    "sma200": 100.33,
-    "vs_sma50_pct": 1.62,
-    "vs_sma200_pct": 3.67
+    "sma50": 102.71,
+    "sma200": 100.45,
+    "vs_sma50_pct": 2.17,
+    "vs_sma200_pct": 4.48
   },
   "risk": {
     "regime": "RISK-OFF",
-    "composite": 1.87,
-    "asof": "2026-11-27",
-    "sessions_in_regime": 16,
+    "composite": 0.79,
+    "asof": "2026-12-04",
+    "sessions_in_regime": 21,
     "drivers": [
       "Equity Trend",
       "FX Risk"
@@ -391,75 +489,75 @@
     "blocks": [
       {
         "label": "Equity Trend",
-        "z": 2.45
+        "z": 2.32
       },
       {
         "label": "FX Risk",
-        "z": 1.89
+        "z": 1.57
       },
       {
         "label": "Credit",
-        "z": 1.74
-      },
-      {
-        "label": "Equity Vol",
-        "z": 1.19
+        "z": 0.61
       },
       {
         "label": "Rates Vol",
-        "z": 0.6
+        "z": 0.27
+      },
+      {
+        "label": "Equity Vol",
+        "z": -0.05
       }
     ],
     "levels": {
       "vix": {
         "label": "VIX",
         "unit": "pts",
-        "asof": "2026-11-27",
-        "pctile": 88,
-        "level": 23.81
+        "asof": "2026-12-04",
+        "pctile": 85,
+        "level": 21.67
       },
       "move": {
         "label": "MOVE",
         "unit": "pts",
-        "asof": "2026-11-27",
-        "pctile": 82,
-        "level": 95.3
+        "asof": "2026-12-04",
+        "pctile": 77,
+        "level": 90.43
       },
       "hyoas": {
         "label": "HY OAS",
         "unit": "bp",
-        "asof": "2026-11-26",
-        "pctile": 100,
-        "level": 377,
-        "chg_20d": 51
+        "asof": "2026-12-03",
+        "pctile": 96,
+        "level": 348,
+        "chg_20d": 0
       },
       "igoas": {
         "label": "IG OAS",
         "unit": "bp",
-        "asof": "2026-11-26",
-        "pctile": 100,
-        "level": 99,
-        "chg_20d": 10
+        "asof": "2026-12-03",
+        "pctile": 95,
+        "level": 93,
+        "chg_20d": 0
       }
     }
   },
   "us_yields": {
     "tenor": "5Y",
-    "asof": "2026-11-25",
-    "nominal": 4.65,
-    "breakeven": 2.13,
-    "real": 2.52,
+    "asof": "2026-12-03",
+    "nominal": 4.92,
+    "breakeven": 2.15,
+    "real": 2.77,
     "windows": {
       "5": {
-        "nominal": -24,
-        "real": -14,
-        "breakeven": -10,
-        "driver": "mixed"
+        "nominal": 27,
+        "real": 25,
+        "breakeven": 2,
+        "driver": "real-yield-led"
       },
       "20": {
-        "nominal": -17,
-        "real": 15,
-        "breakeven": -32,
+        "nominal": 18,
+        "real": 42,
+        "breakeven": -24,
         "driver": null
       }
     }
@@ -467,134 +565,179 @@
   "fx_performance": [
     {
       "ccy": "CAD",
-      "pct": 0.71
-    },
-    {
-      "ccy": "AUD",
-      "pct": 0.51
-    },
-    {
-      "ccy": "CHF",
-      "pct": 0.4
-    },
-    {
-      "ccy": "GBP",
-      "pct": 0.1
-    },
-    {
-      "ccy": "NZD",
-      "pct": -0.01
-    },
-    {
-      "ccy": "NOK",
-      "pct": -0.23
-    },
-    {
-      "ccy": "SEK",
-      "pct": -0.26
-    },
-    {
-      "ccy": "EUR",
-      "pct": -0.28
+      "pct": 0.18
     },
     {
       "ccy": "JPY",
-      "pct": -0.67
+      "pct": -0.69
+    },
+    {
+      "ccy": "GBP",
+      "pct": -0.79
+    },
+    {
+      "ccy": "EUR",
+      "pct": -0.95
+    },
+    {
+      "ccy": "AUD",
+      "pct": -0.96
+    },
+    {
+      "ccy": "SEK",
+      "pct": -1.08
+    },
+    {
+      "ccy": "NOK",
+      "pct": -1.19
+    },
+    {
+      "ccy": "NZD",
+      "pct": -1.55
+    },
+    {
+      "ccy": "CHF",
+      "pct": -1.88
     }
   ],
   "week_ahead": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-07",
       "time": "23:50",
       "ccy": "JPY",
-      "event": "Retail Sales m/m",
+      "event": "GDP q/q",
+      "forecast": "0.0%",
+      "previous": "0.0%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "04:30",
+      "ccy": "AUD",
+      "event": "RBA Interest Rate Decision",
       "forecast": null,
       "previous": null,
       "impact": "high"
     },
     {
-      "date": "2026-11-30",
-      "time": "14:30",
-      "ccy": "EUR",
-      "event": "ECB President Lagarde Speech",
-      "forecast": null,
-      "previous": null,
-      "impact": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "10:00",
-      "ccy": "EUR",
-      "event": "CPI y/y",
-      "forecast": "3.6%",
-      "previous": "4.0%",
-      "impact": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "14:45",
-      "ccy": "USD",
-      "event": "S&P Global Manufacturing PMI",
-      "forecast": "55.2",
-      "previous": "55.9",
-      "impact": "high"
-    },
-    {
-      "date": "2026-12-01",
-      "time": "15:00",
-      "ccy": "USD",
-      "event": "ISM Manufacturing PMI",
-      "forecast": "55.1",
-      "previous": "55.5",
-      "impact": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "08:40",
-      "ccy": "EUR",
-      "event": "ECB President Lagarde Speech",
-      "forecast": null,
-      "previous": null,
-      "impact": "high"
-    },
-    {
-      "date": "2026-12-02",
-      "time": "13:15",
-      "ccy": "USD",
-      "event": "ADP Nonfarm Employment Change",
-      "forecast": "88K",
-      "previous": "86K",
-      "impact": "high"
-    },
-    {
-      "date": "2026-12-04",
-      "time": "13:30",
-      "ccy": "USD",
-      "event": "Unemployment Rate",
+      "date": "2026-12-08",
+      "time": "23:50",
+      "ccy": "JPY",
+      "event": "BoJ L Money Stock y/y",
       "forecast": "4.1%",
       "previous": "4.1%",
       "impact": "high"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-09",
+      "time": "01:00",
+      "ccy": "NZD",
+      "event": "RBNZ Interest Rate Decision",
+      "forecast": null,
+      "previous": "2.75%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "09:10",
+      "ccy": "EUR",
+      "event": "ECB President Lagarde Speech",
+      "forecast": null,
+      "previous": null,
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "14:45",
+      "ccy": "CAD",
+      "event": "BoC Interest Rate Decision",
+      "forecast": null,
+      "previous": "2.50%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "19:00",
+      "ccy": "USD",
+      "event": "Fed Interest Rate Decision",
+      "forecast": null,
+      "previous": "4.00%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:30",
+      "ccy": "CHF",
+      "event": "SNB Interest Rate Decision",
+      "forecast": null,
+      "previous": "0.00%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "09:30",
+      "ccy": "CHF",
+      "event": "SNB News Conference",
+      "forecast": null,
+      "previous": null,
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-10",
       "time": "13:30",
       "ccy": "USD",
-      "event": "Nonfarm Payrolls",
-      "forecast": "37K",
-      "previous": "165K",
+      "event": "CPI m/m",
+      "forecast": "0.1%",
+      "previous": "0.4%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "13:30",
+      "ccy": "USD",
+      "event": "Core CPI m/m",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "13:30",
+      "ccy": "USD",
+      "event": "CPI y/y",
+      "forecast": null,
+      "previous": null,
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "13:30",
+      "ccy": "USD",
+      "event": "Core CPI n.s.a. m/m",
+      "forecast": null,
+      "previous": "0.2%",
+      "impact": "high"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "07:00",
+      "ccy": "GBP",
+      "event": "GDP MoM",
+      "forecast": "0.1%",
+      "previous": "0.2%",
       "impact": "high"
     }
   ],
   "central_banks": [
     {
       "ccy": "USD",
-      "rate": 3.95,
+      "rate": 3.93,
       "next_meeting": "9 Dec",
       "next_meeting_iso": "2026-12-09",
-      "days_out": 10,
+      "days_out": 3,
       "bias": "hike",
       "prob": 100,
-      "in_window": false,
+      "in_window": true,
       "priced_bp": null
     },
     {
@@ -602,31 +745,31 @@
       "rate": 2.445,
       "next_meeting": "17 Dec",
       "next_meeting_iso": "2026-12-17",
-      "days_out": 18,
+      "days_out": 11,
       "bias": "hike",
-      "prob": 75,
+      "prob": 81,
       "in_window": false,
       "priced_bp": null
     },
     {
       "ccy": "GBP",
-      "rate": 3.9855,
+      "rate": 3.9859,
       "next_meeting": "17 Dec",
       "next_meeting_iso": "2026-12-17",
-      "days_out": 18,
+      "days_out": 11,
       "bias": "hike",
-      "prob": 95,
+      "prob": 88,
       "in_window": false,
-      "priced_bp": 24
+      "priced_bp": 22
     },
     {
       "ccy": "JPY",
       "rate": 1.227,
       "next_meeting": "18 Dec",
       "next_meeting_iso": "2026-12-18",
-      "days_out": 19,
+      "days_out": 12,
       "bias": "hike",
-      "prob": 65,
+      "prob": 88,
       "in_window": false,
       "priced_bp": null
     },
@@ -635,10 +778,10 @@
       "rate": 4.85,
       "next_meeting": "8 Dec",
       "next_meeting_iso": "2026-12-08",
-      "days_out": 9,
+      "days_out": 2,
       "bias": "hold",
       "prob": null,
-      "in_window": false,
+      "in_window": true,
       "priced_bp": null
     },
     {
@@ -646,32 +789,32 @@
       "rate": 2.75,
       "next_meeting": "9 Dec",
       "next_meeting_iso": "2026-12-09",
-      "days_out": 10,
+      "days_out": 3,
       "bias": "hike",
-      "prob": 74,
-      "in_window": false,
-      "priced_bp": 19
+      "prob": 86,
+      "in_window": true,
+      "priced_bp": 21
     },
     {
       "ccy": "CAD",
       "rate": 2.54,
       "next_meeting": "9 Dec",
       "next_meeting_iso": "2026-12-09",
-      "days_out": 10,
+      "days_out": 3,
       "bias": "hike",
-      "prob": 71,
-      "in_window": false,
-      "priced_bp": 20
+      "prob": 85,
+      "in_window": true,
+      "priced_bp": 22
     },
     {
       "ccy": "CHF",
       "rate": -0.04,
       "next_meeting": "10 Dec",
       "next_meeting_iso": "2026-12-10",
-      "days_out": 11,
+      "days_out": 4,
       "bias": "hold",
       "prob": null,
-      "in_window": false,
+      "in_window": true,
       "priced_bp": null
     },
     {
@@ -679,7 +822,7 @@
       "rate": 4.5,
       "next_meeting": "17 Dec",
       "next_meeting_iso": "2026-12-17",
-      "days_out": 18,
+      "days_out": 11,
       "bias": "hold",
       "prob": null,
       "in_window": false,
@@ -687,12 +830,12 @@
     },
     {
       "ccy": "SEK",
-      "rate": 1.892,
+      "rate": 1.896,
       "next_meeting": "22 Dec",
       "next_meeting_iso": "2026-12-22",
-      "days_out": 23,
+      "days_out": 16,
       "bias": "cut",
-      "prob": 100,
+      "prob": 40,
       "in_window": false,
       "priced_bp": null
     }
@@ -700,99 +843,101 @@
   "positioning": [
     {
       "ccy": "EUR",
-      "pct_long": 30.4,
-      "percentile": 2,
-      "net": -105891,
-      "net_change": -7287,
-      "week_ending": "2026-11-17",
-      "am_pct_long": 60.1,
-      "am_percentile": 2,
-      "am_net": 170383,
-      "am_net_change": -20896,
+      "pct_long": 32.6,
+      "percentile": 15,
+      "net": -91490,
+      "net_change": -8899,
+      "week_ending": "2026-12-01",
+      "am_pct_long": 63.7,
+      "am_percentile": 17,
+      "am_net": 218988,
+      "am_net_change": 45638,
       "am_diverges": true
     },
     {
       "ccy": "GBP",
-      "pct_long": 60.4,
-      "percentile": 38,
-      "net": 23730,
-      "net_change": -11856,
-      "week_ending": "2026-11-17",
-      "am_pct_long": 13.8,
-      "am_percentile": 62,
-      "am_net": -102757,
-      "am_net_change": 3055,
+      "pct_long": 53.5,
+      "percentile": 12,
+      "net": 8713,
+      "net_change": -8296,
+      "week_ending": "2026-12-01",
+      "am_pct_long": 16.1,
+      "am_percentile": 79,
+      "am_net": -89647,
+      "am_net_change": 6037,
       "am_diverges": true
     },
     {
       "ccy": "JPY",
-      "pct_long": 42.8,
-      "percentile": 85,
-      "net": -29545,
-      "net_change": -5632,
-      "week_ending": "2026-11-17",
-      "am_pct_long": 66.5,
-      "am_percentile": 96,
-      "am_net": 85536,
-      "am_net_change": -5584,
+      "pct_long": 41.3,
+      "percentile": 77,
+      "net": -35535,
+      "net_change": -21626,
+      "week_ending": "2026-12-01",
+      "am_pct_long": 62.1,
+      "am_percentile": 81,
+      "am_net": 55329,
+      "am_net_change": -36349,
       "am_diverges": true
     },
     {
       "ccy": "AUD",
-      "pct_long": 61.0,
-      "percentile": 19,
-      "net": 26143,
-      "net_change": -15052,
-      "week_ending": "2026-11-17",
-      "am_pct_long": 20.8,
-      "am_percentile": 2,
-      "am_net": -182551,
-      "am_net_change": -25248,
-      "am_diverges": true
+      "pct_long": 49.2,
+      "percentile": 2,
+      "net": -1888,
+      "net_change": -25790,
+      "week_ending": "2026-12-01",
+      "am_pct_long": 24.4,
+      "am_percentile": 8,
+      "am_net": -137231,
+      "am_net_change": 39712,
+      "am_diverges": false
     },
     {
       "ccy": "NZD",
-      "pct_long": 25.3,
-      "percentile": 23,
-      "net": -23862,
-      "net_change": 1118,
-      "week_ending": "2026-11-17",
-      "am_pct_long": 16.1,
-      "am_percentile": 19,
-      "am_net": -47524,
-      "am_net_change": -6496,
+      "pct_long": 30.8,
+      "percentile": 44,
+      "net": -19246,
+      "net_change": 2088,
+      "week_ending": "2026-12-01",
+      "am_pct_long": 13.8,
+      "am_percentile": 15,
+      "am_net": -50356,
+      "am_net_change": 1254,
       "am_diverges": false
     },
     {
       "ccy": "CAD",
-      "pct_long": 22.5,
-      "percentile": 37,
-      "net": -75447,
-      "net_change": -5235,
-      "week_ending": "2026-11-17",
-      "am_pct_long": 51.4,
-      "am_percentile": 63,
-      "am_net": 6418,
-      "am_net_change": -8307,
-      "am_diverges": true
+      "pct_long": 23.7,
+      "percentile": 44,
+      "net": -68617,
+      "net_change": 6510,
+      "week_ending": "2026-12-01",
+      "am_pct_long": 42.6,
+      "am_percentile": 37,
+      "am_net": -26987,
+      "am_net_change": -36966,
+      "am_diverges": false
     },
     {
       "ccy": "CHF",
-      "pct_long": 18.3,
-      "percentile": 2,
-      "net": -21646,
-      "net_change": -4443,
-      "week_ending": "2026-11-17",
-      "am_pct_long": 42.4,
-      "am_percentile": 100,
-      "am_net": -11204,
-      "am_net_change": 1965,
+      "pct_long": 28.3,
+      "percentile": 25,
+      "net": -14335,
+      "net_change": 4167,
+      "week_ending": "2026-12-01",
+      "am_pct_long": 37.4,
+      "am_percentile": 94,
+      "am_net": -14627,
+      "am_net_change": -5073,
       "am_diverges": false
     }
   ],
   "changes": [
-    "JPY: OIS-priced hike probability for the 18 Dec meeting moved from 77% to 65%",
-    "CAD: OIS-priced hike probability for the 9 Dec meeting moved from 58% to 71%"
+    "JPY: OIS-priced hike probability for the 18 Dec meeting moved from 65% to 88%",
+    "NZD: OIS-priced hike probability for the 9 Dec meeting moved from 74% to 86%",
+    "CAD: OIS-priced hike probability for the 9 Dec meeting moved from 71% to 85%",
+    "SEK: OIS-priced cut probability for the 22 Dec meeting moved from 100% to 40%"
   ],
-  "status_updated": "2026-12-05T06:10:01Z"
+  "status_updated": "2026-12-06T06:11:16Z"
 }
