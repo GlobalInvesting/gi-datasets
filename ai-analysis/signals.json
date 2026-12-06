@@ -1,17 +1,15 @@
 {
-  "generated_at": "2026-12-05T20:42:27Z",
+  "generated_at": "2026-12-06T22:05:09Z",
   "signals": [
     {
-      "time": "21:00",
+      "time": "22:00",
       "priority": "critical",
-      "title": "USD/CHF — G10 Bilateral Theme + Strait Escalation",
-      "text": "USD outperforms as 1W G10 leader at +1.186% (n=9) against laggard CHF at -1.199% (n=6), generating a 2.385% bilateral spread while Friday's close at 0.8522 trades extended 2.29 ATR above its 20-day SMA. Military escalation in the Strait of Hormuz alongside a 400bp policy carry advantage (SOFR vs SARON at +397bp) reinforces dollar dominance into the open despite US payrolls contracting -6k. The Fed rate decision on 9 Dec resolves policy divergence against the SNB on 10 Dec. Trade bias: Bullish USD/CHF above 0.8450. Catalyst: Fed rate decision on 9 Dec. Risk: Escalation shifts safe-haven flows aggressively into CHF or the SNB turns unexpectedly hawkish on 10 Dec.",
+      "title": "USD/CHF — G10 Bilateral Theme + Carry",
+      "text": "USD/CHF trades at 0.8522, holding firmly above its SMA20 at 0.8390 and SMA50 at 0.8319 in an established daily uptrend. The weekly G10 currency strength scorecard confirms an extreme bilateral divergence, with USD advancing +1.182% across 9 pairs while CHF slides -1.118% across 6 pairs, generating a 2.300% spread. Fed policy at 4.00% versus SNB at 0.00% creates a +400bp carry differential that heavily penalizes CHF holdings while equity market weakness fails to trigger standard Swiss haven inflows. The US 5Y yield widened +27bp over the last 5 sessions (FRED, as of Dec 03), decomposed into real yields +25bp and breakeven +2bp, confirming a real-yield-led USD driver. The BEER valuation model registers USD/CHF rich at z=+2.89σ (fair value 0.8373), signaling long-term overextension, yet near-term yield momentum dominates the price action. Trade bias: Long USD/CHF; massive policy carry spread fuels continued upward divergence. Catalyst: Fed meeting 9 Dec — hike bias priced. Risk: SNB delivers an unexpected hawkish policy shift or verbal intervention on 10 Dec.",
       "evidence": [
-        "USD 1W avg: +1.186% (n=9)",
-        "CHF 1W avg: -1.199% (n=6)",
-        "G10 spread: 2.385%",
-        "USD/CHF Friday close: 0.8522",
-        "Strait of Hormuz tanker explosions and downed F-16"
+        "USD 1W avg: +1.182% (n=9)",
+        "CHF 1W avg: -1.118% (n=6)",
+        "G10 spread: 2.300%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -32,44 +30,25 @@
       }
     },
     {
-      "time": "20:56",
-      "priority": "warning",
-      "title": "EUR/USD — Crowded Short & Negative Payroll Shock",
-      "text": "EUR COT LF net short stands at -91,490 contracts (32.6% long, 15th percentile), creating elevated short-squeeze risk following Friday's 1.0830 close after US Non-Farm Payrolls dropped to -6k against +90k expected. While Fed hike pricing at 94.6% and a +149bp OIS carry advantage favor USD, the negative US jobs print and stretched positioning leave euro bears vulnerable to mean reversion toward the 1.0966 fair value. The Fed meeting on 9 Dec followed by the ECB meeting on 17 Dec will resolve the monetary policy divergence. Trade bias: Neutral to mildly bullish EUR/USD on short-covering risk into early trading. Catalyst: Euro Area GDP and Germany Factory Orders on Monday morning. Risk: Resurgent USD demand on Middle East geopolitical escalation overrides the weak payrolls data.",
+      "time": "21:57",
+      "priority": "critical",
+      "title": "USD/JPY — Carry vs Intervention Tension",
+      "text": "USD/JPY trades at 160.71, sitting above its key SMA20 at 159.58 and the critical 160.00 psychological threshold. Fed at 4.00% vs BoJ at 1.25% yields a +275bp policy differential, while OIS SOFR-TONA carry offers a +270bp premium that maintains underlying structural demand. Although headlines report five tanker explosions in the Strait of Hormuz alongside military friction, VIX at 21.7 (elevated volatility) keeps risk conditions contained below levels historically associated with broad safe-haven flows. With price holding above 160.00, intervention risk rises sharply as verbal warnings typically precede direct MoF market operations. Options pricing reveals high tension, with 1M ATM implied volatility at 7.6% versus 30-day realized volatility of 4.5%, generating an elevated Vol Risk Premium of +3.1% alongside a 25d Risk Reversal put skew of -1.43. Trade bias: Long USD/JPY; carry advantage dominates until official action materializes. Catalyst: BoJ meeting 18 Dec — rate hike to 1.50% flagged. Risk: Ministry of Finance conducts physical currency intervention to drive spot below 159.00.",
       "evidence": [
-        "EUR COT LF net: -91,490 (15th percentile, z=-1.23)",
-        "US Nov Non-farm payrolls: -6k vs +90k exp",
-        "EUR/USD Friday close: 1.0830",
-        "BEER fair value: 1.0966 (z=-1.87σ)"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "not_directional",
-        "pair": "EUR/USD"
-      }
-    },
-    {
-      "time": "20:04",
-      "priority": "warning",
-      "title": "USD/JPY — Safe-Haven Divergence & Leveraged Short Squeeze",
-      "text": "JPY COT LF net short stands at -35,535 contracts with leveraged funds dumping 21.6k contracts WoW, creating acute squeeze risk as USD/JPY closed Friday at 160.71. Friday's risk-off equity drop (-1.47% SPX) and Hormuz conflict conflict with USD/JPY's +270bp OIS carry advantage, while options markets price a heavy put skew (25d RR at -1.43) and elevated VRP at +3.1%. The RBA decision on 8 Dec opens the central bank cycle ahead of the BoJ meeting on 18 Dec. Trade bias: Bearish USD/JPY targeting a pullback below 160.00. Catalyst: Tokyo market open and Strait of Hormuz developments. Risk: Persistent US yield strength holding above 5.00% on the 10Y reignites carry demand toward 162.00.",
-      "evidence": [
-        "JPY COT LF net: -35,535 (WoW -21,626)",
-        "USD/JPY 25d RR: -1.43 (put skew)",
+        "Fed 4.0% vs BoJ 1.25% — +275bp",
         "USD/JPY VRP: +3.1% (IV 7.6% vs HV30 4.5%)",
-        "USD/JPY Friday close: 160.71"
+        "USD/JPY: 160.71"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "conflicted",
+        "verdict": "confirmed",
         "pair": "USD/JPY",
-        "direction": -1,
-        "supports": [],
-        "conflicts": [
-          "technical regime (trend) points against the stated direction",
-          "price moved 1.2 ATR against it over five sessions",
-          "close is already above the last swing high"
+        "direction": 1,
+        "supports": [
+          "technical regime points with the stated direction",
+          "price moved 1.2 ATR with it over five sessions"
         ],
+        "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
@@ -79,24 +58,39 @@
       }
     },
     {
-      "time": "18:49",
+      "time": "21:55",
       "priority": "warning",
-      "title": "AUD/USD — Positioning Capitulation & RBA Meeting Risk",
-      "text": "AUD COT LF net collapsed by -25,790 contracts to -1,888 (2nd percentile, z=-3.14), signaling extreme institutional selling as AUD/USD settled Friday at 0.6585. Economic data momentum is weak with Australian ESI at -9.6, but the RBA retains a cash rate of 4.85% (+92bp OIS carry advantage over USD) heading into its policy decision. The RBA meeting on 8 Dec determines whether the rate advantage holds against broader USD strength. Trade bias: Bearish AUD/USD on persistent macro downtrend below 0.6650. Catalyst: RBA interest rate decision on 8 Dec. Risk: RBA delivers a hawkish hold and flags further hikes, sparking an aggressive squeeze from extreme positioning lows.",
+      "title": "AUD/USD — Crowded Short",
+      "text": "AUD/USD sits at 0.6589, operating below its falling SMA20 at 0.6700 and SMA50 at 0.6871 in a clear downtrend. Leveraged funds positioning in AUD collapsed to net short -1,888 contracts (CFTC, week ending Dec 01) following a massive WoW liquidation of -25,790 contracts, pressing the 52-week percentile down to 2% (z=-3.14σ). This places institutional positioning in extreme decile territory just as retail sentiment displays an opposing 81% net-long exposure. The fundamental carry backdrop remains structurally positive for the currency, with RBA at 4.85% versus Fed at 4.00% delivering an 85bp AUD carry premium (AONIA-SOFR OIS spread at +92bp favors AUD). This sharp disconnect between an extreme spec sell-off and positive carry leaves short exposure vulnerable to squeeze dynamics. Trade bias: Neutral/short AUD/USD; oversold institutional positioning warns of squeeze risk. Catalyst: RBA meeting 8 Dec — hold expected. Risk: Leveraged funds continue aggressive selling to break technical support below 0.6550.",
       "evidence": [
-        "AUD COT LF percentile: 2nd pctl (z=-3.14, WoW -25,790)",
-        "AUD/USD Friday close: 0.6585",
-        "AUD ESI: -9.6",
-        "AONIA vs SOFR carry: +92bp favoring AUD"
+        "AUD COT LF pctl: 2% (z: -3.14)",
+        "RBA 4.85% vs Fed 4.0% — -85bp carry favors AUD",
+        "AUD/USD: 0.6589"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "not_directional",
+        "pair": "AUD/USD"
+      }
+    },
+    {
+      "time": "21:52",
+      "priority": "warning",
+      "title": "NZD/USD — Retail Extreme + Valuation",
+      "text": "NZD/USD trades at 0.5380, capped beneath its descending SMA20 at 0.5487 and SMA50 at 0.5575. CFTC positioning shows leveraged funds hold a net short position of -19,246 contracts (pctl 44, z -0.20), whereas retail community sentiment stands at an extreme 95% net-long imbalance. This stark institutional versus retail divergence flags acute capitulation risk for retail longs if spot continues to mark fresh cycle lows. Carry fundamentals work against the kiwi, with Fed at 4.00% versus RBNZ at 2.75% establishing a +125bp USD carry advantage that is reinforced by a negative ESI reading of -12.6. Meanwhile, the BEER fair value model shows NZD/USD deeply discounted at z=-2.76σ (model fair value 0.5511), creating tension between structural undervaluation and heavy retail positioning overhang. Trade bias: Bearish NZD/USD; retail long exposure vulnerable to cascading liquidation. Catalyst: RBNZ meeting 9 Dec — hike bias priced. Risk: RBNZ delivers an aggressive hawkish surprise that triggers a swift retail bailout rally above 0.5450.",
+      "evidence": [
+        "NZD/USD retail: 95% long",
+        "Fed 4.0% vs RBNZ 2.75% — +125bp carry favors USD",
+        "BEER Fair Value: z=-2.76σ"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "confirmed",
-        "pair": "AUD/USD",
+        "pair": "NZD/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction",
-          "price moved 1.3 ATR with it over five sessions"
+          "price moved 2.0 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
