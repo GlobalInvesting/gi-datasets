@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T02:46:44Z",
+  "generatedAt": "2026-12-07T20:03:36Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 79,
+  "aliasCount": 81,
   "aliases": [
     {
       "currency": "AUD",
@@ -614,25 +614,6 @@
       }
     },
     {
-      "currency": "USD",
-      "primary_title": "Dallas Fed Manufacturing Index",
-      "yahoo_title": "Dallas Fed Mfg Bus Idx*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-30",
-          "forecast_primary": 7.3,
-          "forecast_yahoo": null,
-          "actual_primary": 6.8,
-          "actual_yahoo": 6.8,
-          "previous_primary": 13.4,
-          "previous_yahoo": 13.4,
-          "actual_yahoo_raw": "6.8",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "13.4"
-        }
-      }
-    },
-    {
       "currency": "AUD",
       "primary_title": "Australia Building Approvals m/m",
       "yahoo_title": "Building Approvals",
@@ -686,44 +667,6 @@
           "actual_yahoo_raw": "-0.9",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.1"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Nationwide Housing Prices MoM",
-      "yahoo_title": "Nationwide house price mm*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": -0.1,
-          "forecast_yahoo": null,
-          "actual_primary": -0.2,
-          "actual_yahoo": -0.2,
-          "previous_primary": -0.1,
-          "previous_yahoo": 0.0,
-          "actual_yahoo_raw": "-0.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Nationwide Housing Prices YoY",
-      "yahoo_title": "Nationwide house price yy*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": 0.3,
-          "forecast_yahoo": null,
-          "actual_primary": 0.0,
-          "actual_yahoo": 0.0,
-          "previous_primary": 0.5,
-          "previous_yahoo": 0.5,
-          "actual_yahoo_raw": "0",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.5"
         }
       }
     },
@@ -1427,6 +1370,101 @@
           "actual_yahoo_raw": "52",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "56.4"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Coincident Index m/m",
+      "yahoo_title": "Coincident Index",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-07",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 0.4,
+          "actual_yahoo": 0.4,
+          "previous_primary": 0.7,
+          "previous_yahoo": 0.7,
+          "actual_yahoo_raw": "0.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.7"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Lloyds House Price Index MoM",
+      "yahoo_title": "Lloyds House Prices MM*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-07",
+          "forecast_primary": 0.2,
+          "forecast_yahoo": null,
+          "actual_primary": 0.2,
+          "actual_yahoo": 0.2,
+          "previous_primary": -0.6,
+          "previous_yahoo": -0.6,
+          "actual_yahoo_raw": "0.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-0.6"
+        }
+      }
+    },
+    {
+      "currency": "NOK",
+      "primary_title": "Norway Manufacturing Production m/m",
+      "yahoo_title": "Manufacturing Output MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-07",
+          "forecast_primary": -0.4,
+          "forecast_yahoo": null,
+          "actual_primary": 0.3,
+          "actual_yahoo": 0.3,
+          "previous_primary": 0.0,
+          "previous_yahoo": 0.0,
+          "actual_yahoo_raw": "0.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0"
+        }
+      }
+    },
+    {
+      "currency": "EUR",
+      "primary_title": "Greece GDP Growth Rate QoQ",
+      "yahoo_title": "GDP Revised QQ *",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-07",
+          "forecast_primary": 0.2,
+          "forecast_yahoo": null,
+          "actual_primary": 0.7,
+          "actual_yahoo": 0.4,
+          "previous_primary": 0.4,
+          "previous_yahoo": 0.4,
+          "actual_yahoo_raw": "0.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.4"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States CB Employment Trends Index",
+      "yahoo_title": "Employment Trends*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-07",
+          "forecast_primary": 107.78,
+          "forecast_yahoo": null,
+          "actual_primary": 109.12,
+          "actual_yahoo": 109.12,
+          "previous_primary": 108.36,
+          "previous_yahoo": 108.36,
+          "actual_yahoo_raw": "109.12",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "108.36"
         }
       }
     },
