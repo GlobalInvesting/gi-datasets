@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-07T23:50:47Z",
-  "generatedAt": "2026-12-07T23:50:47Z",
+  "lastUpdate": "2026-12-07T23:52:50Z",
+  "generatedAt": "2026-12-07T23:52:50Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -3884,9 +3884,9 @@
       "std": 0.212132
     },
     "JPY/boj bank lending yoy": {
-      "n": 2,
-      "mean": -0.1,
-      "std": 0.0
+      "n": 3,
+      "mean": -0.066667,
+      "std": 0.057735
     },
     "JPY/bank lending yoy": {
       "n": 2,
@@ -4072,6 +4072,36 @@
       "n": 2,
       "mean": -0.05,
       "std": 0.070711
+    },
+    "JPY/gdp growth rate qoq": {
+      "n": 2,
+      "mean": -0.1,
+      "std": 0.141421
+    },
+    "JPY/gdp price index yoy": {
+      "n": 2,
+      "mean": 0.1,
+      "std": 0.0
+    },
+    "JPY/gdp yoy": {
+      "n": 2,
+      "mean": -0.25,
+      "std": 0.636396
+    },
+    "JPY/private non-residential investment qoq": {
+      "n": 2,
+      "mean": 1.45,
+      "std": 1.767767
+    },
+    "JPY/private consumption qoq": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 0.141421
+    },
+    "JPY/net exports contribution to gdp qoq": {
+      "n": 2,
+      "mean": -0.3,
+      "std": 0.282843
     }
   },
   "events": [
@@ -103625,7 +103655,7 @@
       "flag": "🇯🇵",
       "event": "BoJ Bank Lending y/y",
       "impact": "low",
-      "actual": null,
+      "actual": "5.1%",
       "forecast": "5.1%",
       "previous": "5.2%"
     },
@@ -103638,7 +103668,7 @@
       "flag": "🇯🇵",
       "event": "Japan GDP q/q",
       "impact": "high",
-      "actual": null,
+      "actual": "-0.2%",
       "forecast": "0.0%",
       "previous": "0.0%"
     },
@@ -103651,7 +103681,7 @@
       "flag": "🇯🇵",
       "event": "Japan GDP Price Index y/y",
       "impact": "medium",
-      "actual": null,
+      "actual": "2.5%",
       "forecast": "2.4%",
       "previous": "2.4%"
     },
@@ -103664,7 +103694,7 @@
       "flag": "🇯🇵",
       "event": "Japan GDP y/y",
       "impact": "medium",
-      "actual": null,
+      "actual": "-0.8%",
       "forecast": "-0.1%",
       "previous": "-0.1%"
     },
@@ -103677,7 +103707,7 @@
       "flag": "🇯🇵",
       "event": "Japan Private Non-Residential Investment q/q",
       "impact": "low",
-      "actual": null,
+      "actual": "1.8%",
       "forecast": "1.6%",
       "previous": "1.6%"
     },
@@ -103690,7 +103720,7 @@
       "flag": "🇯🇵",
       "event": "Japan Private Consumption q/q",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.2%",
       "forecast": "-0.3%",
       "previous": "-0.3%"
     },
@@ -103703,7 +103733,7 @@
       "flag": "🇯🇵",
       "event": "Japan Net Exports Contribution to GDP q/q",
       "impact": "medium",
-      "actual": null,
+      "actual": "-0.7%",
       "forecast": "-0.6%",
       "previous": "-0.6%"
     },
@@ -103729,7 +103759,7 @@
       "flag": "🇯🇵",
       "event": "Japan Goods Trade Balance",
       "impact": "low",
-      "actual": null,
+      "actual": "-542.1B",
       "forecast": "160.9B",
       "previous": "-187.5B"
     },
@@ -103742,7 +103772,7 @@
       "flag": "🇯🇵",
       "event": "Japan Adjusted Current Account",
       "impact": "medium",
-      "actual": null,
+      "actual": "1183.4B",
       "forecast": "1968.3B",
       "previous": "1817.7B"
     },
