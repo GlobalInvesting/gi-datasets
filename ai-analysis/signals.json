@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-08T00:07:22Z",
+  "generated_at": "2026-12-08T07:14:30Z",
   "signals": [
     {
-      "time": "23:58",
+      "time": "07:09",
       "priority": "critical",
-      "title": "EUR/AUD — G10 Bilateral Theme + Policy Divergence",
-      "text": "The G10 scorecard flags a dominant divergence as EUR averages +0.494% across 9 pairs while AUD drops −0.869% across 4 pairs, generating a 1.363% spread that crosses the critical threshold. AUD is under severe pressure following heavy institutional liquidation, with CFTC Leveraged Funds slashing AUD net to −1,888 contracts (pctl 2, z −3.14) via a massive WoW drain of −25,790 contracts. While the nominal cash spread favors AUD carry with RBA at 4.85% vs ECB at 2.65%, the real policy rate differential sits compressed at 0.55% vs 0.52%. On the charts, EUR/USD holds firm intraday while AUD/USD trades at 0.6581, remaining entrenched in a downtrend entirely below its falling SMA20/50/200 cluster at 0.6682/0.6862/0.7022 and extended 2.02 ATR from its 20-day mean. Incoming event risk is elevated as markets widely anticipate the RBA to pause at 4.85% after five consecutive hikes, eliminating near-term tightening momentum. Trade bias: Long EUR/AUD; multi-day cross momentum and extreme speculative liquidation in AUD favor continuation. Catalyst: RBA Interest Rate Decision at 04:30 UTC. Risk: A hawkish dissent or surprise hike from the RBA halts AUD underperformance.",
+      "title": "EUR/AUD — G10 Bilateral Theme + RBA Hold",
+      "text": "EUR/AUD trades bid as the G10 scorecard flags a 1.370% leader-to-laggard spread, with EUR outperforming at +0.511% across 9 pairs while AUD sits as the G10 laggard at -0.859% across 4 pairs. RBA Governor Bullock stated the board only considered holding rates steady at 4.85%, characterising the pause as neither hawkish nor dovish while noting productivity caps growth. The rate differential of RBA 4.85% vs ECB 2.65% provides a -220bp nominal carry deficit for EUR/AUD, but severe AUD macro disappointment reflected in an ESI of -9.8 and COT LF net at -1,888 (2nd percentile, z -3.14σ) overrules carry support. AUD/USD has broken to fresh one-year lows around 0.6580, remaining pinned below its SMA20/50/200 cluster at 0.6682/0.6862/0.7020 in a established downtrend. Trade bias: Long EUR/AUD; structural G10 divergence and AUD positioning weakness outweigh the negative carry spread. Catalyst: ECB President Lagarde speech at 09:10 UTC. Risk: ECB dovish pivot or rebound in global risk sentiment unwinding EUR relative outperformance.",
       "evidence": [
-        "EUR 1W avg: +0.494% (n=9)",
-        "AUD 1W avg: -0.869% (n=4)",
-        "G10 spread: 1.363%"
+        "EUR 1W avg: +0.511% (n=9)",
+        "AUD 1W avg: -0.859% (n=4)",
+        "G10 spread: 1.370%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -29,14 +29,14 @@
       }
     },
     {
-      "time": "23:55",
+      "time": "07:06",
       "priority": "critical",
-      "title": "USD/JPY — Crowded Carry at Key Intervention Threshold",
-      "text": "USD/JPY trades at 160.30, holding above its SMA20/50/200 cluster at 159.70/158.64/159.05 with the rising 20-day average confirming an established uptrend. Spot has crossed above 160.00, the critical psychological threshold that previously triggered Ministry of Finance intervention and acute verbal pushback. The pair remains underpinned by a robust carry backdrop, with Fed at 4.00% vs BoJ at 1.25% delivering a 275bp policy rate advantage and SOFR at 3.91% vs TONA at 1.23% generating a +268bp OIS carry premium. Options markets reflect intense protection demand as 1M ATM implied volatility trades at 7.2% against 30-day realized volatility of 4.7%, creating an elevated vol risk premium of +2.5% alongside a 25-delta risk reversal of −1.35 favoring downside put protection. CFTC data shows Leveraged Funds net short JPY by −35,535 contracts after a large WoW liquidation of −21,626 contracts, indicating crowded positioning susceptible to headline shocks. Trade bias: Neutral USD/JPY; structural carry demand conflicts directly with acute official intervention risk above 160.00. Catalyst: BoJ Interest Rate Decision on 18 Dec. Risk: Formal foreign exchange intervention by Japanese authorities triggers a rapid liquidation of crowded carry longs.",
+      "title": "USD/JPY — Intervention Risk at Key Threshold",
+      "text": "USD/JPY trades at 160.41, holding above its SMA20/50/200 cluster at 159.70/158.64/159.11 in a confirmed technical uptrend. A 268bp SOFR-TONA OIS carry differential (Fed 4.00% vs BoJ 1.25%) maintains structural upward pressure on the pair. The 160.00 handle represents a critical line where past Japanese Ministry of Finance verbal warnings and physical market interventions occurred. Options pricing signals heightened downside hedging demand, with 1M 25d Risk Reversals printing at -1.35 alongside a 2.7% Vol Risk Premium (IV 7.2% vs HV30 4.5%). JPY COT LF net positioning stands short at -35,535 contracts (77th percentile), leaving carry traders exposed to sharp unwinds should official intervention materialize. Trade bias: Neutral/cautious USD/JPY; carry advantage remains intact but risk-reward long above 160.00 is degraded by intervention risk. Catalyst: Fed Rate Decision on 9 Dec. Risk: Sustained break above 160.50 without MoF action accelerating momentum toward 162.00.",
       "evidence": [
-        "USD/JPY: 160.30 above 160.00",
-        "Fed 4.00% vs BoJ 1.25% — 275bp",
-        "USD/JPY VRP: +2.5% (IV 7.2% vs HV30 4.7%)"
+        "USD/JPY Spot: 160.41",
+        "USD/JPY 25d RR: -1.35",
+        "SOFR vs TONA OIS: +268bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -45,43 +45,14 @@
       }
     },
     {
-      "time": "23:51",
+      "time": "07:04",
       "priority": "warning",
-      "title": "EUR/JPY — Extreme Downside Options Skew",
-      "text": "EUR/JPY trades at 174.27, retaining an upward posture supported by ECB at 2.65% vs BoJ at 1.25% generating a +140bp carry spread and €STR at 2.45% vs TONA at 1.23% maintaining a +122bp OIS carry advantage. However, the options market exhibits significant defensiveness, with the 1-month 25-delta risk reversal printing at −1.51, crossing the extreme threshold with pronounced put demand over calls. This defensive options posture sharply contrasts with institutional spot positions, as speculative EUR positioning stands net short −91,490 contracts (pctl 15, z −1.23) while JPY net shorts sit at −35,535 contracts. Furthermore, the BEER fair value model flags EUR/JPY as cheap at z = −2.45σ, with spot trading below its model estimate of 177.53. With VIX elevated at 23.3, downside tail-risk hedging reflects growing concern over sharp carry unwinds or sudden yen intervention. Trade bias: Bearish EUR/JPY; extreme put skew and elevated volatility indicate high risk of carry compression. Catalyst: ECB President Lagarde speech at 09:10 UTC. Risk: Broader risk sentiment stabilizes and intervention fears subside, prompting a rally back toward fair value.",
+      "title": "NZD/USD — Retail Extreme vs Spec Short Squeeze Setup",
+      "text": "NZD/USD trades at 0.5412, remaining below its SMA20/50/200 cluster at 0.5475/0.5569/0.5767 within a broader downtrend structure. Retail sentiment on Retail sentiment data shows an extreme 93% long position, generating a strong contrarian signal that points to potential downside continuation. Conversely, institutional positioning via CFTC COT reports shows Leveraged Funds net short -19,246 contracts (44th percentile), while OIS market pricing indicates a hawkish bias for the RBNZ ahead of its interest rate decision. BEER model valuation shows NZD/USD cheap at a z-score of -1.96σ against a fair value of 0.5490. The clash between extreme retail long positioning and institutional short positioning creates high volatility potential around monetary policy events. Trade bias: Bearish NZD/USD; extreme retail long positioning aligns with the broader technical downtrend. Catalyst: RBNZ Interest Rate Decision today at 01:00 UTC (25bp hike expected). Risk: Hawkish RBNZ decision forcing a rapid short squeeze among leveraged accounts toward 0.5475.",
       "evidence": [
-        "EUR/JPY 25d RR: -1.51 (extreme put skew)",
-        "ECB 2.65% vs BoJ 1.25% — 140bp",
-        "EUR/JPY BEER z-score: -2.45σ"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "caution",
-        "pair": "EUR/JPY",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction"
-        ],
-        "conflicts": [
-          "fundamental votes (carry, 2Y spread, OIS pricing, fair value) point against it"
-        ],
-        "read": {
-          "bias": "Bullish",
-          "conviction": "low",
-          "technical_alignment": "counter_trend",
-          "asof": "2026-12-07"
-        }
-      }
-    },
-    {
-      "time": "23:46",
-      "priority": "warning",
-      "title": "NZD/USD — Retail Long Crowding vs OIS Rate Advantage",
-      "text": "NZD/USD trades at 0.5400, holding below its SMA20/50/200 moving-average cluster at 0.5475/0.5569/0.5769 in an established daily downtrend. Speculative futures positioning via CFTC shows Leveraged Funds net short −19,246 contracts (pctl 44, z −0.20), whereas Retail sentiment data retail sentiment registers an extreme 93% long bias with only 7% short. This sharp divergence between institutional positioning and retail consensus creates substantial capitulation risk for retail longs if support levels fail. Macro drivers remain tilted against the kiwi as Fed at 4.00% vs RBNZ at 2.75% produces a +1 favoring the dollar, corroborated by a SOFR-to-OCR overnight spread of +116bp. In addition, New Zealand's Economic Surprise Index sits at −12.6, showing sustained data disappointments compared to the US ESI at +6.9. Trade bias: Bearish NZD/USD; retail long crowding into resistance exposes the pair to further liquidation toward the structural trend. Catalyst: RBNZ Interest Rate Decision on 9 Dec. Risk: An aggressive 25bp hike accompanied by hawkish forward guidance from the RBNZ forces a squeeze on institutional short positions.",
-      "evidence": [
-        "NZD/USD retail: 93% long vs 7% short",
-        "Fed 4.00% vs RBNZ 2.75% — 125bp",
-        "NZD ESI: -12.6 vs USD ESI: +6.9"
+        "NZD/USD Retail: 93% Long",
+        "NZD COT LF Net: -19,246",
+        "NZD/USD BEER z-score: -1.96σ"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -98,6 +69,22 @@
           "technical_alignment": "technical_neutral",
           "asof": "2026-12-07"
         }
+      }
+    },
+    {
+      "time": "06:58",
+      "priority": "info",
+      "title": "USD/NOK — Macro Divergence vs Retail Positioning",
+      "text": "USD/NOK trades at 9.896, positioned above its SMA20/50/200 cluster at 9.742/9.555/9.507 as the technical uptrend remains in force. Norway's Economic Surprise Index leads G10 currencies at +16.8, supported by strong employment data, while Norges Bank maintains a restrictive 4.50% policy rate (real rate +1.84%). Despite fundamental NOK support, retail sentiment is 100% long USD/NOK, presenting a total retail positioning extreme. The 2Y yield differential sits at -39bp favoring USD, though 5D momentum has widened by -17bp in favor of the dollar. Trade bias: Neutral USD/NOK; strong Norwegian macroeconomic beats contend with dollar yield momentum. Catalyst: US Trade Balance release at 13:30 UTC. Risk: US dollar momentum accelerating on broader risk-off equity flows, pushing USD/NOK through 9.95.",
+      "evidence": [
+        "NOK ESI: +16.8",
+        "USD/NOK Retail: 100% Long",
+        "NOK Real Rate: +1.84%"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "not_directional",
+        "pair": "USD/NOK"
       }
     }
   ]
