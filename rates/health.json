@@ -1,5 +1,5 @@
 {
-  "runTimestamp": "2026-12-08T17:01:00.381198Z",
+  "runTimestamp": "2026-12-08T20:09:44.885104Z",
   "runDate": "2026-12-08",
   "crossCheckOk": true,
   "currencies": {
@@ -11,9 +11,9 @@
       "issues": []
     },
     "EUR": {
-      "status": "ok",
+      "status": "cached",
       "rate": "2.65",
-      "source": "ECB-HTML-DFR+spread",
+      "source": "cached-file",
       "date": "2026-12-08",
       "issues": []
     },
@@ -75,6 +75,8 @@
     }
   },
   "issues": [],
-  "warnings": [],
-  "overallStatus": "ok"
+  "warnings": [
+    "EUR: kept cached 2026-12-08 value over older ECB-SDMX candidate (2026-09-16) \u2014 likely a laggy fallback source"
+  ],
+  "overallStatus": "degraded_cached"
 }
