@@ -1,43 +1,31 @@
 {
-  "generated_at": "2026-12-08T08:05:33Z",
+  "generated_at": "2026-12-08T13:01:19Z",
   "signals": [
     {
-      "time": "08:01",
+      "time": "12:58",
       "priority": "critical",
-      "title": "USD/JPY — Intervention Risk + 160 Level + Carry",
-      "text": "USD/JPY trades at 160.50, holding above its SMA20/50/200 cluster at 159.70/158.64/159.11. 160.00 remains the key level that has previously triggered verbal warnings from Japanese officials, and intervention risk rises sharply on a sustained break above 160.00. SOFR 3.91% vs TONA 1.23% (+268bp OIS carry advantage) continues to sustain the structural bid for USD. Saxo 1M options show USD/JPY 25d RR at -1.35 (put skew) alongside IV of 7.2% vs HV30 4.5% (VRP +2.7%), signaling that institutional markets are heavily paying for downside crash protection against policy action even as spot grinds higher. CFTC JPY net short sits at -35,535 contracts (pctl 77), confirming carry positioning remains crowded with minimal cushion for an unwind. Trade bias: Long USD/JPY, carry-driven while VIX sits at 23.3. Catalyst: Fed Rate Decision on 9 Dec and BoJ Rate Decision on 18 Dec. Risk: Direct intervention by Ministry of Finance or a sharp risk-off spike in VIX above 25 forcing carry liquidation.",
+      "title": "USD/JPY — Intervention Risk + Vol Premium",
+      "text": "USD/JPY trades at 160.65, holding above its SMA20/50/200 cluster at 159.70/158.64/159.05 with the uptrend fully in force. Spot trading above 160.00 elevates the threat of official intervention, as this threshold previously provoked direct market defenses. The OIS carry spread remains wide at +268bp favoring USD (SOFR 3.91% vs TONA 1.23%), sustaining underlying carry demand despite macro headline friction. Options markets reflect intense asymmetry: 1M ATM IV trades at 7.2% against HV30 of 4.4%, generating an elevated Vol Risk Premium of +2.8 percentage points alongside a -1.35 25-delta risk reversal put skew. CFTC data shows leveraged funds holding JPY net short of -35,535 contracts, down WoW by -21,626 contracts as exposure trims. The correlation between USD/JPY and VIX sits at -0.271 (z = -2.20σ vs norm of +0.253), confirming the breakdown of traditional safe-haven behavior while carry positioning dominates. Trade bias: Neutral/fading topside USD/JPY; asymmetric downside skew on intervention risk above 160.00. Catalyst: FOMC Interest Rate Decision on 9 Dec. Risk: Sustained bilateral acceptance above 161.00 absent official pushback.",
       "evidence": [
-        "USD/JPY: 160.50",
-        "OIS spread: SOFR 3.91% vs TONA 1.23% (+268bp)",
-        "25d RR: -1.35 | VRP: +2.7%"
+        "USD/JPY Spot: 160.65",
+        "VRP: +2.8% (IV 7.2% vs HV30 4.4%)",
+        "OIS carry: +268bp favors USD"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/JPY",
-        "direction": 1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "fundamental votes point with it"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Bullish",
-          "conviction": "low",
-          "technical_alignment": "aligned",
-          "asof": "2026-12-07"
-        }
+        "verdict": "not_directional",
+        "pair": "USD/JPY"
       }
     },
     {
-      "time": "07:58",
+      "time": "12:54",
       "priority": "warning",
-      "title": "EUR/AUD — G10 Bilateral Theme + RBA Pause",
-      "text": "EUR/AUD highlights a strong G10 bilateral divergence with EUR outperforming at 1W avg +0.425% (n=9 pairs) while AUD sags at 1W avg -0.751% (n=4 pairs), generating a 1.176% spread. AUD/USD has plunged to one-year lows at 0.6582 after RBA Governor Bullock signaled a neutral hold stance, stating the board only considered keeping rates steady at 4.85%. AUD CFTC LF net short sits at -1,888 (pctl 2, z -3.14), marking an extreme positioning low at the bottom decile of its 52-week range. Despite RBA 4.85% holding nominal carry over ECB 2.65%, soft Australian economic surprise momentum (AUD ESI -9.8) and dovish central bank guidance keep the currency under broad pressure. AUD/USD trends lower below its SMA20/50/200 cluster (0.6682/0.6862/0.7020) and extended 2.02 ATR below its 20-day average. Trade bias: Bullish EUR/AUD, driven by monetary policy divergence. Catalyst: ECB President Lagarde speech today at 09:10 UTC. Risk: Spread compresses below 0.80% if European data disappoints or commodity markets stage a sharp recovery.",
+      "title": "EUR/AUD — G10 Bilateral Theme + Monetary Divergence",
+      "text": "The G10 Currency Strength Scorecard registers a bilateral theme between EUR and AUD, with EUR averaging +0.344% across 9 pairs while AUD lags at -0.722% across 4 pairs, creating a 1.067% spread. This cross-currency divergence expands even though policy carry structurally favors AUD, with RBA at 4.85% vs ECB at 2.65% (a -220bp nominal policy deficit for EUR). The RBA kept rates on hold at 4.85% today while Governor Bullock maintained a hawkish tightening bias, yet AUD sentiment remains depressed following weak data. CFTC data highlights acute positioning extremes: AUD leveraged fund positioning collapsed WoW by -25,790 to net short -1,888 contracts (pctl 2, z -3.14), marking an extreme positioning tail within its 52-week range. Concurrently, AUD ESI stands at -9.8 while EUR ESI sits at -0.8. On the daily chart, EUR/USD holds at 1.0847 while AUD/USD trades at 0.6575 below all major daily moving averages. Trade bias: Long EUR/AUD; strong relative momentum against persistent AUD underperformance. Catalyst: ECB President Lagarde speech on 9 Dec. Risk: Aggressive short-squeeze in AUD across G10 crosses compressing the 1.067% scorecard gap below 0.80%.",
       "evidence": [
-        "EUR 1W avg: +0.425% (n=9)",
-        "AUD 1W avg: -0.751% (n=4)",
-        "G10 spread: 1.176%"
+        "G10 spread: 1.067%",
+        "EUR 1W avg: +0.344% (n=9)",
+        "AUD 1W avg: -0.722% (n=4)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -57,41 +45,42 @@
       }
     },
     {
-      "time": "07:56",
+      "time": "12:51",
       "priority": "warning",
-      "title": "NZD/USD — Retail Divergence + Option Skew",
-      "text": "NZD/USD trades at 0.5407, remaining locked in a firm downtrend below its SMA20/50/200 cluster (0.5475/0.5569/0.5767). CFTC Leveraged Funds hold net short -19,246 contracts (long% 30.8%), whereas Retail sentiment data retail positioning shows an extreme 93% long stance (7% short), creating an institutional-versus-retail divergence. Fed SOFR 3.91% vs RBNZ OCR 2.75% provides a +116bp carry advantage to the US Dollar, further reinforced by negative growth momentum represented by NZD ESI (-12.6). Saxo 1M options show NZD/USD BEER model z-score at -1.96σ cheap, yet technical momentum and institutional flows favor downside expansion. Extreme retail long concentration creates substantial capitulation risk if support fails. Trade bias: Bearish NZD/USD, riding macro downtrend against retail crowding. Catalyst: RBNZ Interest Rate Decision on 9 Dec (01:00 UTC) and BoC/Fed meetings. Risk: Hawkish surprise from RBNZ forcing immediate short covering across institutional accounts.",
+      "title": "AUD/USD — Positioning Collapse + Rate Support",
+      "text": "AUD/USD trades at 0.6575, positioned entirely below its SMA20/50/200 cluster at 0.6682/0.6862/0.7022, extended 2.02 ATR below the 20-day average. RBA holds at 4.85%. CFTC positioning shows Leveraged Funds net short -1,888 contracts following a massive 4-week liquidation of -45,420 contracts, pushing the 52-week percentile to 2 (z = -3.14σ). In the options space, 25-delta risk reversals trade at -1.15, signaling sustained demand for downside puts despite extended technical metrics. US 5Y yields rose +27bp over the last 5 sessions (nominal 4.92% = real 2.77% +25bp, breakeven 2.15% +2bp via FRED), confirming real-yield-led dollar firmness that neutralizes AUD carry support. Trade bias: Bearish AUD/USD; technical downtrend intact despite RBA carry advantage. Catalyst: FOMC Interest Rate Decision on 9 Dec. Risk: A daily close above the SMA20 at 0.6682 triggering covering across crowded speculative shorts.",
       "evidence": [
-        "NZD COT LF net: -19,246",
-        "Retail sentiment: 93% Long",
-        "OIS carry: +116bp USD advantage"
+        "AUD COT pctl(52w): 2 (z=-3.14)",
+        "AUD/USD OIS carry: -94bp favors AUD",
+        "AUD/USD Spot: 0.6575"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "unconfirmed",
-        "pair": "NZD/USD",
+        "verdict": "confirmed",
+        "pair": "AUD/USD",
         "direction": -1,
         "supports": [
-          "technical regime points with the stated direction"
+          "technical regime points with the stated direction",
+          "fundamental votes point with it"
         ],
         "conflicts": [],
         "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
+          "bias": "Bearish",
+          "conviction": "low",
+          "technical_alignment": "aligned",
           "asof": "2026-12-07"
         }
       }
     },
     {
-      "time": "07:53",
+      "time": "12:44",
       "priority": "info",
-      "title": "USD/NOK — Retail Sentiment Extreme + ESI Beat",
-      "text": "USD/NOK trades at 9.8960, maintaining an uptrend above its SMA20/50/200 cluster (9.742/9.555/9.507). Retail positioning on Retail sentiment data shows an absolute extreme of 100% long traders, presenting a stark contrarian signal. This retail long stance conflicts directly with Norwegian fundamental data outperformance, where NOK leads G10 Economic Surprise Index at +16.8, supported by a massive unemployment surprise shock (z=+102.60σ). Norges Bank policy rate at 4.5% provides a restrictive real policy rate of +1.84%, narrowing the nominal gap with Fed 4.00%. With Brent crude elevated at $81.80/bbl following Middle East transit disruptions, extreme retail long crowding creates asymmetric unwinding risk toward 9.742 support. Trade bias: Bearish USD/NOK, contrarian play against 100% retail long positioning. Catalyst: United States Trade Balance release at 13:30 UTC today. Risk: Sustained surge in broad USD DXY above 105.00 overriding domestic Norwegian data momentum.",
+      "title": "USD/NOK — Retail Sentiment vs Trend Structure",
+      "text": "USD/NOK trades at 9.896, positioned cleanly above its SMA20/50/200 cluster at 9.742/9.555/9.505 with an active uptrend structure marking higher highs and lows. Retail sentiment data retail sentiment registers an extreme 100% long positioning reading (0% short), providing a textbook contrarian setup against the prevailing institutional trend. Fundamentally, Norges Bank holds rates at 4.50% against Fed at 4.00%, giving NOK a 50bp policy carry advantage. Moreover, NOK displays the strongest macro data momentum in G10 with an ESI of +16.8 (28 beats vs 12 misses), reinforced by firm WTI crude prices at $82.30/bbl (+0.93% intraday). The 20-day 2Y yield spread between Norway and the US widened -49bp in USD's favor to -34bp, underpinning the institutional spot grind higher despite retail crowding. Trade bias: Bearish USD/NOK; contrarian positioning reversal against retail 100% long extreme. Catalyst: Norges Bank policy meeting on 17 Dec. Risk: Sustained break above 9.950 invalidating contrarian mean-reversion and confirming trend continuation.",
       "evidence": [
-        "USD/NOK Retail: 100% Long",
-        "NOK ESI: +16.8 (G10 Leader)",
-        "USD/NOK spot: 9.8960"
+        "Retail sentiment: 100% Long",
+        "NOK ESI: +16.8",
+        "USD/NOK SMA20: 9.742"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
