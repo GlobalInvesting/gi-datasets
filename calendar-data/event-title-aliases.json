@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T07:14:15Z",
+  "generatedAt": "2026-12-08T18:55:49Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 89,
+  "aliasCount": 87,
   "aliases": [
     {
       "currency": "AUD",
@@ -82,63 +82,6 @@
       }
     },
     {
-      "currency": "USD",
-      "primary_title": "United States S&P/CS HPI Composite-20 y/y",
-      "yahoo_title": "CaseShiller 20 YY NSA",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-24",
-          "forecast_primary": null,
-          "forecast_yahoo": null,
-          "actual_primary": 2.56,
-          "actual_yahoo": 2.6,
-          "previous_primary": null,
-          "previous_yahoo": 2.7,
-          "actual_yahoo_raw": "2.6",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "2.7"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States S&P/CS HPI Composite-20 n.s.a. m/m",
-      "yahoo_title": "CaseShiller 20 MM NSA*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-24",
-          "forecast_primary": null,
-          "forecast_yahoo": null,
-          "actual_primary": -0.54,
-          "actual_yahoo": -0.5,
-          "previous_primary": null,
-          "previous_yahoo": -0.4,
-          "actual_yahoo_raw": "-0.5",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.4"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States S&P/CS HPI Composite-20 s.a. m/m",
-      "yahoo_title": "CaseShiller 20 MM SA*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-24",
-          "forecast_primary": null,
-          "forecast_yahoo": null,
-          "actual_primary": 0.13,
-          "actual_yahoo": 0.1,
-          "previous_primary": null,
-          "previous_yahoo": 0.3,
-          "actual_yahoo_raw": "0.1",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.3"
-        }
-      }
-    },
-    {
       "currency": "AUD",
       "primary_title": "Australia Construction Work Done q/q",
       "yahoo_title": "Construction Work Done",
@@ -159,25 +102,6 @@
     },
     {
       "currency": "USD",
-      "primary_title": "United States Core PCE Price Index m/m",
-      "yahoo_title": "Monthly Home Price MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 0.3,
-          "forecast_yahoo": null,
-          "actual_primary": 0.3,
-          "actual_yahoo": 0.0,
-          "previous_primary": 0.3,
-          "previous_yahoo": 0.3,
-          "actual_yahoo_raw": "0",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.3"
-        }
-      }
-    },
-    {
-      "currency": "USD",
       "primary_title": "United States GDP q/q",
       "yahoo_title": "GDP 2nd Estimate",
       "evidence": {
@@ -192,6 +116,25 @@
           "actual_yahoo_raw": "4.3",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "3.4"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Core PCE Price Index q/q",
+      "yahoo_title": "Core PCE Prices Prelim",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-11-25",
+          "forecast_primary": 2.5,
+          "forecast_yahoo": null,
+          "actual_primary": 2.5,
+          "actual_yahoo": 2.5,
+          "previous_primary": 2.5,
+          "previous_yahoo": 2.5,
+          "actual_yahoo_raw": "2.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.5"
         }
       }
     },
@@ -743,25 +686,6 @@
           "actual_yahoo_raw": "1.7",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "-1.9"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Dallas Fed Services Revenues",
-      "yahoo_title": "Dallas Fed Services Revenues*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": 8.0,
-          "forecast_yahoo": null,
-          "actual_primary": 4.5,
-          "actual_yahoo": 4.5,
-          "previous_primary": 4.4,
-          "previous_yahoo": 4.4,
-          "actual_yahoo_raw": "4.5",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "4.4"
         }
       }
     },
@@ -1617,6 +1541,44 @@
           "actual_yahoo_raw": "45.7",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "46.1"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Nonfarm Productivity q/q",
+      "yahoo_title": "Productivity Revised",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-08",
+          "forecast_primary": 3.6,
+          "forecast_yahoo": null,
+          "actual_primary": 4.9,
+          "actual_yahoo": 4.9,
+          "previous_primary": 3.6,
+          "previous_yahoo": 3.6,
+          "actual_yahoo_raw": "4.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.6"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Unit Labor Costs q/q",
+      "yahoo_title": "Unit Labor Costs Revised",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-08",
+          "forecast_primary": -0.7,
+          "forecast_yahoo": null,
+          "actual_primary": -2.0,
+          "actual_yahoo": -2.0,
+          "previous_primary": -0.7,
+          "previous_yahoo": -0.7,
+          "actual_yahoo_raw": "-2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-0.7"
         }
       }
     },
