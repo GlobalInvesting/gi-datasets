@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:40:52Z",
+  "generatedAt": "2026-12-08T07:14:15Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
@@ -382,25 +382,6 @@
           "actual_yahoo_raw": "-0.01",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.09"
-        }
-      }
-    },
-    {
-      "currency": "NOK",
-      "primary_title": "Norway Retail Sales m/m",
-      "yahoo_title": "Retail Sales Ex. Auto",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-27",
-          "forecast_primary": 0.1,
-          "forecast_yahoo": null,
-          "actual_primary": 0.5,
-          "actual_yahoo": 0.5,
-          "previous_primary": -0.4,
-          "previous_yahoo": -0.4,
-          "actual_yahoo_raw": "0.5",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.4"
         }
       }
     },
@@ -1617,6 +1598,25 @@
           "actual_yahoo_raw": "0.2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "1.1"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Economy Watchers Index for Current Conditions",
+      "yahoo_title": "Economy Watchers Poll SA*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-08",
+          "forecast_primary": 46.0,
+          "forecast_yahoo": null,
+          "actual_primary": 45.7,
+          "actual_yahoo": 45.7,
+          "previous_primary": 46.1,
+          "previous_yahoo": 46.1,
+          "actual_yahoo_raw": "45.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "46.1"
         }
       }
     },
