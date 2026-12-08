@@ -1,27 +1,27 @@
 {
-  "runTimestamp": "2026-12-07T21:37:13.425801Z",
-  "runDate": "2026-12-07",
+  "runTimestamp": "2026-12-08T15:10:05.325425Z",
+  "runDate": "2026-12-08",
   "crossCheckOk": true,
   "currencies": {
     "USD": {
       "status": "ok",
       "rate": "4.00",
       "source": "NYFed-EFFR",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "issues": []
     },
     "EUR": {
-      "status": "cached",
+      "status": "ok",
       "rate": "2.65",
-      "source": "cached-file",
-      "date": "2026-12-01",
+      "source": "ECB-HTML-DFR+spread",
+      "date": "2026-12-08",
       "issues": []
     },
     "GBP": {
       "status": "ok",
       "rate": "4",
       "source": "BoE-CSV",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "issues": []
     },
     "JPY": {
@@ -32,24 +32,24 @@
       "issues": []
     },
     "CAD": {
-      "status": "cached",
+      "status": "ok",
       "rate": "2.50",
-      "source": "cached-file",
+      "source": "BoC-Valet",
       "date": "2026-12-01",
       "issues": []
     },
     "AUD": {
-      "status": "cached",
+      "status": "ok",
       "rate": "4.85",
-      "source": "cached-file",
-      "date": "2026-12-01",
+      "source": "RBA-HTML",
+      "date": "2026-12-09",
       "issues": []
     },
     "CHF": {
       "status": "ok",
       "rate": "0.00",
       "source": "SNB-scraping",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "issues": []
     },
     "NZD": {
