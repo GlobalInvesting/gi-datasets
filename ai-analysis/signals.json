@@ -1,37 +1,21 @@
 {
-  "generated_at": "2026-12-09T00:02:07Z",
+  "generated_at": "2026-12-09T05:56:28Z",
   "signals": [
     {
-      "time": "00:00",
+      "time": "05:54",
       "priority": "critical",
-      "title": "USD/JPY — Intervention Risk + Vol Premium",
-      "text": "USD/JPY trades at 160.73, holding above its SMA20/50/200 cluster at 159.80/158.71/159.08. Price action maintains an established uptrend above the critical 160.00 threshold, the historical boundary for Ministry of Finance verbal warnings and direct currency operations. Options markets reflect acute hedging demand, with 1M ATM implied volatility at 6.6% against a 30-day realized volatility of 4.4%, generating an elevated volatility risk premium of +2.2 points. The 25-delta risk reversal sits at -1.32, demonstrating a persistent put skew as desks pay up for downside protection despite spot strength. While the SOFR-TONA carry spread of +268bp sustains baseline carry interest, positioning remains vulnerable with JPY leveraged funds net short 35,535 contracts. Trade bias: Neutral/defensive USD/JPY; elevated intervention hazard caps upside above 160.00. Catalyst: FOMC interest rate decision and economic projections. Risk: Sustained bilateral push through 162.00 without official pushback, forcing options skew to normalize lower.",
+      "title": "USD/JPY — Intervention Risk + Yield Divergence",
+      "text": "USD/JPY trades at 161.05, holding above its SMA20 at 159.80 and SMA50 at 158.71 with the broader daily uptrend intact. The 160.00 threshold has historically triggered verbal warnings and actual Ministry of Finance intervention, elevating official sensitivity as spot extends through 161. Spot remains supported by wide rate differentials, with the Fed at 4.00% versus the BoJ at 1.25%, yielding a 275bp policy gap alongside a 268bp SOFR-TONA carry advantage for the dollar. Positioning data indicates speculative shorts are already extended, as CFTC leveraged funds sit net short 35,535 JPY contracts following a 21,626 contract weekly expansion. Options markets are pricing two-way tail risk, reflected in a 25-delta risk reversal of -1.32 favoring yen calls while 1-month implied volatility runs at 6.6% against a 4.6% 30-day realized volatility for a 2.0% volatility risk premium. Sustained closes above 161.00 increase the probability of direct Ministry of Finance action ahead of the upcoming central bank rate decisions. Trade bias: Long USD/JPY on carry while acknowledging intervention asymmetry. Catalyst: Fed interest rate decision at 19:00 UTC. Risk: Coordinated or unilateral Ministry of Finance currency intervention driving an aggressive unwind toward 158.70.",
       "evidence": [
-        "USD/JPY: 160.73",
-        "VRP: +2.2% (IV 6.6% vs HV30 4.4%)",
-        "Fed-BoJ OIS spread: +268bp"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "not_directional",
-        "pair": "USD/JPY"
-      }
-    },
-    {
-      "time": "23:56",
-      "priority": "warning",
-      "title": "NZD/USD — RBNZ Policy Decision + Retail Divergence",
-      "text": "NZD/USD trades at 0.5414, remaining locked in a structural downtrend below its SMA20/50/200 cluster at 0.5466/0.5565/0.5766. Speculative positioning shows leveraged funds net short 19,246 contracts, directly opposing extreme retail sentiment where 93% of retail traders are positioned long. Institutional bank research highlights that the RBNZ is widely expected to deliver a 25bp hike to 3.00% at today's meeting, leaving terminal rate guidance as the decisive driver. The overnight index swap spread gives the US dollar a +116bp carry advantage over the New Zealand official cash rate, while New Zealand economic surprise index sits at -12.6, underscoring persistent domestic macro softness. Any perceived dovish tilt accompanying the hike threatens to trigger retail capitulation across crowded long balances. Trade bias: Bearish NZD/USD; technical trend and institutional carry run contrary to retail positioning. Catalyst: RBNZ interest rate decision and policy statement. Risk: RBNZ adopts an aggressively hawkish forward rate path that triggers speculative short covering toward the 20-day moving average.",
-      "evidence": [
-        "Retail sentiment: 93% long",
-        "NZD COT LF net: -19,246",
-        "NZD/USD: 0.5414"
+        "Fed 4.0% vs BoJ 1.25% — 275bp",
+        "USD/JPY 25d RR: -1.32",
+        "USD/JPY IV 6.6% vs HV30 4.6% — VRP: +2.0%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "unconfirmed",
-        "pair": "NZD/USD",
-        "direction": -1,
+        "pair": "USD/JPY",
+        "direction": 1,
         "supports": [
           "technical regime points with the stated direction"
         ],
@@ -45,24 +29,21 @@
       }
     },
     {
-      "time": "23:54",
+      "time": "05:51",
       "priority": "warning",
-      "title": "EUR/AUD — G10 Bilateral Theme + Carry",
-      "text": "The G10 currency strength scorecard flags EUR as the weekly outperformer averaging +0.461% across nine pairs, while AUD is the primary laggard down -0.727% across four pairs, generating an actionable bilateral spread of 1.187%. This cross-currency divergence expands against the underlying rate differential, as RBA cash rate at 4.85% holds an 220bp nominal policy premium over the ECB deposit facility at 2.65%. AUD remains fundamentally pressured by ongoing domestic data misses, with Australia's economic surprise index sliding to -9.8 alongside a steep 20-day narrowing of 44bp in the AU-US 2-year yield spread. Concurrently, AUD leveraged fund positioning sits in the 2nd percentile of its 52-week range with a z-score of -3.14 following a 25,790 contract weekly liquidation. EUR/AUD continues to push higher as capital rotates out of battered cyclical currencies. Trade bias: Long EUR/AUD; weekly cross-asset relative strength overrides the negative carry burden. Catalyst: ECB President Lagarde speech. Risk: Scorecard spread contracts below 0.80% alongside a rebound in base metals that restores demand for high-beta AUD carry.",
+      "title": "AUD/NZD — G10 Bilateral Theme + Monetary Divergence",
+      "text": "The G10 currency strength scorecard flags a notable divergence, with NZD leading all peers at +0.610% across four pairs while AUD lags at -0.529% across four pairs, generating an active bilateral spread of 1.139%. The underlying policy paths diverge as the RBNZ just delivered a calibrated rate hike to 3.00% while market pricing reflects an easing bias for the RBA despite its current 4.85% policy rate. Domestic economic momentum reinforces this divide, as Australian economic surprises register an ESI of -9.8, contrasting with the RBNZ proceeding with policy adjustments. AUD/USD sits in a defined daily downtrend below its falling SMA20 of 0.6668 and SMA50 of 0.6854, whereas NZD/USD displays resilient short-term performance following the rate decision. Although the RBA retains an 185bp nominal policy rate advantage over the RBNZ, relative momentum continues to favor the kiwi on shifting central bank trajectories. The 1.139% bilateral performance spread indicates capital rotation from Australian dollar crosses into New Zealand dollar assets. Trade bias: Short AUD/NZD, tracking bilateral G10 score divergence. Catalyst: New Zealand BusinessNZ Manufacturing Index at 21:30 UTC. Risk: Australian economic rebound accompanied by hawkish RBA pushback against easing expectations.",
       "evidence": [
-        "EUR 1W avg: +0.461% (n=9)",
-        "AUD 1W avg: -0.727% (n=4)",
-        "G10 spread: 1.187%"
+        "NZD 1W avg: +0.610% (n=4)",
+        "AUD 1W avg: -0.529% (n=4)",
+        "G10 spread: 1.139%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "confirmed",
-        "pair": "EUR/AUD",
-        "direction": 1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.2 ATR with it over five sessions"
-        ],
+        "verdict": "unconfirmed",
+        "pair": "AUD/NZD",
+        "direction": -1,
+        "supports": [],
         "conflicts": [],
         "read": {
           "bias": "Mixed",
@@ -73,14 +54,14 @@
       }
     },
     {
-      "time": "23:50",
+      "time": "05:48",
       "priority": "warning",
-      "title": "AUD/USD — Positioning Extreme + Real Yield Headwind",
-      "text": "AUD/USD prints at 0.6578, pinned beneath its descending SMA20/50/200 moving average stack at 0.6668/0.6854/0.7019 in an entrenched technical downtrend. CFTC data confirms leveraged fund positioning is historically crowded short at -1,888 contracts, sitting at the 2nd percentile of its 52-week distribution with an extreme z-score of -3.14 after net selling expanded by 25,790 contracts over the week. The pair faces sustained macro drag from US rates, where FRED 5-year yield decomposition reveals a 20-day nominal increase of +25bp driven by a +40bp rise in real yields against a -15bp decline in breakevens. Options sentiment aligns with this downward pressure, showing a 25-delta risk reversal of -1.15 indicative of steady demand for out-of-the-money puts. Although AONIA yields a 94bp overnight carry advantage over SOFR, persistent broad dollar strength and weak Australian macro surprises nullify carry support. Trade bias: Short AUD/USD; oversold speculative positioning remains justified by expanding US real rates. Catalyst: US CPI report. Risk: Leveraged funds trigger an abrupt short squeeze through the 20-day moving average at 0.6668 following softer US consumer price prints.",
+      "title": "AUD/USD — Positioning Exhaustion + Macro Downward Momentum",
+      "text": "AUD/USD trades at 0.6588, maintaining a defined daily downtrend entirely below its falling SMA20 at 0.6668, SMA50 at 0.6854, and SMA200 at 0.7019. CFTC data shows institutional leveraged funds aggressively shedding exposure, with net short positions expanding by 25,790 contracts week-on-week to -1,888 contracts, dragging the 52-week percentile to 2% and the z-score to an extreme -3.14. Options markets align with this institutional negativity, printing a 1-month 25-delta risk reversal of -1.15 put skew alongside a 1.2% volatility risk premium as implied volatility sits at 8.0% against 6.8% realized. Conversely, retail sentiment shows 82% of traders positioned long, setting up an institutional-retail positioning divergence that typically precedes trend extensions lower. Fundamental momentum remains weak, demonstrated by Australia's ESI of -9.8 and softening Chinese inflationary pressure, offsetting the RBA's 85bp policy carry premium over the Fed. Trade bias: Short AUD/USD, aligned with institutional flows and technical breakdown. Catalyst: FOMC statement and economic projections at 19:00 UTC. Risk: Institutional short-covering and speculative squeeze back above the SMA20 at 0.6668.",
       "evidence": [
-        "AUD COT LF pctl(52w): 2 (z: -3.14)",
-        "US 5Y 20D real yield change: +40bp (FRED)",
-        "AUD/USD: 0.6578"
+        "AUD COT LF pctl: 2% (z: -3.14)",
+        "AUD/USD 25d RR: -1.15",
+        "AUD ESI: -9.8"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -95,6 +76,34 @@
         "read": {
           "bias": "Bearish",
           "conviction": "low",
+          "technical_alignment": "aligned",
+          "asof": "2026-12-08"
+        }
+      }
+    },
+    {
+      "time": "05:44",
+      "priority": "info",
+      "title": "USD/CAD — Policy Divergence + Technical Compression",
+      "text": "USD/CAD trades at 1.4245, positioned within a counter-trend pullback inside a larger daily uptrend while holding below its SMA20 of 1.4276 but firmly above its SMA50 of 1.4182. A 150bp central bank policy differential favors the greenback, with the Fed at 4.00% compared to the Bank of Canada at 2.50%, producing a 141bp SOFR-CORRA carry premium. Real yield trends provide structural dollar support, with the US 5-year yield up 25bp over 20 sessions led by a 40bp expansion in real rates against a 15bp contraction in breakevens according to FRED data. Leveraged funds hold a substantial CAD net short position of -68,617 contracts, though a 6,510 contract weekly reduction signals position-squaring ahead of the double policy rate decisions today. Options pricing reflects balanced conditions, with 1-month 25-delta risk reversals neutral at +0.05 and the BEER model screening USD/CAD cheap at -3.08 standard deviations. Trade bias: Long USD/CAD, structural carry advantage over the Canadian dollar. Catalyst: BoC interest rate decision at 14:45 UTC followed by FOMC statement at 19:00 UTC. Risk: Aggressive 50bp rate hike from the Bank of Canada narrowing the policy gap.",
+      "evidence": [
+        "Fed 4.0% vs BoC 2.5% — 150bp",
+        "USD/CAD SOFR vs CORRA — 141bp",
+        "CAD COT LF net: -68,617"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "confirmed",
+        "pair": "USD/CAD",
+        "direction": 1,
+        "supports": [
+          "technical regime points with the stated direction",
+          "fundamental votes point with it"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Bullish",
+          "conviction": "medium",
           "technical_alignment": "aligned",
           "asof": "2026-12-08"
         }
