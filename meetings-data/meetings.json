@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-08",
+  "lastUpdate": "2026-12-09",
   "meetings": {
     "USD": {
       "nextMeeting": "9 Dec",
@@ -28,7 +28,7 @@
       "bias": "hike",
       "biasSource": "Fed Funds futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
       "hikeProb": 100,
       "fwdRate": 4.14
@@ -60,10 +60,10 @@
       "bias": "hike",
       "biasSource": "ESTR futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 81,
-      "fwdRate": 2.7025
+      "hikeProb": 80,
+      "fwdRate": 2.7
     },
     "GBP": {
       "nextMeeting": "17 Dec",
@@ -92,10 +92,10 @@
       "bias": "hike",
       "biasSource": "SONIA futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 91,
-      "fwdRate": 4.214
+      "hikeProb": 89,
+      "fwdRate": 4.209
     },
     "JPY": {
       "nextMeeting": "18 Dec",
@@ -124,14 +124,14 @@
       "bias": "hike",
       "biasSource": "OIS TONA curve + BoJ daily spot rate",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 88,
-      "fwdRate": 1.47
+      "hikeProb": 86,
+      "fwdRate": 1.465
     },
     "AUD": {
-      "nextMeeting": "8 Dec",
-      "nextMeetingISO": "2026-12-08",
+      "nextMeeting": "TBD",
+      "nextMeetingISO": null,
       "allMeetings": [
         "2026-02-18",
         "2026-04-01",
@@ -153,13 +153,13 @@
         "8 Dec"
       ],
       "source": "rba.gov.au",
-      "bias": "hold",
+      "bias": "cut",
       "biasSource": "30-day Interbank Cash Rate futures",
-      "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
-      "cutProb": 0,
+      "biasMethod": "spread",
+      "biasUpdated": "2026-12-09",
+      "cutProb": 100,
       "hikeProb": 0,
-      "fwdRate": 4.85
+      "fwdRate": 4.6
     },
     "CAD": {
       "nextMeeting": "9 Dec",
@@ -190,10 +190,10 @@
       "bias": "hike",
       "biasSource": "CORRA 1-Month futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 94,
-      "fwdRate": 2.775
+      "hikeProb": 93,
+      "fwdRate": 2.7725
     },
     "CHF": {
       "nextMeeting": "10 Dec",
@@ -214,14 +214,14 @@
       "bias": "hold",
       "biasSource": "OIS SARON curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 0.0
     },
     "NZD": {
-      "nextMeeting": "9 Dec",
-      "nextMeetingISO": "2026-12-09",
+      "nextMeeting": "TBD",
+      "nextMeetingISO": null,
       "allMeetings": [
         "2026-02-19",
         "2026-04-09",
@@ -243,11 +243,11 @@
       "source": "rbnz.govt.nz",
       "bias": "hike",
       "biasSource": "OIS NZIONA curve, meeting-bracketed forward",
-      "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasMethod": "spread",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 92,
-      "fwdRate": 2.98
+      "hikeProb": 55,
+      "fwdRate": 2.8875
     },
     "NOK": {
       "nextMeeting": "17 Dec",
@@ -276,7 +276,7 @@
       "bias": "hold",
       "biasSource": "OIS NOWA curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 4.5
@@ -308,10 +308,10 @@
       "bias": "cut",
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-08",
-      "cutProb": 62,
+      "biasUpdated": "2026-12-09",
+      "cutProb": 70,
       "hikeProb": 0,
-      "fwdRate": 1.595
+      "fwdRate": 1.575
     }
   }
 }
