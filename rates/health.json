@@ -1,5 +1,5 @@
 {
-  "runTimestamp": "2026-12-09T01:02:54.765591Z",
+  "runTimestamp": "2026-12-09T17:10:16.088983Z",
   "runDate": "2026-12-09",
   "crossCheckOk": true,
   "currencies": {
@@ -7,13 +7,13 @@
       "status": "ok",
       "rate": "4.00",
       "source": "NYFed-EFFR",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "issues": []
     },
     "EUR": {
-      "status": "ok",
+      "status": "cached",
       "rate": "2.65",
-      "source": "ECB-HTML-DFR+spread",
+      "source": "cached-file",
       "date": "2026-12-09",
       "issues": []
     },
@@ -21,7 +21,7 @@
       "status": "ok",
       "rate": "4",
       "source": "BoE-CSV",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "issues": []
     },
     "JPY": {
@@ -35,7 +35,7 @@
       "status": "ok",
       "rate": "2.50",
       "source": "BoC-Valet",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "issues": []
     },
     "AUD": {
@@ -46,10 +46,10 @@
       "issues": []
     },
     "CHF": {
-      "status": "cached",
+      "status": "ok",
       "rate": "0.00",
-      "source": "cached-file",
-      "date": "2026-12-08",
+      "source": "SNB-scraping",
+      "date": "2026-12-09",
       "issues": []
     },
     "NZD": {
@@ -76,7 +76,7 @@
   },
   "issues": [],
   "warnings": [
-    "CHF: kept cached 2026-12-08 value over older BIS-CBPOL candidate (2026-11-01) \u2014 likely a laggy fallback source"
+    "EUR: kept cached 2026-12-09 value over older ECB-SDMX candidate (2026-09-16) \u2014 likely a laggy fallback source"
   ],
   "overallStatus": "degraded_cached"
 }
