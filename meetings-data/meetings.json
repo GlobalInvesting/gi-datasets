@@ -2,8 +2,8 @@
   "lastUpdate": "2026-12-09",
   "meetings": {
     "USD": {
-      "nextMeeting": "TBD",
-      "nextMeetingISO": null,
+      "nextMeeting": "27 Jan",
+      "nextMeetingISO": "2027-01-27",
       "allMeetings": [
         "2026-01-29",
         "2026-03-19",
@@ -12,7 +12,14 @@
         "2026-07-29",
         "2026-09-16",
         "2026-10-28",
-        "2026-12-09"
+        "2026-12-09",
+        "2027-01-27",
+        "2027-03-17",
+        "2027-04-28",
+        "2027-06-09",
+        "2027-07-28",
+        "2027-09-15",
+        "2027-11-17"
       ],
       "allMeetingsFormatted": [
         "29 Jan",
@@ -22,15 +29,22 @@
         "29 Jul",
         "16 Sep",
         "28 Oct",
-        "9 Dec"
+        "9 Dec",
+        "27 Jan",
+        "17 Mar",
+        "28 Apr",
+        "9 Jun",
+        "28 Jul",
+        "15 Sep",
+        "17 Nov"
       ],
       "source": "federalreserve.gov",
       "bias": "hike",
       "biasSource": "Fed Funds futures, meeting-bracketed",
-      "biasMethod": "ois-preserved",
+      "biasMethod": "ois",
+      "biasUpdated": "2026-12-09",
       "cutProb": 0,
       "hikeProb": 100,
-      "biasUpdated": "2026-12-09",
       "fwdRate": 4.14
     },
     "EUR": {
@@ -44,7 +58,15 @@
         "2026-07-23",
         "2026-09-10",
         "2026-10-29",
-        "2026-12-17"
+        "2026-12-17",
+        "2027-02-04",
+        "2027-03-18",
+        "2027-04-29",
+        "2027-06-10",
+        "2027-07-22",
+        "2027-09-09",
+        "2027-10-28",
+        "2027-12-16"
       ],
       "allMeetingsFormatted": [
         "30 Jan",
@@ -54,7 +76,15 @@
         "23 Jul",
         "10 Sep",
         "29 Oct",
-        "17 Dec"
+        "17 Dec",
+        "4 Feb",
+        "18 Mar",
+        "29 Apr",
+        "10 Jun",
+        "22 Jul",
+        "9 Sep",
+        "28 Oct",
+        "16 Dec"
       ],
       "source": "ecb.europa.eu",
       "bias": "hike",
@@ -76,7 +106,15 @@
         "2026-07-30",
         "2026-09-17",
         "2026-11-05",
-        "2026-12-17"
+        "2026-12-17",
+        "2027-02-04",
+        "2027-03-18",
+        "2027-04-29",
+        "2027-06-17",
+        "2027-07-29",
+        "2027-09-16",
+        "2027-11-04",
+        "2027-12-16"
       ],
       "allMeetingsFormatted": [
         "6 Feb",
@@ -86,7 +124,15 @@
         "30 Jul",
         "17 Sep",
         "5 Nov",
-        "17 Dec"
+        "17 Dec",
+        "4 Feb",
+        "18 Mar",
+        "29 Apr",
+        "17 Jun",
+        "29 Jul",
+        "16 Sep",
+        "4 Nov",
+        "16 Dec"
       ],
       "source": "bankofengland.co.uk",
       "bias": "hike",
@@ -108,7 +154,15 @@
         "2026-07-31",
         "2026-09-18",
         "2026-10-30",
-        "2026-12-18"
+        "2026-12-18",
+        "2027-01-22",
+        "2027-03-18",
+        "2027-04-28",
+        "2027-06-11",
+        "2027-07-22",
+        "2027-09-22",
+        "2027-10-29",
+        "2027-12-17"
       ],
       "allMeetingsFormatted": [
         "24 Jan",
@@ -118,7 +172,15 @@
         "31 Jul",
         "18 Sep",
         "30 Oct",
-        "18 Dec"
+        "18 Dec",
+        "22 Jan",
+        "18 Mar",
+        "28 Apr",
+        "11 Jun",
+        "22 Jul",
+        "22 Sep",
+        "29 Oct",
+        "17 Dec"
       ],
       "source": "boj.or.jp",
       "bias": "hike",
@@ -126,12 +188,12 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 87,
-      "fwdRate": 1.4675
+      "hikeProb": 81,
+      "fwdRate": 1.4525
     },
     "AUD": {
-      "nextMeeting": "TBD",
-      "nextMeetingISO": null,
+      "nextMeeting": "9 Feb",
+      "nextMeetingISO": "2027-02-09",
       "allMeetings": [
         "2026-02-18",
         "2026-04-01",
@@ -140,7 +202,15 @@
         "2026-08-11",
         "2026-09-29",
         "2026-11-03",
-        "2026-12-08"
+        "2026-12-08",
+        "2027-02-09",
+        "2027-03-23",
+        "2027-05-04",
+        "2027-06-22",
+        "2027-08-10",
+        "2027-09-28",
+        "2027-11-02",
+        "2027-12-14"
       ],
       "allMeetingsFormatted": [
         "18 Feb",
@@ -150,20 +220,28 @@
         "11 Aug",
         "29 Sep",
         "3 Nov",
-        "8 Dec"
+        "8 Dec",
+        "9 Feb",
+        "23 Mar",
+        "4 May",
+        "22 Jun",
+        "10 Aug",
+        "28 Sep",
+        "2 Nov",
+        "14 Dec"
       ],
       "source": "rba.gov.au",
-      "bias": "cut",
+      "bias": "hold",
       "biasSource": "30-day Interbank Cash Rate futures",
-      "biasMethod": "spread",
+      "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
-      "cutProb": 100,
+      "cutProb": 0,
       "hikeProb": 0,
-      "fwdRate": 4.6
+      "fwdRate": 4.85
     },
     "CAD": {
-      "nextMeeting": "TBD",
-      "nextMeetingISO": null,
+      "nextMeeting": "27 Jan",
+      "nextMeetingISO": "2027-01-27",
       "allMeetings": [
         "2026-01-29",
         "2026-03-12",
@@ -173,7 +251,15 @@
         "2026-07-15",
         "2026-09-09",
         "2026-10-28",
-        "2026-12-09"
+        "2026-12-09",
+        "2027-01-27",
+        "2027-03-03",
+        "2027-04-28",
+        "2027-06-02",
+        "2027-07-21",
+        "2027-09-08",
+        "2027-10-27",
+        "2027-12-08"
       ],
       "allMeetingsFormatted": [
         "29 Jan",
@@ -184,16 +270,24 @@
         "15 Jul",
         "9 Sep",
         "28 Oct",
-        "9 Dec"
+        "9 Dec",
+        "27 Jan",
+        "3 Mar",
+        "28 Apr",
+        "2 Jun",
+        "21 Jul",
+        "8 Sep",
+        "27 Oct",
+        "8 Dec"
       ],
       "source": "bankofcanada.ca",
-      "bias": "hold",
+      "bias": "hike",
       "biasSource": "CORRA 1-Month futures, meeting-bracketed",
       "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 0,
-      "fwdRate": 2.51
+      "hikeProb": 100,
+      "fwdRate": 2.76
     },
     "CHF": {
       "nextMeeting": "10 Dec",
@@ -202,13 +296,21 @@
         "2026-03-26",
         "2026-06-18",
         "2026-09-24",
-        "2026-12-10"
+        "2026-12-10",
+        "2027-03-18",
+        "2027-06-24",
+        "2027-09-23",
+        "2027-12-16"
       ],
       "allMeetingsFormatted": [
         "26 Mar",
         "18 Jun",
         "24 Sep",
-        "10 Dec"
+        "10 Dec",
+        "18 Mar",
+        "24 Jun",
+        "23 Sep",
+        "16 Dec"
       ],
       "source": "snb.ch",
       "bias": "hold",
@@ -220,8 +322,8 @@
       "fwdRate": 0.0
     },
     "NZD": {
-      "nextMeeting": "TBD",
-      "nextMeetingISO": null,
+      "nextMeeting": "10 Feb",
+      "nextMeetingISO": "2027-02-10",
       "allMeetings": [
         "2026-02-19",
         "2026-04-09",
@@ -229,7 +331,15 @@
         "2026-07-08",
         "2026-09-02",
         "2026-10-28",
-        "2026-12-09"
+        "2026-12-09",
+        "2027-02-10",
+        "2027-03-17",
+        "2027-05-05",
+        "2027-06-16",
+        "2027-08-04",
+        "2027-09-15",
+        "2027-10-27",
+        "2027-12-08"
       ],
       "allMeetingsFormatted": [
         "19 Feb",
@@ -238,16 +348,24 @@
         "8 Jul",
         "2 Sep",
         "28 Oct",
-        "9 Dec"
+        "9 Dec",
+        "10 Feb",
+        "17 Mar",
+        "5 May",
+        "16 Jun",
+        "4 Aug",
+        "15 Sep",
+        "27 Oct",
+        "8 Dec"
       ],
       "source": "rbnz.govt.nz",
-      "bias": "hold",
+      "bias": "hike",
       "biasSource": "OIS NZIONA curve, meeting-bracketed forward",
-      "biasMethod": "spread",
+      "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 0,
-      "fwdRate": 3.0
+      "hikeProb": 49,
+      "fwdRate": 3.1225
     },
     "NOK": {
       "nextMeeting": "17 Dec",
@@ -260,7 +378,15 @@
         "2026-08-13",
         "2026-09-24",
         "2026-11-05",
-        "2026-12-17"
+        "2026-12-17",
+        "2027-01-21",
+        "2027-03-18",
+        "2027-05-05",
+        "2027-06-17",
+        "2027-08-19",
+        "2027-09-23",
+        "2027-11-04",
+        "2027-12-16"
       ],
       "allMeetingsFormatted": [
         "21 Jan",
@@ -270,7 +396,15 @@
         "13 Aug",
         "24 Sep",
         "5 Nov",
-        "17 Dec"
+        "17 Dec",
+        "21 Jan",
+        "18 Mar",
+        "5 May",
+        "17 Jun",
+        "19 Aug",
+        "23 Sep",
+        "4 Nov",
+        "16 Dec"
       ],
       "source": "norges-bank.no",
       "bias": "hold",
@@ -282,8 +416,8 @@
       "fwdRate": 4.5
     },
     "SEK": {
-      "nextMeeting": "22 Dec",
-      "nextMeetingISO": "2026-12-22",
+      "nextMeeting": "16 Dec",
+      "nextMeetingISO": "2026-12-16",
       "allMeetings": [
         "2026-01-29",
         "2026-03-19",
@@ -292,7 +426,14 @@
         "2026-08-25",
         "2026-09-24",
         "2026-11-10",
-        "2026-12-22"
+        "2026-12-16",
+        "2027-02-03",
+        "2027-03-24",
+        "2027-05-05",
+        "2027-06-22",
+        "2027-09-23",
+        "2027-10-28",
+        "2027-12-16"
       ],
       "allMeetingsFormatted": [
         "29 Jan",
@@ -302,16 +443,23 @@
         "25 Aug",
         "24 Sep",
         "10 Nov",
-        "22 Dec"
+        "16 Dec",
+        "3 Feb",
+        "24 Mar",
+        "5 May",
+        "22 Jun",
+        "23 Sep",
+        "28 Oct",
+        "16 Dec"
       ],
       "source": "riksbank.se",
       "bias": "cut",
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
-      "cutProb": 78,
+      "cutProb": 91,
       "hikeProb": 0,
-      "fwdRate": 1.555
+      "fwdRate": 1.5225
     }
   }
 }
