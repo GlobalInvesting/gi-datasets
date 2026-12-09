@@ -2,8 +2,8 @@
   "lastUpdate": "2026-12-09",
   "meetings": {
     "USD": {
-      "nextMeeting": "9 Dec",
-      "nextMeetingISO": "2026-12-09",
+      "nextMeeting": "TBD",
+      "nextMeetingISO": null,
       "allMeetings": [
         "2026-01-29",
         "2026-03-19",
@@ -27,10 +27,10 @@
       "source": "federalreserve.gov",
       "bias": "hike",
       "biasSource": "Fed Funds futures, meeting-bracketed",
-      "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasMethod": "ois-preserved",
       "cutProb": 0,
       "hikeProb": 100,
+      "biasUpdated": "2026-12-09",
       "fwdRate": 4.14
     },
     "EUR": {
@@ -94,8 +94,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 89,
-      "fwdRate": 4.209
+      "hikeProb": 92,
+      "fwdRate": 4.2157
     },
     "JPY": {
       "nextMeeting": "18 Dec",
@@ -126,8 +126,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 86,
-      "fwdRate": 1.465
+      "hikeProb": 87,
+      "fwdRate": 1.4675
     },
     "AUD": {
       "nextMeeting": "TBD",
@@ -192,8 +192,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 93,
-      "fwdRate": 2.7725
+      "hikeProb": 100,
+      "fwdRate": 2.76
     },
     "CHF": {
       "nextMeeting": "10 Dec",
@@ -241,13 +241,13 @@
         "9 Dec"
       ],
       "source": "rbnz.govt.nz",
-      "bias": "hike",
+      "bias": "hold",
       "biasSource": "OIS NZIONA curve, meeting-bracketed forward",
       "biasMethod": "spread",
       "biasUpdated": "2026-12-09",
       "cutProb": 0,
-      "hikeProb": 55,
-      "fwdRate": 2.8875
+      "hikeProb": 0,
+      "fwdRate": 3.0
     },
     "NOK": {
       "nextMeeting": "17 Dec",
@@ -309,9 +309,9 @@
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
       "biasUpdated": "2026-12-09",
-      "cutProb": 70,
+      "cutProb": 78,
       "hikeProb": 0,
-      "fwdRate": 1.575
+      "fwdRate": 1.555
     }
   }
 }
