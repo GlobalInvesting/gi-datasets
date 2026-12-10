@@ -108,8 +108,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 79,
-      "fwdRate": 2.6975
+      "hikeProb": 76,
+      "fwdRate": 2.69
     },
     "GBP": {
       "nextMeeting": "17 Dec",
@@ -156,8 +156,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 90,
-      "fwdRate": 4.2107
+      "hikeProb": 93,
+      "fwdRate": 4.2182
     },
     "JPY": {
       "nextMeeting": "18 Dec",
@@ -204,8 +204,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 79,
-      "fwdRate": 1.4475
+      "hikeProb": 81,
+      "fwdRate": 1.4525
     },
     "AUD": {
       "nextMeeting": "9 Feb",
@@ -320,8 +320,8 @@
       "fwdRate": 2.76
     },
     "CHF": {
-      "nextMeeting": "10 Dec",
-      "nextMeetingISO": "2026-12-10",
+      "nextMeeting": "18 Mar",
+      "nextMeetingISO": "2027-03-18",
       "allMeetings": [
         "2026-03-19",
         "2026-06-18",
@@ -351,13 +351,13 @@
         "14 Dec"
       ],
       "source": "snb.ch",
-      "bias": "hold",
+      "bias": "hike",
       "biasSource": "OIS SARON curve, meeting-bracketed forward",
       "biasMethod": "ois",
       "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 0,
-      "fwdRate": 0.0
+      "hikeProb": 77,
+      "fwdRate": 0.1925
     },
     "NZD": {
       "nextMeeting": "10 Feb",
@@ -402,8 +402,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 48,
-      "fwdRate": 3.12
+      "hikeProb": 58,
+      "fwdRate": 3.145
     },
     "NOK": {
       "nextMeeting": "17 Dec",
@@ -497,9 +497,9 @@
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
       "biasUpdated": "2026-12-10",
-      "cutProb": 98,
+      "cutProb": 96,
       "hikeProb": 0,
-      "fwdRate": 1.505
+      "fwdRate": 1.51
     }
   }
 }
