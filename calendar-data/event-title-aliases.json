@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T09:54:12Z",
+  "generatedAt": "2026-12-10T23:19:07Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 94,
+  "aliasCount": 104,
   "aliases": [
     {
       "currency": "NZD",
@@ -1705,13 +1705,203 @@
           "dateISO": "2026-12-10",
           "forecast_primary": null,
           "forecast_yahoo": null,
-          "actual_primary": null,
+          "actual_primary": 0.0,
           "actual_yahoo": 0.0,
           "previous_primary": 0.0,
           "previous_yahoo": 0.0,
           "actual_yahoo_raw": "0",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States CPI m/m",
+      "yahoo_title": "CPI MM, SA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": 0.1,
+          "forecast_yahoo": null,
+          "actual_primary": -0.1,
+          "actual_yahoo": -0.1,
+          "previous_primary": 0.4,
+          "previous_yahoo": 0.4,
+          "actual_yahoo_raw": "-0.1",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.4"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Core CPI m/m",
+      "yahoo_title": "Core CPI MM, SA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": 0.2,
+          "forecast_yahoo": null,
+          "actual_primary": 0.2,
+          "actual_yahoo": 0.2,
+          "previous_primary": 0.3,
+          "previous_yahoo": 0.3,
+          "actual_yahoo_raw": "0.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.3"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States CPI y/y",
+      "yahoo_title": "CPI YY, NSA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 3.7,
+          "actual_yahoo": 3.7,
+          "previous_primary": null,
+          "previous_yahoo": 3.7,
+          "actual_yahoo_raw": "3.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.7"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Core CPI y/y",
+      "yahoo_title": "Core CPI YY, NSA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 2.9,
+          "actual_yahoo": 2.9,
+          "previous_primary": null,
+          "previous_yahoo": 2.6,
+          "actual_yahoo_raw": "2.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.6"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States CPI n.s.a.",
+      "yahoo_title": "CPI Index, NSA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": 338.891,
+          "forecast_yahoo": null,
+          "actual_primary": 336.04,
+          "actual_yahoo": 336.04,
+          "previous_primary": 337.511,
+          "previous_yahoo": 337.51,
+          "actual_yahoo_raw": "336.04",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "337.51"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Core CPI",
+      "yahoo_title": "Core CPI Index, SA*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": 340.46,
+          "forecast_yahoo": null,
+          "actual_primary": 340.732,
+          "actual_yahoo": 340.73,
+          "previous_primary": 339.9,
+          "previous_yahoo": 339.9,
+          "actual_yahoo_raw": "340.73",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "339.9"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Real Earnings m/m",
+      "yahoo_title": "Real Weekly Earnings MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": -0.3,
+          "forecast_yahoo": null,
+          "actual_primary": 0.3,
+          "actual_yahoo": 0.3,
+          "previous_primary": 0.0,
+          "previous_yahoo": 0.0,
+          "actual_yahoo_raw": "0.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States CPI",
+      "yahoo_title": "CPI Index, NSA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": 336.96,
+          "forecast_yahoo": null,
+          "actual_primary": 337.196,
+          "actual_yahoo": 336.04,
+          "previous_primary": 337.476,
+          "previous_yahoo": 337.51,
+          "actual_yahoo_raw": "336.04",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "337.51"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States Core CPI n.s.a.",
+      "yahoo_title": "Core CPI Index, SA*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 339.968,
+          "actual_yahoo": 340.73,
+          "previous_primary": 339.921,
+          "previous_yahoo": 339.9,
+          "actual_yahoo_raw": "340.73",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "339.9"
+        }
+      }
+    },
+    {
+      "currency": "NZD",
+      "primary_title": "New Zealand BusinessNZ Manufacturing Index",
+      "yahoo_title": "Manufacturing PMI",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": 57.1,
+          "forecast_yahoo": null,
+          "actual_primary": 54.1,
+          "actual_yahoo": 54.1,
+          "previous_primary": 54.9,
+          "previous_yahoo": 54.9,
+          "actual_yahoo_raw": "54.1",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "54.9"
         }
       }
     },
