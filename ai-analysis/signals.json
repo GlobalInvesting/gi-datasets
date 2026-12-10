@@ -1,56 +1,98 @@
 {
-  "generated_at": "2026-12-09T22:01:22Z",
+  "generated_at": "2026-12-10T00:01:56Z",
   "signals": [
     {
-      "time": "21:58",
+      "time": "23:58",
       "priority": "critical",
-      "title": "USD/JPY — Intervention Watch + Policy Divergence",
-      "text": "USD/JPY trades at 161.05 following the unanimous Fed hike to 4.25%, holding above its SMA20 at 159.80, SMA50 at 158.71, and SMA200 at 159.13. Spot sits above the 160.00 threshold that previously triggered Ministry of Finance intervention, elevating official sensitivity. A 300bp Fed-BoJ carry advantage (Fed 4.25% vs BoJ 1.25%, with OIS carry basis at +268bp) sustains structural dollar demand, while 25-delta risk reversals at -1.26 reflect a distinct put skew as options markets actively price downside tail risk. Implied volatility runs at 6.9% against 30-day realized volatility of 4.6%, producing an elevated 2.3-point vol risk premium. While carry underpins the structural uptrend, acute headline intervention risk caps follow-through above 161.00. Trade bias: Neutral USD/JPY; upside capped by intervention risk. Catalyst: BoJ meeting 18 Dec — hike bias priced. Risk: Sustained break above 161.50 without official pushback accelerates momentum toward 163.00.",
+      "title": "AUD/NZD — G10 Bilateral Theme + Monetary Divergence",
+      "text": "NZD leads the G10 currency dashboard with a 1-week average gain of +0.802% across 4 pairs, while AUD lags at −0.426% across 4 pairs, producing an extreme bilateral spread of 1.228%. The cross is navigating a stark positioning and cyclical divergence, as AUD speculative leveraged funds sit heavily net short at −1,888 contracts at the 2nd percentile of their 52-week range (z = −3.14). RBNZ holds at 3.0%. This divergence develops even as AUD/USD trades below its SMA20/50/200 cluster at 0.6602 in an established downtrend. The extreme G10 performance gap indicates institutional rebalancing out of Australian assets and into Kiwi cross-flows. Trade bias: Short AUD/NZD; cross-asset scorecard divergence favors continued Kiwi outperformance. Catalyst: New Zealand BusinessNZ Manufacturing Index at 21:30 UTC. Risk: Sharp short squeeze in AUD positioning toward the 0.6656 SMA20 resistance level compresses the performance spread below 0.80%.",
       "evidence": [
-        "USD/JPY spot: 161.05",
-        "Fed 4.25% vs BoJ 1.25% — 300bp",
-        "USD/JPY VRP: +2.3% (IV 6.9% vs HV30 4.6%)"
+        "NZD 1W avg: +0.802% (n=4)",
+        "AUD 1W avg: -0.426% (n=4)",
+        "G10 spread: 1.228%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "not_directional",
-        "pair": "USD/JPY"
-      }
-    },
-    {
-      "time": "21:54",
-      "priority": "warning",
-      "title": "AUD/NZD — G10 Bilateral Theme + ESI Divergence",
-      "text": "The G10 strength scorecard identifies a 1.158% leader-to-laggard gap between NZD and AUD over the trailing week. NZD leads G10 peers with a 1W average of +0.735% across 4 pairs, whereas AUD lags at -0.423% across 4 pairs. This performance spread contradicts the underlying policy carry, where RBA at 4.85% maintains a 185bp nominal premium over RBNZ at 3.0% (OIS differential favors AUD). However, data momentum is driving cross flows: New Zealand's Economic Surprise Index sits at -12.6 compared to Australia's -9.8, while CFTC positioning reveals AUD leveraged funds net short -1,888 at the 2nd percentile of its 52-week range (z = -3.14) following a 25,790 contract weekly liquidation. Speculative selling in AUD continues to outpace kiwi de-risking, sustaining the bilateral move. Trade bias: Bearish AUD/NZD; institutional momentum favors kiwi outperformance. Catalyst: New Zealand BusinessNZ Manufacturing Index at 21:30 UTC. Risk: RBA policy divergence forces carry re-engagement, driving AUD/NZD back above recent highs.",
-      "evidence": [
-        "NZD 1W avg: +0.735% (n=4)",
-        "AUD 1W avg: -0.423% (n=4)",
-        "G10 spread: 1.158%"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "unconfirmed",
+        "verdict": "confirmed",
         "pair": "AUD/NZD",
         "direction": -1,
-        "supports": [],
+        "supports": [
+          "technical regime points with the stated direction",
+          "price moved 1.2 ATR with it over five sessions"
+        ],
         "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-12-08"
+          "asof": "2026-12-09"
         }
       }
     },
     {
-      "time": "21:50",
+      "time": "23:55",
+      "priority": "critical",
+      "title": "USD/JPY — Carry Premium + Options Vol Skew",
+      "text": "USD/JPY prints at 161.09, trading above its SMA20/50/200 cluster (159.87/158.78/159.15) with 160.00 serving as the pivotal threshold where intervention risk historically escalates. The 268bp OIS carry advantage (Fed SOFR 3.91% vs BoJ TONA 1.23%) and 300bp nominal rate spread (Fed 4.25% vs BoJ 1.25%) continue to anchor the structural upside. However, Saxo 1M options show an elevated Vol Risk Premium of +2.3% with IV at 6.9% versus HV30 at 4.6%, paired with a moderate 25-delta risk reversal put skew of −1.26. Furthermore, the cross-asset correlation between USD/JPY and VIX has flipped to −0.299 against its 252-day norm of +0.258 (z = −2.22σ), indicating abnormal sensitivity to broader market volatility. With all 70 surveyed economists projecting a BoJ rate hike to 1.50% at the upcoming meeting, the options market is pricing asymmetric downside protection despite the spot trend. Trade bias: Long USD/JPY; carry advantage sustains spot above moving average support. Catalyst: BoJ Interest Rate Decision on 18 Dec — hike to 1.50% consensus. Risk: Coordinated Ministry of Finance intervention or a hawkish forward guidance shift forcing a sharp break below the 159.87 SMA20.",
+      "evidence": [
+        "Fed 4.25% vs BoJ 1.25% — 300bp",
+        "USD/JPY VRP: +2.3% (IV 6.9% vs HV30 4.6%)",
+        "USD/JPY 25d RR: -1.26"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unconfirmed",
+        "pair": "USD/JPY",
+        "direction": 1,
+        "supports": [
+          "technical regime points with the stated direction"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-12-09"
+        }
+      }
+    },
+    {
+      "time": "23:52",
       "priority": "warning",
-      "title": "EUR/USD — Bearish Trend Structure + Real Rates",
-      "text": "EUR/USD trades at 1.0896, positioned below its SMA20 at 1.0943, SMA50 at 1.1102, and SMA200 at 1.1451, confirming a firm downtrend structure. A 160bp policy rate spread favors the dollar following the Fed's hike to 4.25% against the ECB's 2.65% deposit rate, reinforced by a +126bp OIS carry advantage. Over the last 20 sessions, the US 5-year Treasury yield rose 25bp with real yields contributing +40bp against a 15bp breakeven contraction (FRED, as of Dec 07), confirming real-rate-driven dollar support. CFTC positioning shows leveraged funds net short EUR by -91,490 contracts at the 15th percentile of the 52-week range (z = -1.23) after an 8,899 contract weekly build. The options market confirms this bias with 25-delta risk reversals at -0.33, favoring puts over calls. Trade bias: Bearish EUR/USD; macro carry and real-rate momentum favor USD. Catalyst: US CPI release 10 Dec. Risk: Close above the SMA20 at 1.0943 invalidates the immediate downtrend.",
+      "title": "NZD/USD — Positioning vs Retail Sentiment Divergence",
+      "text": "NZD/USD trades at 0.5440, remaining positioned below its SMA20/50/200 cluster (0.5459/0.5561/0.5763) in a persistent multi-month downtrend. CFTC positioning shows institutional leveraged funds net short −19,246 contracts (long% 30.8%, pctl 44), yet retail positioning on Retail sentiment data has pushed to an extreme 92% net long against 8% short. This stark institutional versus retail divergence at a 92% extreme creates severe contrarian liquidation vulnerability if the 0.5437 recent close gives way. While the RBNZ is in a hiking cycle with the policy rate at 3.0%, the Fed 4.25% policy rate maintains a +125bp nominal carry advantage (+91bp OIS spread) in favor of the dollar. With US CPI scheduled for release today, any upside surprise in US inflation threatens to trigger retail stop-loss cascades. Trade bias: Short NZD/USD; contrarian retail extreme reinforces institutional downward momentum. Catalyst: United States CPI m/m at 13:30 UTC. Risk: Daily close above the SMA20 at 0.5459 invalidating the immediate bearish continuation structure.",
+      "evidence": [
+        "NZD/USD retail sentiment: 92% long",
+        "NZD CFTC LF net: -19,246",
+        "Fed 4.25% vs RBNZ 3.0% — +125bp"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "confirmed",
+        "pair": "NZD/USD",
+        "direction": -1,
+        "supports": [
+          "technical regime points with the stated direction",
+          "fundamental votes point with it"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Bearish",
+          "conviction": "medium",
+          "technical_alignment": "aligned",
+          "asof": "2026-12-09"
+        }
+      }
+    },
+    {
+      "time": "23:48",
+      "priority": "warning",
+      "title": "EUR/USD — Yield Differential + Macro Policy Drift",
+      "text": "EUR/USD trades at 1.0896, positioned entirely below its SMA20/50/200 moving average cluster (1.0933/1.1093/1.1448) with falling moving averages confirming an intact downtrend. The Federal Reserve's hike to 4.25% against the ECB on hold at 2.65% maintains a 160bp policy spread and a 146bp OIS carry premium (SOFR 3.91% vs €STR 2.45%) that firmly favors the greenback. The German 2Y yield spread relative to US Treasuries sits at −174bp after widening −17bp over the last 20 sessions, while the US 5Y yield decomposition shows a 25bp nominal increase over 20 days driven primarily by real yields (+40bp real vs −15bp breakeven, FRED). CFTC speculative positioning reflects institutional caution with Leveraged Funds net short −91,490 contracts at the 15th percentile of the 52-week range (z = −1.23). The macroeconomic backdrop limits any sustainable EUR/USD counter-trend rallies into moving average resistance. Trade bias: Bearish EUR/USD; monetary divergence and real-yield-led dollar strength cap upside. Catalyst: SNB Interest Rate Decision at 08:30 UTC and US CPI at 13:30 UTC. Risk: US Core CPI printing below 0.2% consensus, sparking a short-covering rally through the 1.0933 SMA20.",
       "evidence": [
         "Fed 4.25% vs ECB 2.65% — 160bp",
-        "US 5Y 20D: nominal +25bp = real +40bp + breakeven -15bp (FRED, as of Dec 07)",
-        "EUR LF net: -91,490 (pctl 15, z -1.23)"
+        "DE-US 2Y spread: -174bp (20D Δ -17bp)",
+        "EUR CFTC LF net: -91,490 (pctl 15)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -66,35 +108,7 @@
           "bias": "Bearish",
           "conviction": "low",
           "technical_alignment": "aligned",
-          "asof": "2026-12-08"
-        }
-      }
-    },
-    {
-      "time": "21:44",
-      "priority": "info",
-      "title": "USD/CHF — Technical Extension + Carry Support",
-      "text": "USD/CHF trades at 0.8532, maintaining an uptrend above its SMA20 at 0.8422, SMA50 at 0.8327, and SMA200 at 0.8076. Intraday technical structure shows spot extended 2.36 ATR above the 20-day moving average, with the BEER fair value model showing spot rich at z = +2.65 against a modeled 0.8395. Offsetting technical stretch is a 425bp Fed-SNB policy rate differential (Fed 4.25% vs SNB 0.00%), generating durable carry demand that suppresses franc appreciation outside acute risk shocks. Speculative positioning shows leveraged funds net short CHF -14,335 contracts (25th percentile, z = -0.83), reflecting continued carry deployment despite mild weekly covering. Trade bias: Bullish USD/CHF on dips; carry dominance offsets short-term mean-reversion risk. Catalyst: SNB Interest Rate Decision 10 Dec. Risk: SNB delivers an unexpected hawkish policy shift or verbal intervention, sparking rapid mean-reversion toward 0.8400.",
-      "evidence": [
-        "Fed 4.25% vs SNB 0.0% — 425bp",
-        "USD/CHF BEER z: +2.65σ (spot 0.8532 vs model 0.8395)",
-        "USD/CHF trend: extended 2.36 ATR from SMA20 (0.8422)"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/CHF",
-        "direction": 1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.5 ATR with it over five sessions"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-08"
+          "asof": "2026-12-09"
         }
       }
     }
