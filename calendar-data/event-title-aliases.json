@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T21:31:28Z",
+  "generatedAt": "2026-12-10T01:01:31Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 88,
+  "aliasCount": 91,
   "aliases": [
     {
       "currency": "NZD",
@@ -1515,7 +1515,7 @@
           "dateISO": "2026-12-09",
           "forecast_primary": null,
           "forecast_yahoo": null,
-          "actual_primary": null,
+          "actual_primary": 2.75,
           "actual_yahoo": 2.75,
           "previous_primary": 2.5,
           "previous_yahoo": 2.5,
@@ -1598,6 +1598,63 @@
           "actual_yahoo_raw": "4.25",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "3.88"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Corporate Goods Price Index m/m",
+      "yahoo_title": "Corp Goods Price MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-09",
+          "forecast_primary": 0.8,
+          "forecast_yahoo": null,
+          "actual_primary": 0.6,
+          "actual_yahoo": 0.6,
+          "previous_primary": 0.7,
+          "previous_yahoo": 0.7,
+          "actual_yahoo_raw": "0.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.7"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Corporate Goods Price Index y/y",
+      "yahoo_title": "Corp Goods Price YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-09",
+          "forecast_primary": 7.8,
+          "forecast_yahoo": null,
+          "actual_primary": 7.7,
+          "actual_yahoo": 7.7,
+          "previous_primary": 7.1,
+          "previous_yahoo": 7.1,
+          "actual_yahoo_raw": "7.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "7.1"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom RICS House Price Balance",
+      "yahoo_title": "RICS Housing Survey*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-10",
+          "forecast_primary": -38.0,
+          "forecast_yahoo": null,
+          "actual_primary": -41.0,
+          "actual_yahoo": -41.0,
+          "previous_primary": -37.0,
+          "previous_yahoo": -36.0,
+          "actual_yahoo_raw": "-41",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-36"
         }
       }
     },
