@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-09",
+  "lastUpdate": "2026-12-10",
   "meetings": {
     "USD": {
       "nextMeeting": "27 Jan",
@@ -42,7 +42,7 @@
       "bias": "hike",
       "biasSource": "Fed Funds futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
       "hikeProb": 100,
       "fwdRate": 4.14
@@ -66,7 +66,15 @@
         "2027-07-22",
         "2027-09-09",
         "2027-10-28",
-        "2027-12-16"
+        "2027-12-16",
+        "2028-02-03",
+        "2028-03-23",
+        "2028-05-04",
+        "2028-06-08",
+        "2028-07-20",
+        "2028-09-07",
+        "2028-10-12",
+        "2028-12-07"
       ],
       "allMeetingsFormatted": [
         "5 Feb",
@@ -84,16 +92,24 @@
         "22 Jul",
         "9 Sep",
         "28 Oct",
-        "16 Dec"
+        "16 Dec",
+        "3 Feb",
+        "23 Mar",
+        "4 May",
+        "8 Jun",
+        "20 Jul",
+        "7 Sep",
+        "12 Oct",
+        "7 Dec"
       ],
       "source": "ecb.europa.eu",
       "bias": "hike",
       "biasSource": "ESTR futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 80,
-      "fwdRate": 2.7
+      "hikeProb": 79,
+      "fwdRate": 2.6975
     },
     "GBP": {
       "nextMeeting": "17 Dec",
@@ -138,10 +154,10 @@
       "bias": "hike",
       "biasSource": "SONIA futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 92,
-      "fwdRate": 4.2157
+      "hikeProb": 90,
+      "fwdRate": 4.2107
     },
     "JPY": {
       "nextMeeting": "18 Dec",
@@ -186,10 +202,10 @@
       "bias": "hike",
       "biasSource": "OIS TONA curve + BoJ daily spot rate",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 81,
-      "fwdRate": 1.4525
+      "hikeProb": 79,
+      "fwdRate": 1.4475
     },
     "AUD": {
       "nextMeeting": "9 Feb",
@@ -210,7 +226,15 @@
         "2027-08-10",
         "2027-09-28",
         "2027-11-02",
-        "2027-12-14"
+        "2027-12-14",
+        "2028-02-08",
+        "2028-03-28",
+        "2028-05-02",
+        "2028-06-20",
+        "2028-08-01",
+        "2028-09-19",
+        "2028-11-07",
+        "2028-12-12"
       ],
       "allMeetingsFormatted": [
         "3 Feb",
@@ -228,13 +252,21 @@
         "10 Aug",
         "28 Sep",
         "2 Nov",
-        "14 Dec"
+        "14 Dec",
+        "8 Feb",
+        "28 Mar",
+        "2 May",
+        "20 Jun",
+        "1 Aug",
+        "19 Sep",
+        "7 Nov",
+        "12 Dec"
       ],
       "source": "rba.gov.au",
       "bias": "hold",
       "biasSource": "30-day Interbank Cash Rate futures",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 4.85
@@ -282,7 +314,7 @@
       "bias": "hike",
       "biasSource": "CORRA 1-Month futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
       "hikeProb": 100,
       "fwdRate": 2.76
@@ -298,7 +330,11 @@
         "2027-03-18",
         "2027-06-24",
         "2027-09-23",
-        "2027-12-16"
+        "2027-12-16",
+        "2028-03-23",
+        "2028-06-15",
+        "2028-09-21",
+        "2028-12-14"
       ],
       "allMeetingsFormatted": [
         "19 Mar",
@@ -308,13 +344,17 @@
         "18 Mar",
         "24 Jun",
         "23 Sep",
-        "16 Dec"
+        "16 Dec",
+        "23 Mar",
+        "15 Jun",
+        "21 Sep",
+        "14 Dec"
       ],
       "source": "snb.ch",
       "bias": "hold",
       "biasSource": "OIS SARON curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 0.0
@@ -360,10 +400,10 @@
       "bias": "hike",
       "biasSource": "OIS NZIONA curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
-      "hikeProb": 49,
-      "fwdRate": 3.1225
+      "hikeProb": 48,
+      "fwdRate": 3.12
     },
     "NOK": {
       "nextMeeting": "17 Dec",
@@ -408,7 +448,7 @@
       "bias": "hold",
       "biasSource": "OIS NOWA curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
+      "biasUpdated": "2026-12-10",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 4.5
@@ -429,6 +469,7 @@
         "2027-03-24",
         "2027-05-05",
         "2027-06-22",
+        "2027-08-19",
         "2027-09-23",
         "2027-10-28",
         "2027-12-16"
@@ -446,6 +487,7 @@
         "24 Mar",
         "5 May",
         "22 Jun",
+        "19 Aug",
         "23 Sep",
         "28 Oct",
         "16 Dec"
@@ -454,10 +496,10 @@
       "bias": "cut",
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-09",
-      "cutProb": 91,
+      "biasUpdated": "2026-12-10",
+      "cutProb": 98,
       "hikeProb": 0,
-      "fwdRate": 1.5225
+      "fwdRate": 1.505
     }
   }
 }
