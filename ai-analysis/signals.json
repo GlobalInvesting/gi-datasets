@@ -1,43 +1,15 @@
 {
-  "generated_at": "2026-12-10T22:01:52Z",
+  "generated_at": "2026-12-11T00:01:34Z",
   "signals": [
     {
-      "time": "21:58",
-      "priority": "critical",
-      "title": "AUD/USD — G10 Bilateral Theme + Rate Divergence",
-      "text": "AUD/USD prints 0.6506, breaking decisively below its SMA20 at 0.6640 and SMA50 at 0.6838. In the G10 Currency Strength Scorecard over 1W, USD leads at +0.886% across 9 pairs while AUD lags at -1.169% across 4 pairs, creating an extreme 2.055% spread. Leveraged funds hold net short -1,888 contracts, sitting at the 2nd percentile of their 52-week range (z = -3.14) after dumping -25,790 contracts on the week. Retail sentiment sits at 85% long, directly conflicting with institutional positioning and highlighting severe long-liquidation risk amid broad risk-off pressure with VIX at 26.2. Trade bias: Bearish AUD/USD, tracking institutional liquidation and extreme G10 divergence. Catalyst: next Fed meeting (mkt: 100% hike priced). Risk: Rebound above the 0.6640 SMA20 resistance clears the immediate downward momentum.",
-      "evidence": [
-        "USD 1W avg: +0.886% (n=9)",
-        "AUD 1W avg: -1.169% (n=4)",
-        "G10 spread: 2.055%"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "AUD/USD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 2.5 ATR with it over five sessions"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-10"
-        }
-      }
-    },
-    {
-      "time": "21:55",
+      "time": "23:51",
       "priority": "warning",
-      "title": "USD/JPY — Intervention Risk + Correlation Break",
-      "text": "USD/JPY trades at 161.64, holding well above its SMA20/50/200 moving-average cluster of 159.96, 158.85, and 159.12. The Fed-BoJ policy rate spread of +300bp (Fed 4.25% vs BoJ 1.25%) and OIS carry advantage of +268bp sustain structural upside, but spot trades extended past the 160.00 watch level where Ministry of Finance intervention scrutiny escalates. The USD/JPY correlation to VIX stands at -0.281 against a 252-day norm of +0.248 (z = -1.97σ), reflecting acute divergence as elevated cross-asset volatility with VIX at 26.2 fails to trigger traditional JPY repatriation. Meanwhile, options markets price a -1.30 25-delta risk reversal put skew alongside a 1.7-point vol risk premium (IV 6.5% vs HV30 4.7%), signaling heightened downside hedging against official policy response. Trade bias: Long USD/JPY, carry-supported above 160.00 with elevated tail-risk hedging. Catalyst: BoJ meeting 18 Dec — hike bias active. Risk: Official MoF intervention or a break back below the SMA20 at 159.96.",
+      "title": "USD/JPY — Carry Premium + Intervention Watch",
+      "text": "USD/JPY trades at 161.60, holding above its SMA20 at 159.96 and SMA50 at 158.85. A 268bp SOFR-TONA carry advantage (Fed SOFR 3.91% vs BoJ TONA 1.23%) sustains broad demand for the pair. The 160.00 threshold has historically triggered Ministry of Finance verbal warnings and actual intervention, leaving the pair exposed to policy pushback on extensions higher. Options pricing reflects this tension, with 1M IV at 6.5% versus HV30 at 4.7%, generating a +1.8% vol risk premium alongside a −1.30 25-delta risk reversal put skew. With VIX elevated at 26.2, cross-asset equity volatility introduces sharp carry-unwind vulnerability if official rhetoric escalates. Trade bias: Bullish USD/JPY, carry-supported but constrained by intervention overhang. Catalyst: BoJ policy decision on 18 Dec. Risk: Direct Ministry of Finance intervention or hawkish BoJ communication forcing spot back below 159.96.",
       "evidence": [
-        "Fed 4.25% vs BoJ 1.25% — 300bp",
-        "USD/JPY vs VIX corr: -0.281 (z=-1.97σ)",
-        "USD/JPY 25d RR: -1.30"
+        "SOFR 3.91% vs TONA 1.23% — 268bp",
+        "USD/JPY 25d RR: -1.30 put skew",
+        "USD/JPY spot: 161.60"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -57,23 +29,22 @@
       }
     },
     {
-      "time": "21:52",
+      "time": "23:47",
       "priority": "warning",
-      "title": "USD/CHF — Policy Divergence + Rich BEER Valuation",
-      "text": "USD/CHF trades at 0.8653, extended 3.64 ATR above its SMA20 at 0.8448 following the SNB rate decision to hold policy rates at 0.0%. A wide +425bp policy rate gap (Fed 4.25% vs SNB 0.0%) underpins the advance, even as US 5Y yields rose +21bp over 20D (FRED, as of Dec 08) led by real yields (+37bp real vs -16bp breakeven). The terminal BEER model screens the pair as rich at z = +2.91σ against a model fair value of 0.8400. In addition, options markets reflect complacency with IV at 6.7% vs HV30 at 7.2%, leaving a negative vol risk premium of -0.5%. Trade bias: Bullish USD/CHF, carry-driven upside while momentum remains extended. Catalyst: next Fed meeting (mkt: 100% hike priced). Risk: Mean-reversion move toward model fair value at 0.8400 on broad dollar pullback.",
+      "title": "EUR/USD — Rates Divergence + Moving Average Breakdown",
+      "text": "EUR/USD trades at 1.0765, positioned firmly below its descending SMA20 at 1.0918, SMA50 at 1.1084, and SMA200 at 1.1443. The SOFR-€STR overnight differential of +147bp (Fed SOFR 3.91% vs ECB €STR 2.44%) maintains steady downward pressure on spot. US 5Y yields rose +21bp over the past 20 sessions (FRED, as of Dec 8), composed of real yields up +37bp and breakevens down −16bp, confirming a real-yield-led rate foundation supporting the dollar. CFTC positioning shows Leveraged Funds net short EUR by −91,490 contracts at the 15th percentile of the 52-week range (z = −1.23) following an 8,899 contract weekly short addition. The technical trend structure confirms a downtrend in force with the latest bar closing below prior swing lows. Trade bias: Bearish EUR/USD, driven by real yield divergence and moving-average resistance. Catalyst: ECB policy decision on 17 Dec. Risk: A hawkish ECB surprise or a sharp drop in US front-end yields reclaiming the 1.0918 SMA20 resistance level.",
       "evidence": [
-        "Fed 4.25% vs SNB 0.0% — 425bp",
-        "BEER misvaluation: z=+2.91σ",
-        "USD/CHF VRP: -0.5% (IV 6.7% vs HV30 7.2%)"
+        "SOFR 3.91% vs €STR 2.44% — +147bp",
+        "EUR COT LF net: -91,490 (pctl 15)",
+        "EUR/USD spot: 1.0765"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/CHF",
-        "direction": 1,
+        "verdict": "unconfirmed",
+        "pair": "EUR/USD",
+        "direction": -1,
         "supports": [
-          "technical regime points with the stated direction",
-          "price moved 2.3 ATR with it over five sessions"
+          "technical regime points with the stated direction"
         ],
         "conflicts": [],
         "read": {
@@ -85,14 +56,14 @@
       }
     },
     {
-      "time": "21:46",
+      "time": "23:42",
       "priority": "info",
-      "title": "GBP/USD — Technical Breakdown + Event Risk",
-      "text": "GBP/USD sits at 1.2910, printing a wide-range bearish bar that trades entirely below its SMA20 at 1.3070, SMA50 at 1.3222, and SMA200 at 1.3370. CFTC leveraged positioning shows net long contracts dropping by -8,296 on the week to +8,713, landing at the 12th percentile of its 52-week range (z = -1.39). The Fed at 4.25% maintains a 25bp policy rate advantage over the BoE at 4.0%, containing broad pound recovery despite a positive UK Economic Surprise Index of +8.5. Cable faces immediate event risk with UK monthly GDP and industrial production releases due ahead of the London open. Trade bias: Bearish GBP/USD, technical downtrend dominant below moving-average clusters. Catalyst: UK GDP MoM release at 07:00 UTC. Risk: Daily close back above the SMA20 resistance at 1.3070.",
+      "title": "GBP/USD — Technical Downtrend Ahead of UK Data",
+      "text": "GBP/USD trades at 1.2909, printing lower swing highs and lower swing lows below its SMA20 at 1.3070, SMA50 at 1.3222, and SMA200 at 1.3370. The latest session registered a bearish wide-range bar closing below the prior 10-day low, extending 2.31 ATR below the 20-day moving average. SONIA at 3.99% against SOFR at 3.91% yields an 8bp carry premium favoring GBP, yet this small spread offers minimal defense against broader greenback strength. Leveraged funds trimmed net long exposure by −8,296 contracts to +8,713 contracts (CFTC, week ending Dec 1), leaving positioning in the 12th percentile of its 52-week range. Spot remains structurally cheap against its BEER fair value model at 1.3119 (z = −2.11σ), but momentum remains aligned with the technical downtrend. Trade bias: Bearish GBP/USD, following bearish trend structure into support. Catalyst: UK monthly GDP release at 07:00 UTC on Friday. Risk: Above-forecast UK GDP figures sparking an intraday squeeze back toward the 1.3070 SMA20 cluster.",
       "evidence": [
-        "GBP/USD: 1.2910 below SMA20 (1.3070)",
-        "GBP COT LF net: +8,713 (pctl 12, z -1.39)",
-        "Fed 4.25% vs BoE 4.0% — 25bp"
+        "GBP/USD spot: 1.2909 vs SMA20: 1.3070",
+        "GBP COT LF WoW: -8,296 (pctl 12)",
+        "SONIA 3.99% vs SOFR 3.91% — 8bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
