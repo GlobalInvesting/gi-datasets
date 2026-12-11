@@ -1,21 +1,21 @@
 {
-  "netPosition": 60800,
-  "longPositions": 146977,
-  "shortPositions": 86177,
+  "netPosition": 44417,
+  "longPositions": 146451,
+  "shortPositions": 102034,
   "positionCategory": "Managed Money (speculative)",
   "secondaryCategory": "Swap Dealers",
   "tertiaryCategory": "Producer/Merchant/Processor/User (commercial hedgers)",
   "assetClass": "commodity",
   "displayName": "WTI Crude Oil",
-  "openInterestTotal": 2334920,
+  "openInterestTotal": 2352514,
   "contractMultiplier": 1000,
   "contractUnit": "BARRELS",
-  "assetManagerNet": -540047,
-  "assetManagerLong": 128329,
-  "assetManagerShort": 668376,
-  "dealerNet": 391907,
-  "dealerLong": 687357,
-  "dealerShort": 295450,
+  "assetManagerNet": -537701,
+  "assetManagerLong": 129886,
+  "assetManagerShort": 667587,
+  "dealerNet": 387205,
+  "dealerLong": 689921,
+  "dealerShort": 302716,
   "history": [
     {
       "weekEnding": "2022-02-08",
@@ -2032,12 +2032,20 @@
       "levShort": 86177,
       "assetManagerNet": -540047,
       "dealerNet": 391907
+    },
+    {
+      "weekEnding": "2026-12-08",
+      "levNet": 44417,
+      "levLong": 146451,
+      "levShort": 102034,
+      "assetManagerNet": -537701,
+      "dealerNet": 387205
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/petroleum_lof.htm",
-  "reportDate": "2026-12-08",
-  "lastUpdate": "2026-12-08",
-  "weekEnding": "2026-12-01"
+  "reportDate": "2026-12-11",
+  "lastUpdate": "2026-12-11",
+  "weekEnding": "2026-12-08"
 }
