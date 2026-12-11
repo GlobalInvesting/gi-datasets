@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-11T07:06:46Z",
-  "generatedAt": "2026-12-11T07:06:46Z",
+  "lastUpdate": "2026-12-11T07:22:45Z",
+  "generatedAt": "2026-12-11T07:22:45Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -2279,9 +2279,9 @@
       "std": 0.1
     },
     "GBP/gdp yoy": {
-      "n": 3,
-      "mean": 0.3,
-      "std": 0.173205
+      "n": 4,
+      "mean": 0.175,
+      "std": 0.287228
     },
     "GBP/nationwide hpi mom": {
       "n": 3,
@@ -3844,14 +3844,14 @@
       "std": 0.11547
     },
     "GBP/construction output mom": {
-      "n": 2,
-      "mean": 0.5,
-      "std": 0.565685
+      "n": 3,
+      "mean": 0.633333,
+      "std": 0.46188
     },
     "GBP/construction output yoy": {
-      "n": 3,
-      "mean": 0.233333,
-      "std": 0.550757
+      "n": 4,
+      "mean": 0.4,
+      "std": 0.559762
     },
     "GBP/industrial production mom": {
       "n": 4,
@@ -3859,9 +3859,9 @@
       "std": 0.287228
     },
     "GBP/industrial production yoy": {
-      "n": 3,
-      "mean": 0.833333,
-      "std": 0.70946
+      "n": 4,
+      "mean": 0.725,
+      "std": 0.618466
     },
     "GBP/manufacturing production mom": {
       "n": 4,
@@ -3869,9 +3869,9 @@
       "std": 0.788987
     },
     "GBP/manufacturing production yoy": {
-      "n": 3,
-      "mean": 1.533333,
-      "std": 1.28582
+      "n": 4,
+      "mean": 1.075,
+      "std": 1.393736
     },
     "GBP/gdp mom": {
       "n": 4,
@@ -4047,6 +4047,16 @@
       "n": 2,
       "mean": -0.15,
       "std": 0.494975
+    },
+    "GBP/balance of trade": {
+      "n": 2,
+      "mean": -1.4805,
+      "std": 2.904088
+    },
+    "GBP/services output mom": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 0.0
     },
     "EUR/employment change qoq": {
       "n": 2,
@@ -104878,8 +104888,8 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Balance of Trade",
       "impact": "low",
-      "actual": null,
-      "forecast": "-6.0B",
+      "actual": "-5.427B",
+      "forecast": "-6.000B",
       "previous": "-5.134B"
     },
     {
@@ -104891,7 +104901,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Industrial Production YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "1.8%",
       "forecast": "1.4%",
       "previous": "3.1%"
     },
@@ -104943,7 +104953,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom GDP YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "2.2%",
       "forecast": "2.4%",
       "previous": "2.1%"
     },
@@ -104969,7 +104979,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Construction Output YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "0.6%",
       "forecast": "-0.3%",
       "previous": "-1.5%"
     },
@@ -104982,7 +104992,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Manufacturing Production YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "3.6%",
       "forecast": "3.9%",
       "previous": "4.4%"
     },
@@ -105021,9 +105031,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Construction Output MoM",
       "impact": "low",
-      "actual": null,
+      "actual": "0.7%",
       "forecast": "-0.2%",
-      "previous": "0.8%"
+      "previous": "0.5%"
     },
     {
       "date": "11 Dec",
@@ -105034,7 +105044,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Services Output MoM",
       "impact": "low",
-      "actual": null,
+      "actual": "0.6%",
       "forecast": "0.6%",
       "previous": "0.9%"
     },
