@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T11:03:58Z",
+  "generatedAt": "2026-12-11T23:49:33Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 110,
+  "aliasCount": 111,
   "aliases": [
     {
       "currency": "NZD",
@@ -2016,6 +2016,25 @@
           "actual_yahoo_raw": "0.7",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.8"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada Building Permits m/m",
+      "yahoo_title": "Building Permits MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-11",
+          "forecast_primary": -2.5,
+          "forecast_yahoo": null,
+          "actual_primary": 9.0,
+          "actual_yahoo": 9.0,
+          "previous_primary": -4.1,
+          "previous_yahoo": -4.1,
+          "actual_yahoo_raw": "9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-4.1"
         }
       }
     },
