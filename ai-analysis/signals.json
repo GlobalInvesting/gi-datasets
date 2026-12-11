@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-11T08:01:28Z",
+  "generated_at": "2026-12-11T10:58:53Z",
   "signals": [
     {
-      "time": "08:01",
+      "time": "10:56",
       "priority": "critical",
-      "title": "AUD/USD — G10 Bilateral Theme + Tech Selloff",
-      "text": "AUD/USD trades at 0.6517, deeply entrenched below its falling SMA20/50/200 cluster at 0.6640, 0.6838, and 0.7014. In the G10 Currency Strength Scorecard, USD leads at +0.603% across 9 pairs while AUD lags at −1.292% across 4 pairs, creating an extreme 1.896% spread. The global equity route led by the Kospi drop and tech pressure directly impacts the pro-cyclical Aussie, compounded by negative domestic data surprise index at −9.8. CFTC leveraged funds slashed AUD positioning by −25,790 WoW to net short −1,888, collapsing the 52-week percentile to 2 (z = −3.14). Meanwhile, retail sentiment sits at an extreme 87% long, setting up an acute capitulation risk as technical breakdown accelerates. Trade bias: Bearish AUD/USD, structural divergence and risk-off liquidations dominate. Catalyst: Fed Governor Waller speech at 19:00 UTC. Risk: Sharp equity rebound eases risk-off pressure and forces squeeze against institutional short additions.",
+      "title": "EUR/AUD — G10 Bilateral Theme + Geopolitical Shock",
+      "text": "EUR 1W average performance sits at +0.549% across 9 pairs while AUD 1W average lags at -1.144% across 4 pairs, driving a 1.693% leader-to-laggard G10 spread. This bilateral divergence unfolds against acute cross-asset risk-off following reports that two oil tankers were hit by naval mines in the Strait of Hormuz. High-volatility equity stress combines with a severe AUD positioning unwind, where COT LF net short exploded by -25,790 contracts (52w pctl 2, z -3.14σ). AUD/USD sits below its SMA20/50/200 cluster at 0.6504 in a clear downtrend structure, while EUR/USD holds 1.0837. Trade bias: Long EUR/AUD, driven by G10 relative strength divergence and risk-off commodity headwinds for AUD. Catalyst: ECB policy meeting on 17 Dec. Risk: De-escalation in Middle East maritime risks compresses the G10 spread below 0.80%.",
       "evidence": [
-        "USD 1W avg: +0.603% (n=9)",
-        "AUD 1W avg: -1.292% (n=4)",
-        "G10 spread: 1.896%"
+        "EUR 1W avg: +0.549% (n=9)",
+        "AUD 1W avg: -1.144% (n=4)",
+        "G10 spread: 1.693%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "confirmed",
-        "pair": "AUD/USD",
-        "direction": -1,
+        "pair": "EUR/AUD",
+        "direction": 1,
         "supports": [
           "technical regime points with the stated direction",
-          "price moved 2.5 ATR with it over five sessions"
+          "price moved 2.1 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
@@ -30,64 +30,74 @@
       }
     },
     {
-      "time": "07:57",
-      "priority": "warning",
-      "title": "USD/JPY — Intervention Risk + Elevated Volatility",
-      "text": "USD/JPY prints at 161.23, holding well above its SMA20 at 159.96 and SMA200 at 159.12. With spot holding above 161.00, intervention risk rises substantially, as 160.00 remains the key psychological barrier previously defended by authorities. VIX spikes to 26.2 (elevated volatility), while 25-delta risk reversals trade at −1.30 put skew, demonstrating that the options market pays up for downside protection. A SOFR vs TONA carry spread of +268bp continues to anchor underlying demand, yet BEER misvaluation sits at an extreme +4.11σ rich level. The correlation break between USD/JPY and VIX at z = −1.94σ signals that equity market distress is beginning to restore traditional safe-haven demand into JPY. Trade bias: Neutral USD/JPY, carry support constrained by intervention risk and downside options skew. Catalyst: BoJ meeting 18 Dec — hike bias active. Risk: BoJ holds rates without hawkish guidance, reigniting carry flows toward 163.00.",
+      "time": "10:53",
+      "priority": "critical",
+      "title": "USD/JPY — Crowded Carry + Geopolitical Tension",
+      "text": "USD/JPY trades at 161.22, holding above its SMA20/50/200 cluster (SMA200 at 159.17) in an established uptrend. The 160.00 level remains the historical line for official intervention warnings, and spot at 161.22 maintains active policy intervention risk. Fed 4.25% vs BoJ 1.25% generates a +300bp policy rate carry advantage supporting USD, while OIS carry basis reflects +268bp. Options positioning shows 25d RR at -1.30 (moderate put skew), confirming that institutions are purchasing JPY upside protection against intervention despite spot strength. COT JPY LF net short stands at -35,535 (52w pctl 77), while VIX at 26.1 indicates elevated market stress. Trade bias: Long USD/JPY, carry-supported while holding above SMA20 at 159.96. Catalyst: BoJ policy rate decision on 18 Dec. Risk: Direct MoF/BoJ foreign exchange intervention forces a sharp carry unwind.",
       "evidence": [
-        "USD/JPY: 161.23",
+        "Fed 4.25% vs BoJ 1.25% — +300bp",
         "USD/JPY 25d RR: -1.30",
-        "VIX: 26.2 (elevated volatility)"
+        "USD/JPY: 161.22"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "not_directional",
-        "pair": "USD/JPY"
-      }
-    },
-    {
-      "time": "07:54",
-      "priority": "warning",
-      "title": "USD/CAD — Policy Divergence + Crude Breakdown",
-      "text": "USD/CAD trades at 1.4374, maintaining an established uptrend above the SMA20 at 1.4286 and SMA50 at 1.4187. The Fed at 4.25% versus BoC at 2.75% provides a +150bp nominal carry cushion (+141bp OIS SOFR-CORRA basis) favoring the dollar. WTI crude's 3.91% intraday slump to $78.7 undermines Canadian terms of trade, reinforcing CAD underperformance in the G10 scorecard (−0.623% 1W avg). Meanwhile, 2Y sovereign yield spreads widened 29bp in USD's favor over the past 5 sessions to −159bp. Price action generated a bullish wide-range bar confirming continuation above prior 10-day swing highs. Trade bias: Bullish USD/CAD, policy differential and energy weakness favor continued upside. Catalyst: next BoC meeting — hike bias priced. Risk: WTI crude rebounds aggressively above $82, offsetting rate headwinds.",
-      "evidence": [
-        "Fed 4.25% vs BoC 2.75% — 150bp",
-        "WTI Oil: $78.7 (-3.91%)",
-        "CAD 2Y spread vs US: -159bp (5D Δ -29bp)"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/CAD",
+        "verdict": "unconfirmed",
+        "pair": "USD/JPY",
         "direction": 1,
         "supports": [
-          "technical regime points with the stated direction",
-          "fundamental votes point with it",
-          "price moved 2.0 ATR with it over five sessions"
+          "technical regime points with the stated direction"
         ],
         "conflicts": [],
         "read": {
-          "bias": "Bullish",
-          "conviction": "low",
-          "technical_alignment": "aligned",
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
           "asof": "2026-12-10"
         }
       }
     },
     {
-      "time": "07:49",
-      "priority": "info",
-      "title": "EUR/USD — Technical Downtrend + Carry Headwind",
-      "text": "EUR/USD trades at 1.0811, sitting below its falling SMA20 at 1.0918, SMA50 at 1.1084, and SMA200 at 1.1446. The policy rate differential between Fed 4.25% and ECB 2.65% delivers a +160bp carry advantage (+147bp OIS €STR basis) supporting the dollar. CFTC speculative positioning shows leveraged funds short −91,490 contracts at the 15th percentile of the 52-week range, reflecting entrenched negative sentiment. Although the pair screens cheap on the BEER model at z = −2.18σ, French HICP missed at −0.8% MoM while the US yield curve bull flattener sustains broad USD interest. Trend structure remains defined by lower swing highs and closes below prior 10-day lows. Trade bias: Bearish EUR/USD, structural carry disadvantage caps corrective pullbacks. Catalyst: ECB meeting 17 Dec — hike bias active. Risk: ECB delivers an unexpectedly hawkish 50bp hike or aggressively restrictive guidance.",
+      "time": "10:51",
+      "priority": "warning",
+      "title": "NZD/USD — COT-OIS Divergence + Fair Value",
+      "text": "NZD/USD trades at 0.5398, positioned below its SMA20/50/200 cluster (SMA20 at 0.5450). COT LF net positioning shows specs net short -19,246 contracts (long% 30.8%), yet central bank policy rates set RBNZ 3.0% with market pricing indicating a hawkish rate bias. The BEER model indicates NZD/USD is statistically cheap at z = -2.36σ (spot 0.5398 vs model fair value 0.5466). Retail sentiment shows 92% of accounts long, creating an extreme retail alignment that contrasts with institutional speculative shorting. The combination of hawkish forward bias and structural model undervaluation leaves the pair vulnerable to a short-squeeze. Trade bias: Bullish NZD/USD mean-reversion, targeting model fair value at 0.5466. Catalyst: RBNZ policynext CB meeting. Risk: NZD ESI index (-15.8) continues to register macroeconomic misses, confirming economic weakness.",
       "evidence": [
-        "Fed 4.25% vs ECB 2.65% — 160bp",
-        "EUR LF net: -91,490 (pctl 15)",
-        "EUR/USD: 1.0811"
+        "NZD COT LF net: -19,246",
+        "BEER misvaluation: z=-2.36σ",
+        "NZD/USD retail: 92% long"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "conflicted",
+        "pair": "NZD/USD",
+        "direction": 1,
+        "supports": [],
+        "conflicts": [
+          "technical regime (trend) points against the stated direction",
+          "close is already below the last swing low"
+        ],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-12-10"
+        }
+      }
+    },
+    {
+      "time": "10:48",
+      "priority": "warning",
+      "title": "GBP/USD — Macro Deceleration + Technical Barrier",
+      "text": "GBP/USD trades at 1.2959, remaining below its SMA20/50/200 cluster (SMA20 1.3070, SMA200 1.3370) within an active downtrend. Monthly GDP reported 0% (vs 0.1% forecast) while UK 10Y yields trade at 5.11% (+20bp vs US 10Y). Fed 4.25% vs BoE 4.0% yields a +25bp rate differential favoring USD, while OIS carry basis SONIA 3.99% vs SOFR 3.91% shows a tight -8bp spread. COT GBP LF net positioning sits at +8,713 contracts, but registered a large 4W reduction of -23,973 contracts (52w pctl 12, z -1.39σ), signaling institutional long liquidation. Options market maintains a mild put skew with 25d RR at -0.48. Trade bias: Bearish GBP/USD, holding below moving average resistance. Catalyst: BoE interest rate announcement on 17 Dec. Risk: US 5Y real yields move lower, eroding the dollar carry advantage.",
+      "evidence": [
+        "UK GDP MoM: 0% vs 0.1% forecast",
+        "Fed 4.25% vs BoE 4.0% — +25bp",
+        "GBP COT 4W delta: -23,973"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "unconfirmed",
-        "pair": "EUR/USD",
+        "pair": "GBP/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction"
@@ -99,6 +109,23 @@
           "technical_alignment": "technical_neutral",
           "asof": "2026-12-10"
         }
+      }
+    },
+    {
+      "time": "10:44",
+      "priority": "info",
+      "title": "USD/NOK — Retail Extreme + ESI Outperformance",
+      "text": "USD/NOK trades at 9.947, positioned above its SMA20/50/200 cluster (SMA20 at 9.793) in a technical uptrend. Retail sentiment data retail sentiment shows 100% of retail accounts net long USD/NOK, generating a maximal retail positioning imbalance. Norges Bank policy rate at 4.5% vs Fed 4.25% gives NOK a +25bp rate advantage, with 10Y yield spreads at -78bp vs US. Norway Economic Surprise Index prints +11.2 (positive bias), supported by a 2σ shock in unemployment data. Strong domestic economic surprises and high policy carry conflict with retail long positioning. Trade bias: Bearish USD/NOK on contrarian unwinding of retail positioning. Catalyst: Norges Bank policy rate decision on 17 Dec. Risk: WTI crude oil (-5.70% to $77.2) extends losses, undermining energy sector support for NOK.",
+      "evidence": [
+        "USD/NOK retail: 100% long",
+        "NOK ESI index: +11.2",
+        "NOK 10Y vs US 10Y: -78bp"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unverified",
+        "pair": "USD/NOK",
+        "direction": -1
       }
     }
   ]
