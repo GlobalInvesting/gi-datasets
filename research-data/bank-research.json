@@ -1,14 +1,34 @@
 {
-  "updated_utc": "2026-12-10T20:20:52.995910+00:00",
-  "updated_label": "20:20 UTC",
-  "total": 37,
+  "updated_utc": "2026-12-11T00:20:50.836247+00:00",
+  "updated_label": "00:20 UTC",
+  "total": 39,
   "sources": [
     "BIS",
     "CME",
+    "Danske",
     "ING",
-    "Saxo"
+    "Saxo",
+    "TD"
   ],
   "items": [
+    {
+      "id": "cd1c3c4df436",
+      "bank": "CME",
+      "bank_full": "CME Group FX",
+      "series": "",
+      "title": "Euro FX futures drop to 1.0750 as U.S. dollar strengthens on CPI.",
+      "excerpt": "Euro FX futures declined to an intraday low of 1.0750 before settling at 1.0755, marking a new year-to-date low and the lowest level since March 2025. The euro has fallen roughly 4.5% since early November as a strengthening U.S. dollar gained further momentum following a persistent CPI print and the recent Federal Reserve rate hike. With the downward shift in prices, implied volatility measured by the CME Group CVOL Index moved higher alongside the currency's retreat. Market attention now turns to next week's European Central Bank policy meeting and diverging 2027 rate trajectories. While Federal Reserve projections point toward two or three potential rate hikes in 2027, current market expectations are pricing in both a near-term hike next week and only one additional rate increase from…",
+      "author": "CME Group",
+      "url": "https://www.cmegroup.com/videos/2026/12/10/euro-fx-futures-drop-to-1-0750-as-u-s-dollar-strengthens-on-cpi.html?utm_source=cmegroup&utm_medium=rss&utm_campaign=distribution",
+      "currencies": [
+        "USD",
+        "EUR"
+      ],
+      "pairs": [],
+      "category": "macro",
+      "ts": 1796939880000,
+      "published": "2026-12-10T21:58:00+00:00"
+    },
     {
       "id": "46788d3042fa",
       "bank": "CME",
@@ -58,6 +78,38 @@
       "category": "macro",
       "ts": 1796917860000,
       "published": "2026-12-10T15:51:00+00:00"
+    },
+    {
+      "id": "3ac8423b29ab",
+      "bank": "TD",
+      "bank_full": "TD Bank Financial Group",
+      "series": "",
+      "title": "US: Falling Energy and Goods Prices Push Inflation Lower in November",
+      "excerpt": "The Consumer Price Index (CPI) declined by 0.1% month-on-month (m/m) in November, meeting the Bloomberg consensus. On a twelve-month basis, CPI is up 3.7%. Energy costs fell by 4.6% m/m, led by an 8.6% m/m decline in prices at the pump. Meanwhile, food prices were hot for a second consecutive month – rising 0.5% m/m [&#8230;] The post US: Falling Energy and Goods Prices Push Inflation Lower in November appeared first on ActionForex .",
+      "author": "",
+      "url": "https://www.actionforex.com/contributors/fundamental-analysis/663748-us-falling-energy-and-goods-prices-push-inflation-lower-in-november/",
+      "currencies": [],
+      "pairs": [],
+      "category": "macro",
+      "ts": 1796916118000,
+      "published": "2026-12-10T15:21:58+00:00"
+    },
+    {
+      "id": "471132886da2",
+      "bank": "Danske",
+      "bank_full": "Danske Bank",
+      "series": "",
+      "title": "ECB Preview: Hiking Home for Christmas",
+      "excerpt": "We expect the ECB to hike policy rates by 25bp on Thursday 17 December, bringing the deposit rate to 2.75%, in line with consensus and market pricing. We expect Lagarde to retain full optionality on the future rate path and offer no firm guidance, reiterating the data-dependent approach. The new staff projections are set to [&#8230;] The post ECB Preview: Hiking Home for Christmas appeared first on ActionForex .",
+      "author": "",
+      "url": "https://www.actionforex.com/contributors/fundamental-analysis/663735-ecb-preview-hiking-home-for-christmas/",
+      "currencies": [
+        "EUR"
+      ],
+      "pairs": [],
+      "category": "macro",
+      "ts": 1796912817000,
+      "published": "2026-12-10T14:26:57+00:00"
     },
     {
       "id": "4aa34db6f9d4",
@@ -628,26 +680,6 @@
       "category": "technical",
       "ts": 1796417305000,
       "published": "2026-12-04T20:48:25+00:00"
-    },
-    {
-      "id": "491d1ac1ca14",
-      "bank": "CME",
-      "bank_full": "CME Group FX",
-      "series": "",
-      "title": "British Pound futures drop to 21-month low on strong jobs data.",
-      "excerpt": "British Pound futures declined for a fourth consecutive session to 1.298, marking a 21-month low and the lowest level since April 2025. Stronger-than-anticipated weekly jobless claims and rising interest rates ahead of the nonfarm payrolls report drove the U.S. dollar above 105, placing downward pressure across major FX futures markets. Selling pressure pushed British Pound futures below the prior November low, while Euro FX futures dropped to 21- to 22-month lows and Japanese Yen futures traded sideways as the sole outlier among major currencies.",
-      "author": "CME Group",
-      "url": "https://www.cmegroup.com/videos/2026/12/03/british-pound-futures-drop-to-21-month-low-on-strong-jobs-data-.html?utm_source=cmegroup&utm_medium=rss&utm_campaign=distribution",
-      "currencies": [
-        "USD",
-        "EUR",
-        "GBP",
-        "JPY"
-      ],
-      "pairs": [],
-      "category": "macro",
-      "ts": 1796333045000,
-      "published": "2026-12-03T21:24:05+00:00"
     }
   ]
 }
