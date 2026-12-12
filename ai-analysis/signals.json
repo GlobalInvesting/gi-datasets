@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-11T22:01:50Z",
+  "generated_at": "2026-12-12T22:00:49Z",
   "signals": [
     {
-      "time": "21:33",
+      "time": "22:19",
       "priority": "critical",
       "title": "AUD/USD — G10 Bilateral Theme + Fed Divergence",
-      "text": "AUD/USD closed Friday at 0.6527 under heavy selling as the bilateral G10 score spread reached 1.717% between leader USD and laggard AUD. Hawkish Fed rhetoric from Cook and Waller signaling further hikes reinforces the greenback, while AUD is weighed down by an ESI of -9.8 and crowded retail long positioning at 86%. The Sydney open and the upcoming next RBA meeting (mkt: 100% hold priced) serve as key checkpoints for ongoing downward momentum. Trade bias: Bearish AUD/USD into the Sydney open. Catalyst: Sydney open follow-through and RBA policynext CB meeting. Risk: Recovery above the 20-day SMA at 0.6628 invalidates the immediate downtrend.",
+      "text": "AUD/USD closed Friday at 0.6526 under heavy pressure as USD led the G10 scorecard while AUD lagged, driven by hawkish Fed rhetoric against slowing commodity momentum. Bilateral divergence expands as Fed speakers Cook and Waller signal further rate increases while Australia's Economic Surprise Index sits at -9.7 with 52-week COT net short positioning at the 2nd percentile. The Sydney open and subsequent RBA policynext CB meeting resolve whether extended technical oversold conditions prompt mean reversion. Trade bias: Bearish AUD/USD into the Sydney open with momentum favoring USD dominance. Catalyst: Sydney open followed by next RBA meeting (mkt: 100% hold priced). Risk: Break and daily close above the 20-day SMA at 0.6628 invalidates the immediate downtrend.",
       "evidence": [
-        "USD 1W avg: +0.689% (n=9)",
-        "AUD 1W avg: -1.027% (n=4)",
-        "G10 spread: 1.717%",
-        "AUD/USD Friday close: 0.6527"
+        "USD 1W avg: +0.654% (n=9)",
+        "AUD 1W avg: -1.013% (n=4)",
+        "G10 spread: 1.667%",
+        "AUD/USD Friday close: 0.6526",
+        "AUD ESI: -9.7"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -31,15 +32,34 @@
       }
     },
     {
-      "time": "20:30",
+      "time": "21:25",
       "priority": "warning",
-      "title": "EUR/USD — Crowded COT Short + Policy Divergence",
-      "text": "EUR COT LF net short stands at -117,791 contracts (2nd percentile, z=-1.80), setting up short-covering squeeze sensitivity despite Friday's close at 1.0786. OIS carry favors the dollar by +147bp (SOFR 3.91% vs ESTR 2.44%), reinforcing underlying spot weakness as the pair trades below all major daily moving averages. The ECB meeting on 17 Dec determines whether monetary policy divergence sustains downside pressure or sparks a positioning squeeze. Trade bias: Bearish EUR/USD while capped below 1.0906. Catalyst: ECB interest rate decision on 17 Dec. Risk: A close above the 20-day SMA at 1.0906 triggers a squeeze of extended leveraged fund shorts.",
+      "title": "USD/JPY — Intervention Risk vs Carry Disadvantage",
+      "text": "USD/JPY closed Friday at 161.37 above its 20-day SMA of 160.04, where verbal intervention warnings from Tokyo conflict with a persistent +292bp OIS carry advantage favoring the dollar. Elevated hedging demand is reflected in 1M risk reversals at -1.55 and a vol risk premium of +2.1% (IV 6.7% vs HV30 4.5%), exposing leveraged longs to rapid retracement. The BoJ Tankan survey and the BoJ rate decision on 18 Dec are the catalysts that resolve policy normalisation expectations. Trade bias: Neutral to mildly bearish USD/JPY due to intervention overhang capping upside above 161.50. Catalyst: BoJ Tankan release at 23:50 UTC ahead of the BoJ meeting on 18 Dec. Risk: A push above 162.00 on sustained US rate resilience forces short-covering.",
       "evidence": [
-        "EUR COT LF net: -117,791 (pctl 2, z=-1.80)",
-        "OIS carry: +147bp favoring USD",
-        "EUR/USD Friday close: 1.0786",
-        "SMA20 resistance: 1.0906"
+        "USD/JPY Friday close: 161.37",
+        "OIS carry: SOFR 4.15% vs TONA 1.23% (+292bp USD)",
+        "25d RR: -1.55 put skew",
+        "USD/JPY VRP: +2.1% (IV 6.7% vs HV30 4.5%)",
+        "BoJ meeting: 18 Dec"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "not_directional",
+        "pair": "USD/JPY"
+      }
+    },
+    {
+      "time": "20:22",
+      "priority": "warning",
+      "title": "EUR/USD — Extreme COT Short vs ECB Meeting",
+      "text": "EUR COT LF net short of -117,791 contracts (2nd percentile, z = -1.80) creates crowded-short squeeze risk into the European Central Bank rate decision — EUR/USD closed Friday at 1.0791. A +171bp OIS carry differential favoring USD sustains downward drift, though BEER model valuation at z = -2.11σ indicates spot is structurally cheap. The ECB rate decision on 17 Dec is the catalyst that determines whether the policy pause triggers short covering. Trade bias: Bearish EUR/USD with caution on crowded positioning near multi-month lows. Catalyst: ECB rate decision on 17 Dec. Risk: An unexpected hawkish ECB hold statement squeezes spot back toward the 20-day SMA at 1.0906.",
+      "evidence": [
+        "EUR COT LF net: -117,791 (pctl 2, z -1.80)",
+        "EUR/USD Friday close: 1.0791",
+        "OIS carry: SOFR 4.15% vs €STR 2.44% (+171bp USD)",
+        "BEER misvaluation: z = -2.11σ",
+        "ECB meeting: 17 Dec"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -59,44 +79,16 @@
       }
     },
     {
-      "time": "20:22",
+      "time": "21:08",
       "priority": "warning",
-      "title": "USD/JPY — Options Downside Hedging vs Carry Advantage",
-      "text": "USD/JPY closed Friday at 161.41 supported by a massive +268bp OIS carry advantage (SOFR 3.91% vs TONA 1.23%), yet risk reversals reflect acute hedging with a strong put skew of -1.55. Heightened options demand is underscored by an elevated vol risk premium of +2.1% (IV 6.7% vs HV30 4.5%), pointing to heightened downside sensitivity despite net spec JPY shorts of -6,109 contracts. The BoJ meeting on 18 Dec provides the catalyst to test whether rate hike expectations can trigger broad yen repatriation. Trade bias: Bullish USD/JPY above 160.04 supported by carry. Catalyst: BoJ policy decision on 18 Dec. Risk: A break below the 20-day SMA at 160.04 activates options downside protection toward 158.93.",
+      "title": "USD/CAD — WTI Oil Slump + Canada CPI Catalyst",
+      "text": "USD/CAD closed Friday at 1.4382 in a confirmed daily uptrend, reinforced by a 5.75% Friday plunge in WTI crude oil to $77.2 per barrel that undermines Canadian terms of trade. Widening front-end rate divergence reinforces the move as the 2Y yield spread widened 21bp against CAD over the past 5 sessions alongside a +140bp OIS carry advantage for USD. The Canada CPI release on Monday at 13:30 UTC is the catalyst that dictates whether BoC easing expectations accelerate. Trade bias: Bullish USD/CAD supported by depressed crude prices and policy divergence. Catalyst: Canada November CPI report at 13:30 UTC. Risk: A rebound in WTI crude above $80.00 accompanied by a core CPI print above 2.1% y/y invalidates upside momentum.",
       "evidence": [
-        "USD/JPY 25d RR: -1.55 (strong put skew)",
-        "OIS carry: +268bp favoring USD",
-        "VRP: +2.1% (IV 6.7% vs HV30 4.5%)",
-        "USD/JPY Friday close: 161.41"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/JPY",
-        "direction": 1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "fundamental votes point with it"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Bullish",
-          "conviction": "low",
-          "technical_alignment": "aligned",
-          "asof": "2026-12-11"
-        }
-      }
-    },
-    {
-      "time": "20:30",
-      "priority": "warning",
-      "title": "USD/CAD — Crowded Speculative Short + Oil Drop",
-      "text": "CAD COT LF net short of -59,951 contracts anchors negative Canadian dollar sentiment after USD/CAD closed Friday at 1.4382. A 6.08% Friday plunge in WTI crude to $76.90 and a 21bp widening in the 2Y yield spread in USD's favor (-161bp CAD vs US) compound CAD vulnerability against +141bp OIS carry. The next BoC meeting (mkt: 100% hike priced) serves as the formal macro catalyst, with immediate direction dictated by crude oil stability at the market open. Trade bias: Bullish USD/CAD into the weekly open. Catalyst: Next week's energy open and the next BoC meeting. Risk: Rebound in crude above $80.00 and spot drop below the 20-day SMA at 1.4292.",
-      "evidence": [
-        "CAD COT LF net: -59,951 (26.9% long)",
-        "WTI Crude 1D change: -6.08% to $76.90",
-        "CAD-US 2Y spread: -161bp (5D Δ -21bp)",
-        "USD/CAD Friday close: 1.4382"
+        "USD/CAD Friday close: 1.4382",
+        "WTI Oil: $77.2 (-5.75%)",
+        "2Y spread 5D change: -21bp against CAD",
+        "OIS carry: SOFR 4.15% vs CORRA 2.75% (+140bp USD)",
+        "Canada CPI forecast: Core 1.9% y/y"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -113,34 +105,6 @@
           "bias": "Bullish",
           "conviction": "low",
           "technical_alignment": "aligned",
-          "asof": "2026-12-11"
-        }
-      }
-    },
-    {
-      "time": "19:14",
-      "priority": "info",
-      "title": "NZD/USD — Data Divergence + Negative ESI Pressure",
-      "text": "NZD/USD closed Friday at 0.5384, trapped below its declining 20-day SMA of 0.5443 as persistent domestic data misses depress New Zealand's ESI to -15.8. That macro deterioration contrasts with the Fed's reiterated hiking cycle and a +125bp cross policy rate spread favoring the dollar. The New Zealand Electronic Card Retail Sales release at 21:45 UTC tests whether consumer weakness accelerates the broader downtrend. Trade bias: Bearish NZD/USD toward 0.5300. Catalyst: NZ Electronic Card Retail Sales at 21:45 UTC. Risk: An upside data surprise driving a daily close back above the 20-day SMA at 0.5443.",
-      "evidence": [
-        "NZD ESI: -15.8 (persistent data misses)",
-        "NZD/USD Friday close: 0.5384",
-        "CB policy spread: +125bp favoring USD",
-        "NZ retail sales release: 21:45 UTC (forecast 1.4%)"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "unconfirmed",
-        "pair": "NZD/USD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
           "asof": "2026-12-11"
         }
       }
