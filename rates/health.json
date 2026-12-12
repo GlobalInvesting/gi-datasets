@@ -1,5 +1,5 @@
 {
-  "runTimestamp": "2026-12-12T01:19:40.435819Z",
+  "runTimestamp": "2026-12-12T06:51:32.115664Z",
   "runDate": "2026-12-12",
   "crossCheckOk": true,
   "currencies": {
@@ -32,10 +32,10 @@
       "issues": []
     },
     "CAD": {
-      "status": "cached",
-      "rate": "2.75",
-      "source": "cached-file",
-      "date": "2026-12-09",
+      "status": "ok",
+      "rate": "2.50",
+      "source": "BoC-Valet",
+      "date": "2026-12-04",
       "issues": []
     },
     "AUD": {
@@ -53,10 +53,10 @@
       "issues": []
     },
     "NZD": {
-      "status": "cached",
+      "status": "fallback",
       "rate": "3.0",
-      "source": "cached-file",
-      "date": "2026-12-09",
+      "source": "BIS-CBPOL (merged history)",
+      "date": "2026-12-01",
       "issues": []
     },
     "NOK": {
@@ -75,9 +75,6 @@
     }
   },
   "issues": [],
-  "warnings": [
-    "CAD: kept cached 2026-12-09 value over older BoC-Valet candidate (2026-12-04) \u2014 likely a laggy fallback source",
-    "NZD: kept cached 2026-12-09 value over older BIS-CBPOL candidate (2026-11-01) \u2014 likely a laggy fallback source"
-  ],
-  "overallStatus": "degraded_cached"
+  "warnings": [],
+  "overallStatus": "ok"
 }
