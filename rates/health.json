@@ -1,5 +1,5 @@
 {
-  "runTimestamp": "2026-12-12T06:51:32.115664Z",
+  "runTimestamp": "2026-12-12T23:54:21.840086Z",
   "runDate": "2026-12-12",
   "crossCheckOk": true,
   "currencies": {
@@ -53,9 +53,9 @@
       "issues": []
     },
     "NZD": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "3.0",
-      "source": "BIS-CBPOL (merged history)",
+      "source": "cached-file",
       "date": "2026-12-01",
       "issues": []
     },
@@ -75,6 +75,8 @@
     }
   },
   "issues": [],
-  "warnings": [],
-  "overallStatus": "ok"
+  "warnings": [
+    "NZD: kept cached 2026-12-01 value over older BIS-CBPOL candidate (2026-11-01) \u2014 likely a laggy fallback source"
+  ],
+  "overallStatus": "degraded_cached"
 }
