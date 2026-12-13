@@ -1,43 +1,33 @@
 {
-  "lastUpdate": "2026-12-12T22:08:43Z",
-  "generatedAt": "2026-12-12T22:08:43Z",
+  "lastUpdate": "2026-12-13T01:21:26Z",
+  "generatedAt": "2026-12-13T01:21:26Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
   "source": "Calendar feed",
   "errorMessage": null,
   "fetchErrors": [],
-  "rangeFrom": "2025-12-12",
-  "rangeTo": "2026-12-25",
-  "totalEvents": 8295,
+  "rangeFrom": "2025-12-14",
+  "rangeTo": "2026-12-27",
+  "totalEvents": 8297,
   "currencyCounts": {
-    "GBP": 743,
-    "JPY": 671,
+    "JPY": 679,
     "EUR": 2508,
     "CAD": 457,
     "USD": 2603,
     "AUD": 442,
+    "GBP": 737,
     "NZD": 216,
     "CHF": 180,
     "SEK": 272,
     "NOK": 203
   },
   "impactCounts": {
+    "high": 1605,
     "medium": 3205,
-    "high": 1607,
-    "low": 3483
+    "low": 3487
   },
   "surpriseStats": {
-    "NZD/visitor arrivals mom": {
-      "n": 4,
-      "mean": 1.05,
-      "std": 1.195826
-    },
-    "NZD/visitor arrivals yoy": {
-      "n": 4,
-      "mean": 1.95,
-      "std": 2.807727
-    },
     "JPY/industrial production mom": {
       "n": 3,
       "mean": -1.1,
@@ -3778,6 +3768,16 @@
       "mean": -1.55,
       "std": 5.165591
     },
+    "NZD/visitor arrivals mom": {
+      "n": 3,
+      "mean": 1.333333,
+      "std": 1.289703
+    },
+    "NZD/visitor arrivals yoy": {
+      "n": 3,
+      "mean": 3.266667,
+      "std": 1.193035
+    },
     "JPY/boj m2 money stock yoy": {
       "n": 3,
       "mean": -0.0,
@@ -4105,78 +4105,6 @@
     }
   },
   "events": [
-    {
-      "currency": "GBP",
-      "event": "Industrial Production MoM",
-      "dateISO": "2025-12-12",
-      "actual": "1.1%",
-      "forecast": "0.7",
-      "previous": "-2.0",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
-    {
-      "currency": "GBP",
-      "event": "Manufacturing Production MoM",
-      "dateISO": "2025-12-12",
-      "actual": "0.5%",
-      "forecast": "1.0",
-      "previous": "-1.7",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
-    {
-      "currency": "GBP",
-      "event": "GDP 3-Month Avg",
-      "dateISO": "2025-12-12",
-      "actual": "-0.1%",
-      "forecast": "0.0",
-      "previous": "0.1",
-      "impact": "medium",
-      "importance": 2,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
-    {
-      "currency": "GBP",
-      "event": "GDP MoM",
-      "dateISO": "2025-12-12",
-      "actual": "-0.1%",
-      "forecast": "0.1",
-      "previous": "-0.1",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
-    {
-      "currency": "GBP",
-      "event": "Goods Trade Balance",
-      "dateISO": "2025-12-12",
-      "actual": "-£22.54B",
-      "forecast": "-19.3",
-      "previous": "-18.88",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
-    {
-      "currency": "GBP",
-      "event": "Goods Trade Balance Non-EU",
-      "dateISO": "2025-12-12",
-      "actual": "-£10.26B",
-      "forecast": "-6.6",
-      "previous": "-6.82",
-      "impact": "high",
-      "importance": 3,
-      "source": "Myfxbook",
-      "timeUTC": "07:00"
-    },
     {
       "currency": "JPY",
       "event": "Tankan Large Manufacturers Index",
@@ -111082,6 +111010,110 @@
       "actual": null,
       "forecast": null,
       "previous": "0.715M"
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Summary of Opinions",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Retail Sales m/m",
+      "impact": "high",
+      "actual": null,
+      "forecast": "-1.6%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Retail Sales y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "5.7%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Large Retailer's Sales y/y",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "-0.4%",
+      "previous": "2.4%"
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Industrial Production m/m",
+      "impact": "medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Industrial Production y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Industrial Production Forecast 1-month Ahead m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "3.9%"
+    },
+    {
+      "date": "27 Dec",
+      "dateISO": "2026-12-27",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan Industrial Production Forecast 2-month Ahead m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "-1.1%"
     }
   ]
 }
