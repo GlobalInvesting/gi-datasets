@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T05:10:35Z",
+  "generatedAt": "2026-12-14T09:38:22Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 121,
+  "aliasCount": 120,
   "aliases": [
     {
       "currency": "AUD",
@@ -462,44 +462,6 @@
       }
     },
     {
-      "currency": "SEK",
-      "primary_title": "Sweden Silf/Swedbank Manufacturing PMI",
-      "yahoo_title": "PMI Manufacturing Sect",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": 58.8,
-          "forecast_yahoo": null,
-          "actual_primary": 59.9,
-          "actual_yahoo": 59.9,
-          "previous_primary": 60.5,
-          "previous_yahoo": 60.5,
-          "actual_yahoo_raw": "59.9",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "60.5"
-        }
-      }
-    },
-    {
-      "currency": "CHF",
-      "primary_title": "Switzerland procure.ch Manufacturing PMI",
-      "yahoo_title": "Manufacturing PMI",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": 56.3,
-          "forecast_yahoo": null,
-          "actual_primary": 56.7,
-          "actual_yahoo": 56.7,
-          "previous_primary": 56.7,
-          "previous_yahoo": 56.7,
-          "actual_yahoo_raw": "56.7",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "56.7"
-        }
-      }
-    },
-    {
       "currency": "USD",
       "primary_title": "United States ISM Manufacturing Prices Paid",
       "yahoo_title": "ISM Mfg Prices Paid",
@@ -762,25 +724,6 @@
           "actual_yahoo_raw": "34.5",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "35"
-        }
-      }
-    },
-    {
-      "currency": "SEK",
-      "primary_title": "Sweden Silf/Swedbank Services PMI",
-      "yahoo_title": "PMI Services*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-03",
-          "forecast_primary": 56.6,
-          "forecast_yahoo": null,
-          "actual_primary": 53.7,
-          "actual_yahoo": 53.7,
-          "previous_primary": 55.7,
-          "previous_yahoo": 55.7,
-          "actual_yahoo_raw": "53.7",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "55.7"
         }
       }
     },
@@ -2225,6 +2168,44 @@
           "actual_yahoo_raw": "17",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "15"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Industrial Production m/m",
+      "yahoo_title": "Industrial O/P Rev MM SA *",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": -1.6,
+          "forecast_yahoo": null,
+          "actual_primary": -1.4,
+          "actual_yahoo": -1.4,
+          "previous_primary": -1.6,
+          "previous_yahoo": -1.6,
+          "actual_yahoo_raw": "-1.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-1.6"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Capacity Utilization Rate",
+      "yahoo_title": "Capacity Utilization MM SA*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": -1.4,
+          "forecast_yahoo": null,
+          "actual_primary": -0.2,
+          "actual_yahoo": -0.2,
+          "previous_primary": 1.6,
+          "previous_yahoo": 1.6,
+          "actual_yahoo_raw": "-0.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "1.6"
         }
       }
     },
