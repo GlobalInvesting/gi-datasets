@@ -1,48 +1,10 @@
 {
-  "generatedAt": "2026-12-13T22:04:22Z",
+  "generatedAt": "2026-12-14T02:06:18Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 113,
+  "aliasCount": 121,
   "aliases": [
-    {
-      "currency": "NZD",
-      "primary_title": "New Zealand Retail Sales q/q",
-      "yahoo_title": "Retail Sales Volumes QQ",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-22",
-          "forecast_primary": -0.2,
-          "forecast_yahoo": null,
-          "actual_primary": 2.2,
-          "actual_yahoo": 2.2,
-          "previous_primary": -0.5,
-          "previous_yahoo": -0.5,
-          "actual_yahoo_raw": "2.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.5"
-        }
-      }
-    },
-    {
-      "currency": "NZD",
-      "primary_title": "New Zealand Retail Sales y/y",
-      "yahoo_title": "Retail Qrtly Vs Yr Ago",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-22",
-          "forecast_primary": 3.9,
-          "forecast_yahoo": null,
-          "actual_primary": 3.5,
-          "actual_yahoo": 3.5,
-          "previous_primary": 3.3,
-          "previous_yahoo": 3.3,
-          "actual_yahoo_raw": "3.5",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "3.3"
-        }
-      }
-    },
     {
       "currency": "AUD",
       "primary_title": "Australia Construction Work Done q/q",
@@ -2073,6 +2035,196 @@
           "actual_yahoo_raw": "-3.3",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.3"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Large All Industry Capex",
+      "yahoo_title": "Tankan All Big Capex Est",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 13.4,
+          "forecast_yahoo": null,
+          "actual_primary": 11.4,
+          "actual_yahoo": 11.4,
+          "previous_primary": 11.3,
+          "previous_yahoo": 11.3,
+          "actual_yahoo_raw": "11.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "11.3"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Large Manufacturing Outlook",
+      "yahoo_title": "Tankan Big Mf Outlook DI",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 22.0,
+          "forecast_yahoo": null,
+          "actual_primary": 23.0,
+          "actual_yahoo": 23.0,
+          "previous_primary": 21.0,
+          "previous_yahoo": 21.0,
+          "actual_yahoo_raw": "23",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "21"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Large Manufacturing Index",
+      "yahoo_title": "Tankan Big Mf Idx",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 24.0,
+          "forecast_yahoo": null,
+          "actual_primary": 27.0,
+          "actual_yahoo": 27.0,
+          "previous_primary": 24.0,
+          "previous_yahoo": 24.0,
+          "actual_yahoo_raw": "27",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "24"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Large Non-Manufacturing Outlook",
+      "yahoo_title": "Tankan big non-mf outlook DI",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 29.0,
+          "forecast_yahoo": null,
+          "actual_primary": 31.0,
+          "actual_yahoo": 31.0,
+          "previous_primary": 30.0,
+          "previous_yahoo": 30.0,
+          "actual_yahoo_raw": "31",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "30"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Large Non-Manufacturing Index",
+      "yahoo_title": "Tankan Big Non-Mf Idx",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 36.0,
+          "forecast_yahoo": null,
+          "actual_primary": 36.0,
+          "actual_yahoo": 36.0,
+          "previous_primary": 35.0,
+          "previous_yahoo": 35.0,
+          "actual_yahoo_raw": "36",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "35"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Small All Industry Capex",
+      "yahoo_title": "Tankan All Sm Capex Est",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 0.2,
+          "forecast_yahoo": null,
+          "actual_primary": -3.6,
+          "actual_yahoo": -3.6,
+          "previous_primary": -4.7,
+          "previous_yahoo": -4.7,
+          "actual_yahoo_raw": "-3.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-4.7"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Small Manufacturing Outlook",
+      "yahoo_title": "Tankan Sm Mf Outlook DI",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 10.0,
+          "forecast_yahoo": null,
+          "actual_primary": 13.0,
+          "actual_yahoo": 13.0,
+          "previous_primary": 12.0,
+          "previous_yahoo": 12.0,
+          "actual_yahoo_raw": "13",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "12"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Small Manufacturing Index",
+      "yahoo_title": "Tankan Small Mf Idx",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 11.0,
+          "forecast_yahoo": null,
+          "actual_primary": 18.0,
+          "actual_yahoo": 18.0,
+          "previous_primary": 14.0,
+          "previous_yahoo": 14.0,
+          "actual_yahoo_raw": "18",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "14"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Small Non-Manufacturing Outlook",
+      "yahoo_title": "Tankan Sm Non-Mf Outlook DI",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 9.0,
+          "forecast_yahoo": null,
+          "actual_primary": 11.0,
+          "actual_yahoo": 11.0,
+          "previous_primary": 10.0,
+          "previous_yahoo": 10.0,
+          "actual_yahoo_raw": "11",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "10"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "BoJ Tankan Small Non-Manufacturing Index",
+      "yahoo_title": "Tankan Small Non-Mf Idx",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-13",
+          "forecast_primary": 15.0,
+          "forecast_yahoo": null,
+          "actual_primary": 17.0,
+          "actual_yahoo": 17.0,
+          "previous_primary": 15.0,
+          "previous_yahoo": 15.0,
+          "actual_yahoo_raw": "17",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "15"
         }
       }
     },
