@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-15T00:01:51Z",
+  "generated_at": "2026-12-15T03:42:24Z",
   "signals": [
     {
-      "time": "23:58",
+      "time": "03:41",
       "priority": "critical",
-      "title": "USD/NOK — G10 Bilateral Theme + Geopolitical Tension",
-      "text": "The G10 strength scorecard confirms a major bilateral divergence: USD gained +0.356% on average across 9 pairs while NOK fell -1.042% across 2 pairs, generating a wide 1.398% spread. Middle East shipping risks in the Strait of Hormuz and geopolitical friction provide a firm bid for the greenback, even as WTI crude trades flat at $77.3/bbl and fails to cushion the petro-currency. Spot trades at 10.056, extending 2.48 ATR above its 20-day moving average at 9.833 and well clear of the 9.588 50-day moving average. While the Fed's 4.25% policy rate trails Norges Bank's 4.50% rate by 25bp, real policy rates firmly support the dollar at +2.12% against Norway's +1.84%. Speculative retail positioning sits at 86% long on USD/NOK, highlighting crowded retail chase into technical extension. Trade bias: Bullish USD/NOK, trend continuation driven by broader dollar demand. Catalyst: Norges Bank policy decision on 17 Dec — hold expected. Risk: A sharp rebound in crude prices above $80/bbl that compresses the bilateral G10 spread below 0.80%.",
+      "title": "USD/NOK — G10 Bilateral Theme + Geopolitical Shock",
+      "text": "The G10 scorecard records USD outperforming as weekly leader at +0.390% across 9 pairs while NOK lags at −1.105% across 2 pairs, generating a wide 1.495% leader-to-laggard spread. Headlines confirming heightened Middle East military escalation risks involving Iran drive safe-haven and inflation hedging flows directly into the dollar. Fed policy rate at 4.25% (hiking) vs Norges Bank at 4.5% (on hold) leaves a narrow 25bp nominal gap, but USD real rates at +2.12% heavily dominate NOK real rates at +1.84%. USD/NOK trades at 10.056, clearing its SMA20/50/200 cluster (9.833/9.588/9.513) with the uptrend extended 2.48 ATR above its 20-day moving average. BEER fair value shows the pair extended at z=+2.44σ, yet geopolitical conflict risk overrides structural valuation. Trade bias: Bullish USD/NOK, momentum-driven bilateral divergence sustained by geopolitical risk premium. Catalyst: Norges Bank interest rate decision on 17 Dec. Risk: De-escalation headlines in the Middle East spark sharp profit-taking back toward the 9.833 SMA20 support.",
       "evidence": [
-        "USD 1W avg: +0.356% (n=9)",
-        "NOK 1W avg: -1.042% (n=2)",
-        "G10 spread: 1.398%"
+        "USD 1W avg: +0.390% (n=9)",
+        "NOK 1W avg: -1.105% (n=2)",
+        "G10 spread: 1.495%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -19,14 +19,14 @@
       }
     },
     {
-      "time": "23:55",
-      "priority": "critical",
-      "title": "USD/JPY — Carry Premium + Options Hedging Skew",
-      "text": "USD/JPY trades at 161.77, holding comfortably above its SMA20 at 160.15 and SMA50 at 159.00. The pair is supported by a massive 290bp OIS carry premium favoring the dollar, based on Fed SOFR at 4.13% versus BoJ TONA at 1.23%. While spot trades through 160.00, intervention risk rises on any rapid upside extension, prompting active institutional hedging. Saxo options data shows 1M ATM implied volatility at 6.8% versus 30-day realized volatility of 4.5%, generating an elevated volatility risk premium of +2.3 points alongside a 25-delta risk reversal of -1.47 favoring puts. Leveraged funds hold net short JPY positioning of -6,109 contracts at the 96th percentile of their 52-week range following a +29,426 contract covering swing, indicating institutional positioning is already trimming downside exposure. Trade bias: Long USD/JPY, carry-supported while holding above 160.00. Catalyst: BoJ interest rate decision on 18 Dec — market pricing a hike bias. Risk: Unscheduled Ministry of Finance currency intervention that forces spot back below the 160.15 20-day moving average.",
+      "time": "03:38",
+      "priority": "warning",
+      "title": "USD/JPY — Carry Premium + Elevated Options Hedging",
+      "text": "USD/JPY trades at 161.75, holding well above its SMA20/50/200 moving-average cluster anchored at 160.15/159.00/159.16. A 290bp OIS carry premium via SOFR 4.13% vs TONA 1.23% sustains underlying structural demand for the pair. However, Saxo Bank options analytics reveal 1M ATM implied volatility at 6.8% versus 30-day realized volatility of 4.6%, producing an elevated volatility risk premium of +2.3 points alongside a −1.47 25-delta risk reversal put skew. The 160.00 threshold remains the critical line previously associated with Ministry of Finance verbal intervention; elevated options hedging reflects acute protection against sudden policy action while spot trades extended above 161.00. JPY CFTC leveraged funds positioning shows net short contracting by +29,426 contracts WoW to −6,109 (96th percentile, z=+1.63), showing aggressive covering by institutional accounts into current strength. Trade bias: Long USD/JPY, carry-supported but constrained by intervention defense. Catalyst: BoJ interest rate decision on 18 Dec. Risk: Coordinated currency intervention by Japanese authorities targeting a break below the 160.15 SMA20 level.",
       "evidence": [
-        "USD/JPY OIS spread: +290bp",
-        "USD/JPY VRP: +2.3%",
-        "USD/JPY 25d RR: -1.47"
+        "Fed 4.25% vs BoJ 1.25% — 300bp",
+        "USD/JPY VRP: +2.3% (IV 6.8% vs HV30 4.6%)",
+        "USD/JPY 25d RR: -1.47 (Saxo, 1M tenor)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -47,14 +47,42 @@
       }
     },
     {
-      "time": "23:51",
+      "time": "03:36",
       "priority": "warning",
-      "title": "AUD/USD — Positioning Exhaustion + Retail Divergence",
-      "text": "AUD/USD prints at 0.6454, testing technical support well below its descending SMA cluster of 0.6614 (20-day) and 0.6819 (50-day), extended 3.14 ATR beneath its 20-day mean. CFTC data shows institutional leveraged funds heavily net short AUD at -1,988 contracts, sitting at the 2nd percentile of its 52-week range with a z-score of -2.93 after shedding 43,183 contracts over four weeks. In stark contrast, retail sentiment displays an extreme 88% long bias, setting up a severe institutional-retail divergence. Even though RBA cash rates at 4.85% provide a 72bp OIS carry advantage over Fed SOFR at 4.13%, negative Australia ESI data at -9.7 and elevated broad risk aversion with VIX at 24.6 completely override the nominal yield cushion. Trade bias: Bearish AUD/USD, macro momentum favoring institutional shorts over retail dip-buyers. Catalyst: US Retail Sales on 15 Dec at 13:30 UTC. Risk: Retail capitulation triggering an immediate short squeeze back through the 0.6614 20-day moving average.",
+      "title": "EUR/USD — Crowded Speculative Short vs Options Put Skew",
+      "text": "EUR/USD prints at 1.0742, trading entirely below its SMA20/50/200 cluster at 1.0893/1.1064/1.1437 in an entrenched technical downtrend extended 2.37 ATR below its 20-day moving average. Fed policy rate at 4.25% vs ECB policy rate at 2.65% maintains a 160bp policy rate spread and a 169bp OIS carry advantage via SOFR 4.13% vs €STR 2.44% in favor of the dollar. CFTC positioning shows leveraged funds net short EUR by −117,791 contracts (2nd percentile, z=−1.80) after an aggressive WoW addition of −26,301 short contracts, marking a historically crowded positioning extreme. Options markets align with downside momentum, showing 1M 25-delta risk reversals at −0.46 put skew. With retail positioning heavily long at 80%, speculative institutional flow continues to drive spot lower toward technical support. Trade bias: Bearish EUR/USD, policy divergence and institutional momentum dominant over crowded short risks. Catalyst: ECB monetary policy decision on 17 Dec. Risk: Hawkish forward guidance or surprise rate hike from the ECB forcing rapid short-covering back toward 1.0893 SMA20.",
       "evidence": [
-        "AUD LF pctl(52w): 2 (z: -2.93)",
-        "Retail sentiment: 88% long",
-        "AUD/USD OIS spread: -72bp"
+        "Fed 4.25% vs ECB 2.65% — 160bp",
+        "EUR LF net: -117,791 (pctl 2, z -1.80)",
+        "EUR/USD 25d RR: -0.46 (Saxo, 1M tenor)"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "confirmed",
+        "pair": "EUR/USD",
+        "direction": -1,
+        "supports": [
+          "technical regime points with the stated direction",
+          "price moved 2.1 ATR with it over five sessions"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-12-14"
+        }
+      }
+    },
+    {
+      "time": "03:32",
+      "priority": "info",
+      "title": "AUD/USD — Crowded Institutional Short + Retail Divergence",
+      "text": "AUD/USD trades at 0.6446, locked below its SMA20/50/200 structure at 0.6614/0.6819/0.7009 and extended 3.14 ATR beneath its 20-day moving average. CFTC leveraged funds hold a crowded net short of −1,988 contracts sitting at the 2nd percentile of its 52-week range (z=−2.93), having shed −43,183 contracts over the trailing 4 weeks. This institutional positioning contradicts retail sentiment, where Retail sentiment data reports an extreme 88% retail long bias, signaling a clear contrarian divergence as retail traders fade the broader trend. RBA policy rate at 4.85% vs Fed at 4.25% offers a 60bp nominal carry advantage (72bp via AONIA vs SOFR), but persistent Australian economic surprise misses (ESI −9.7) and broad risk-off sentiment negate the carry appeal. Saxo Bank 1M 25-delta risk reversals trade at −1.28 put skew, confirming institutional demand for further downside hedges. Trade bias: Bearish AUD/USD, trend and retail capitulation pressure overriding positive carry. Catalyst: Australia Employment Change release at 00:30 UTC. Risk: Strong employment report triggering speculative short-covering toward the 0.6614 SMA20 resistance.",
+      "evidence": [
+        "AUD LF net: -1,988 (pctl 2, z -2.93)",
+        "AUD/USD Retail: 88% long / 12% short",
+        "RBA 4.85% vs Fed 4.25% — -60bp AUD carry premium"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -70,35 +98,6 @@
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-12-14"
-        }
-      }
-    },
-    {
-      "time": "23:46",
-      "priority": "warning",
-      "title": "EUR/JPY — Downside Options Skew + ECB-BoJ Policy Compression",
-      "text": "EUR/JPY trades at 173.79, drifting lower as the options market prices aggressive protection against further downside. Saxo 25-delta risk reversals print at an extreme -1.59 put skew, marking the most pronounced downside bias across the G10 cross space. The cross's carry advantage is narrow at +121bp via OIS (€STR 2.44% versus TONA 1.23%), while policy rates pit the ECB at 2.65% on hold against the BoJ at 1.25% with an active hiking bias. The cross trades cheap relative to the BEER fair value model at z=-1.64 sigma, reflecting the market discounting imminent policy convergence. CFTC data highlights broad euro vulnerability, with EUR leveraged funds net short -117,791 contracts at the 2nd percentile of its 52-week range following a 26,301 contract weekly reduction. Trade bias: Bearish EUR/JPY, options market actively positioning for further downward re-pricing. Catalyst: ECB policy decision on 17 Dec followed by BoJ on 18 Dec. Risk: A dovish hold from the BoJ that deflates yen appreciation expectations and drives spot back toward 175.00.",
-      "evidence": [
-        "EUR/JPY 25d RR: -1.59",
-        "EUR LF pctl(52w): 2 (z: -1.80)",
-        "EUR/JPY OIS spread: +121bp"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "caution",
-        "pair": "EUR/JPY",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction"
-        ],
-        "conflicts": [
-          "fundamental votes (carry, 2Y spread, OIS pricing, fair value) point against it"
-        ],
-        "read": {
-          "bias": "Bullish",
-          "conviction": "low",
-          "technical_alignment": "counter_trend",
           "asof": "2026-12-14"
         }
       }
