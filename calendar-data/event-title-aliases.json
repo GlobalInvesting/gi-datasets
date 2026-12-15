@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T11:34:10Z",
+  "generatedAt": "2026-12-15T15:35:56Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 124,
+  "aliasCount": 127,
   "aliases": [
     {
       "currency": "AUD",
@@ -2282,6 +2282,63 @@
           "actual_yahoo_raw": "4.7",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "4.6"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States PPI y/y",
+      "yahoo_title": "PPI Final Demand YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 5.5,
+          "forecast_yahoo": null,
+          "actual_primary": 5.7,
+          "actual_yahoo": 5.7,
+          "previous_primary": 6.5,
+          "previous_yahoo": 6.5,
+          "actual_yahoo_raw": "5.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "6.5"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada Wholesale Trade m/m",
+      "yahoo_title": "Wholesale Trade MM*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 1.1,
+          "forecast_yahoo": null,
+          "actual_primary": -0.8,
+          "actual_yahoo": -0.8,
+          "previous_primary": 4.0,
+          "previous_yahoo": 0.7,
+          "actual_yahoo_raw": "-0.8",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.7"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "NY Fed Empire State Manufacturing Index",
+      "yahoo_title": "NY Fed Manufacturing*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 3.4,
+          "forecast_yahoo": null,
+          "actual_primary": 15.9,
+          "actual_yahoo": 15.9,
+          "previous_primary": 7.8,
+          "previous_yahoo": 7.8,
+          "actual_yahoo_raw": "15.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "7.8"
         }
       }
     },
