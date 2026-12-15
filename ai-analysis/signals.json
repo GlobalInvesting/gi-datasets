@@ -1,60 +1,32 @@
 {
-  "generated_at": "2026-12-15T13:02:19Z",
+  "generated_at": "2026-12-15T19:41:29Z",
   "signals": [
     {
-      "time": "12:58",
+      "time": "19:38",
       "priority": "critical",
-      "title": "USD/NOK — G10 Bilateral Theme + Carry",
-      "text": "The G10 scorecard flags USD as the weekly leader at +0.505% across 9 pairs while NOK lags at -1.387% across 2 pairs, generating a wide 1.892% spread that breaches the critical threshold. Nominal CB rates show the Fed at 4.25% versus Norges Bank at 4.5%, but geopolitical supply disruption in the Strait of Hormuz alongside broader dollar strength reinforces greenback outperformance. USD/NOK trades at 10.056, clearing its SMA20 at 9.833 and SMA50 at 9.588 in a confirmed uptrend structure. Retail sentiment sits at an extreme 100% long, warning of crowded long exposure, yet the pair continues printing higher swing highs. Trade bias: Long USD/NOK; structural greenback outperformance dominates overstretched positioning. Catalyst: Norges Bank meeting 17 Dec — hold bias expected. Risk: Norges Bank delivers a surprise hawkish rate hike, compressing the bilateral spread below 0.80% and unwinding retail longs.",
+      "title": "EUR/NOK — G10 Bilateral Theme + Monetary Policy",
+      "text": "EUR ranks as the top G10 currency over the past week with an average gain of +0.435% across 9 pairs, whereas NOK sits as the persistent underperformer at -1.443% across 2 pairs. That generates a wide 1.878% leader-to-laggard divergence across the G10 complex. This divergence materializes despite a 185bp nominal policy rate deficit and a 132bp real policy rate disadvantage for the euro, with ECB at 2.65% against Norges Bank at 4.5%. Spot USD/NOK trades stretched at 10.056, well above its SMA20 of 9.833, leaving NOK uniquely vulnerable to broader European cross-currents ahead of central bank decisions. European equity weakness and tech-led growth anxieties continue to weigh heavily on high-beta Nordic currencies. Trade bias: Long EUR/NOK; broad bilateral momentum overrides the negative carry backdrop. Catalyst: Norges Bank and ECB rate decisions on 17 Dec. Risk: Norges Bank delivers a hawkish hold while oil prices rebound, triggering a sharp short-covering squeeze in NOK.",
       "evidence": [
-        "USD 1W avg: +0.505% (n=9)",
-        "NOK 1W avg: -1.387% (n=2)",
-        "G10 spread: 1.892%"
+        "EUR 1W avg: +0.435% (n=9)",
+        "NOK 1W avg: -1.443% (n=2)",
+        "G10 spread: 1.878%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "unverified",
-        "pair": "USD/NOK",
+        "pair": "EUR/NOK",
         "direction": 1
       }
     },
     {
-      "time": "12:55",
-      "priority": "critical",
-      "title": "USD/JPY — Crowded Carry",
-      "text": "USD/JPY trades at 162.02, extending above its SMA20 at 160.15 and SMA50 at 159.00 in a sustained uptrend. An OIS carry differential of +290bp (SOFR 4.13% vs TONA 1.23%) and policy spread of +300bp (Fed 4.25% vs BoJ 1.25%) provide structural support for the USD bid. Options markets reflect acute hedging against spot elevation, with 1M IV at 6.9% versus HV30 at 4.6%, yielding an elevated Vol Risk Premium of +2.3%. Spot trading firmly above 160.00 heightens intervention risk from Japanese authorities, although carry dominance persists while equity volatility remains contained. Trade bias: Long USD/JPY; wide rate differential sustains spot above key intervention thresholds. Catalyst: BoJ meeting 18 Dec — hike bias priced. Risk: Ministry of Finance conducts physical FX intervention or BoJ delivers an unexpected 50bp rate hike.",
-      "evidence": [
-        "Fed 4.25% vs BoJ 1.25% — 300bp",
-        "USD/JPY VRP: +2.3% (IV 6.9% vs HV30 4.6%)",
-        "USD/JPY: 162.02"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/JPY",
-        "direction": 1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.5 ATR with it over five sessions"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-14"
-        }
-      }
-    },
-    {
-      "time": "12:51",
+      "time": "19:32",
       "priority": "warning",
-      "title": "AUD/USD — Positioning + Retail Divergence",
-      "text": "AUD/USD trades at 0.6447, remaining pinned below its SMA20 at 0.6614 and SMA50 at 0.6819 in an active downtrend. Leveraged funds hold net short positioning at -1,988 contracts, sitting at the 2nd percentile of its 52-week range (z = -2.93), confirming deeply depressed institutional sentiment. In contrast, retail positioning is 88% long, creating a sharp institutional-versus-retail divergence at a cyclical extreme. The 25d risk reversal at -1.35 maintains a solid put skew, showing that options desks continue paying up for base downside protection despite the AONIA-SOFR +72bp carry advantage. Trade bias: Bearish AUD/USD; institutional liquidation and negative technical momentum outweigh the carry premium. Catalyst: Australia Employment Change release at 00:30 UTC. Risk: Australia employment data prints a major upside shock, triggering an aggressive short squeeze against leveraged fund shorts.",
+      "title": "AUD/USD — Positioning Exhaustion + Retail Divergence",
+      "text": "AUD/USD trades at 0.6445, holding deeply below its descending moving average stack at 0.6614, 0.6819, and 0.7009. CFTC speculative positioning reveals leveraged funds held net short -1,988 contracts as of 8 Dec, sitting at the 2nd percentile of its 52-week range with a z-score of -2.93, reflecting crowded institutional bearish positioning. In sharp contrast, retail sentiment on Retail sentiment data shows an extreme 87% long exposure, creating a pronounced positioning divergence. While the RBA cash rate at 4.85% offers a 60bp nominal premium over the Fed rate at 4.25%, recent economic data surprises have run negative with Australia's ESI printing at -9.7. The 25-delta risk reversal sits at -1.30, reflecting continued institutional put demand despite the pair being extended 3.14 ATR below its 20-day moving average. Trade bias: Bearish AUD/USD, trend-aligned with short-squeeze vulnerability against retail longs. Catalyst: Australia Employment Change on 16 Dec at 00:30 UTC. Risk: Strong Australian labor data triggers an institutional short-covering rally back toward the SMA20 at 0.6614.",
       "evidence": [
-        "AUD COT LF net: -1,988 (pctl 2, z -2.93)",
-        "Retail AUD/USD: 88% long / 12% short",
-        "AUD/USD 25d RR: -1.35"
+        "AUD COT LF pctl: 2 (z -2.93)",
+        "AUD/USD Retail: 87% long",
+        "RBA 4.85% vs Fed 4.25% — -60bp AUD carry premium"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -75,14 +47,14 @@
       }
     },
     {
-      "time": "12:46",
+      "time": "19:26",
       "priority": "warning",
-      "title": "EUR/USD — CB Divergence + Technical Resistance",
-      "text": "EUR/USD trades at 1.0738, pinned beneath its descending SMA20 at 1.0893 and SMA50 at 1.1064. An OIS differential of +169bp (SOFR 4.13% vs €STR 2.44%) reinforces the Fed's 4.25% versus ECB 2.65% policy rate spread, maintaining structural downside pressure on the euro. Leveraged funds expanded their net short position by 26,301 contracts WoW to -117,791, positioned in the 2nd percentile of the 52-week distribution (z = -1.80). US 5Y yields eased 14bp over 5 days (FRED, as of Dec 10) led by a 13bp drop in real yields, but the broader dollar bid keeps rallies suppressed. Trade bias: Bearish EUR/USD; monetary policy divergence and institutional short building favor trend continuation. Catalyst: ECB meeting 17 Dec — rate decision. Risk: ECB delivers an unexpected hawkish hold accompanied by firm guidance for policy tightening.",
+      "title": "EUR/USD — Rate Differential + Technical Breakdown",
+      "text": "EUR/USD trades at 1.0774, remaining pinned below its SMA20/50/200 resistance cluster at 1.0893, 1.1064, and 1.1437. Trend structure confirms an active downtrend following a close below the prior 10-day low, leaving price extended 2.37 ATR below the 20-day average. The policy backdrop remains fundamentally restrictive for the euro, with the Fed at 4.25% versus the ECB at 2.65%, establishing a 160bp policy differential and a +170bp SOFR-€STR spread favoring the dollar. Hawkish rhetoric from New York Fed President Williams emphasizing potential further policy tightening in 2027 reinforces structural dollar demand. Although CFTC data shows institutional leveraged funds heavily short EUR at -117,791 contracts (2nd percentile, z -1.80), 25-delta risk reversals remain biased toward puts at -0.52, confirming lack of speculative dip-buying appetite. Trade bias: Bearish EUR/USD, structural carry deficit caps recovery attempts. Catalyst: ECB Deposit Facility Rate Decision on 17 Dec. Risk: ECB delivers an unexpectedly hawkish policy statement, squeezing stretched institutional short positioning back toward 1.0893.",
       "evidence": [
         "Fed 4.25% vs ECB 2.65% — 160bp",
-        "EUR COT LF net: -117,791 (WoW -26,301, pctl 2)",
-        "EUR/USD: 1.0738"
+        "EUR COT LF net: -117,791 (pctl 2)",
+        "EUR/USD SMA cluster: 1.0893 / 1.1064"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
