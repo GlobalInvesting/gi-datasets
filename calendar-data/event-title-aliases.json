@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T02:27:12Z",
+  "generatedAt": "2026-12-15T07:51:52Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 123,
+  "aliasCount": 125,
   "aliases": [
     {
       "currency": "AUD",
@@ -2268,14 +2268,59 @@
     },
     {
       "currency": "GBP",
+      "primary_title": "United Kingdom Average Earnings incl. Bonus (3Mo/Yr)",
+      "yahoo_title": "Avg Wk Earnings 3M YY*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 3.4,
+          "forecast_yahoo": null,
+          "actual_primary": 3.3,
+          "actual_yahoo": 3.3,
+          "previous_primary": 3.7,
+          "previous_yahoo": 3.6,
+          "actual_yahoo_raw": "3.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.6"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Unemployment Rate",
+      "yahoo_title": "ILO Unemployment Rate*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 4.6,
+          "forecast_yahoo": null,
+          "actual_primary": 4.7,
+          "actual_yahoo": 4.7,
+          "previous_primary": 4.6,
+          "previous_yahoo": 4.6,
+          "actual_yahoo_raw": "4.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "4.6"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
       "primary_title": "United Kingdom Average Weekly Earnings, Regular Pay y/y",
       "manual": true,
       "secondary_title": "United Kingdom Average Earnings excl. Bonus (3Mo/Yr)",
+      "yahoo_title": "Avg Earnings (Ex-Bonus)*",
       "evidence": {
         "secondary": {
           "actual_primary": null,
           "actual_secondary_raw": "3.7%",
           "dateISO": "2026-10-20",
+          "manual_note": "TE and Yahoo agree with each other (actual 3.5%, previous 3.5%) on 2026-09-15, even though neither matches our primary source's own stated previous (3.4%) within FORECAST_TOLERANCE (0.1pp diff, genuine primary-source data-quality gap, not a different series)."
+        },
+        "yahoo": {
+          "actual_primary": null,
+          "actual_yahoo_raw": "3.4",
+          "dateISO": "2026-12-15",
           "manual_note": "TE and Yahoo agree with each other (actual 3.5%, previous 3.5%) on 2026-09-15, even though neither matches our primary source's own stated previous (3.4%) within FORECAST_TOLERANCE (0.1pp diff, genuine primary-source data-quality gap, not a different series)."
         }
       }
@@ -2285,11 +2330,18 @@
       "primary_title": "United Kingdom Average Weekly Earnings, Total Pay y/y",
       "manual": true,
       "secondary_title": "United Kingdom Average Earnings incl. Bonus (3Mo/Yr)",
+      "yahoo_title": "Avg Wk Earnings 3M YY*",
       "evidence": {
         "secondary": {
           "actual_primary": null,
           "actual_secondary_raw": "3.7%",
           "dateISO": "2026-10-20",
+          "manual_note": "TE and Yahoo agree with each other (actual 3.9%, previous ~4.2%) on 2026-09-15 on the same ONS series ('Total Pay' == 'incl. Bonus'); our primary source's own forecast (4.5%) diverges more from TE's (4.0%) than previous does (4.3% vs 4.2%, 0.1pp) -- forecasts legitimately vary by vendor consensus panel and are not the identity signal here; `previous`, the fixed historical fact both secondary vendors independently corroborate, is."
+        },
+        "yahoo": {
+          "actual_primary": null,
+          "actual_yahoo_raw": "3.3",
+          "dateISO": "2026-12-15",
           "manual_note": "TE and Yahoo agree with each other (actual 3.9%, previous ~4.2%) on 2026-09-15 on the same ONS series ('Total Pay' == 'incl. Bonus'); our primary source's own forecast (4.5%) diverges more from TE's (4.0%) than previous does (4.3% vs 4.2%, 0.1pp) -- forecasts legitimately vary by vendor consensus panel and are not the identity signal here; `previous`, the fixed historical fact both secondary vendors independently corroborate, is."
         }
       }
