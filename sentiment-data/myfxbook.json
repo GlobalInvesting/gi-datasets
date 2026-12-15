@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-15T14:21:01Z",
   "source": "retail-positioning-primary",
-  "apiBlocked": false,
+  "apiBlocked": true,
   "pairs": [
     {
       "sym": "EUR/USD",
@@ -494,5 +494,7 @@
     "averageDeposit": "91,455.81",
     "averageAccountProfit": "120,735.92",
     "averageAccountLoss": "-63,975.03"
-  }
+  },
+  "blockReason": "Network error on login: The read operation timed out",
+  "lastAttempt": "2026-12-15T15:20:58Z"
 }
