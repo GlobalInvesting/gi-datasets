@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T09:38:22Z",
+  "generatedAt": "2026-12-15T02:27:12Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 120,
+  "aliasCount": 123,
   "aliases": [
     {
       "currency": "AUD",
@@ -458,63 +458,6 @@
           "actual_yahoo_raw": "-0.9",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.1"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States ISM Manufacturing Prices Paid",
-      "yahoo_title": "ISM Mfg Prices Paid",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": 73.2,
-          "forecast_yahoo": null,
-          "actual_primary": 70.2,
-          "actual_yahoo": 70.2,
-          "previous_primary": 75.2,
-          "previous_yahoo": 75.2,
-          "actual_yahoo_raw": "70.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "75.2"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States ISM Manufacturing Employment",
-      "yahoo_title": "ISM Manuf Employment Idx",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": 53.9,
-          "forecast_yahoo": null,
-          "actual_primary": 54.2,
-          "actual_yahoo": 54.2,
-          "previous_primary": 52.4,
-          "previous_yahoo": 52.4,
-          "actual_yahoo_raw": "54.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "52.4"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Construction Spending m/m",
-      "yahoo_title": "Construction Spending MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-01",
-          "forecast_primary": -1.3,
-          "forecast_yahoo": null,
-          "actual_primary": 1.7,
-          "actual_yahoo": 1.7,
-          "previous_primary": -1.9,
-          "previous_yahoo": -1.9,
-          "actual_yahoo_raw": "1.7",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-1.9"
         }
       }
     },
@@ -2206,6 +2149,120 @@
           "actual_yahoo_raw": "-0.2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "1.6"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada CPI m/m",
+      "yahoo_title": "CPI Inflation MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": 0.1,
+          "forecast_yahoo": null,
+          "actual_primary": -0.6,
+          "actual_yahoo": -0.6,
+          "previous_primary": 0.2,
+          "previous_yahoo": 0.2,
+          "actual_yahoo_raw": "-0.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.2"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada CPI y/y",
+      "yahoo_title": "CPI Inflation YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": 3.3,
+          "forecast_yahoo": null,
+          "actual_primary": 2.4,
+          "actual_yahoo": 2.4,
+          "previous_primary": 3.1,
+          "previous_yahoo": 3.1,
+          "actual_yahoo_raw": "2.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.1"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada Core CPI m/m",
+      "yahoo_title": "CPI BoC Core MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": 0.2,
+          "forecast_yahoo": null,
+          "actual_primary": -0.3,
+          "actual_yahoo": -0.3,
+          "previous_primary": 0.4,
+          "previous_yahoo": 0.4,
+          "actual_yahoo_raw": "-0.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.4"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada Core CPI y/y",
+      "yahoo_title": "CPI BoC Core YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": 1.9,
+          "forecast_yahoo": null,
+          "actual_primary": 1.8,
+          "actual_yahoo": 1.8,
+          "previous_primary": 2.0,
+          "previous_yahoo": 2.0,
+          "actual_yahoo_raw": "1.8",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada Manufacturing Sales m/m",
+      "yahoo_title": "Manufacturing Sales MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": 0.4,
+          "forecast_yahoo": null,
+          "actual_primary": 2.0,
+          "actual_yahoo": 2.0,
+          "previous_primary": 0.0,
+          "previous_yahoo": 0.0,
+          "actual_yahoo_raw": "2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0"
+        }
+      }
+    },
+    {
+      "currency": "CAD",
+      "primary_title": "Canada Median CPI y/y",
+      "yahoo_title": "CPI BoC Core YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-14",
+          "forecast_primary": 2.1,
+          "forecast_yahoo": null,
+          "actual_primary": 2.0,
+          "actual_yahoo": 1.8,
+          "previous_primary": 2.0,
+          "previous_yahoo": 2.0,
+          "actual_yahoo_raw": "1.8",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2"
         }
       }
     },
