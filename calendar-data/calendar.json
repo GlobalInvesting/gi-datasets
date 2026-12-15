@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-15T07:06:42Z",
-  "generatedAt": "2026-12-15T07:06:42Z",
+  "lastUpdate": "2026-12-15T07:22:44Z",
+  "generatedAt": "2026-12-15T07:22:44Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -3834,9 +3834,9 @@
       "std": 0.11547
     },
     "GBP/claimant count change": {
-      "n": 2,
-      "mean": 11.15,
-      "std": 4.737615
+      "n": 3,
+      "mean": 4.5,
+      "std": 11.995416
     },
     "GBP/average earnings incl. bonus": {
       "n": 3,
@@ -3849,14 +3849,14 @@
       "std": 91.882171
     },
     "GBP/average earnings excl. bonus": {
-      "n": 2,
-      "mean": 0.1,
-      "std": 0.282843
+      "n": 3,
+      "mean": 0.066667,
+      "std": 0.208167
     },
     "GBP/hmrc payrolls change": {
-      "n": 2,
-      "mean": -10.5,
-      "std": 54.447222
+      "n": 3,
+      "mean": -3.333333,
+      "std": 40.451617
     },
     "JPY/adjusted trade balance": {
       "n": 2,
@@ -105544,9 +105544,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom HMRC Payrolls Change",
       "impact": "low",
-      "actual": null,
-      "forecast": "-10.0K",
-      "previous": "-34.0K"
+      "actual": "1K",
+      "forecast": "-10K",
+      "previous": "1K"
     },
     {
       "date": "15 Dec",
@@ -105557,9 +105557,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Claimant Count Change",
       "impact": "low",
-      "actual": null,
+      "actual": "16.5K",
       "forecast": "25.3K",
-      "previous": "33.2K"
+      "previous": "-0.3K"
     },
     {
       "date": "15 Dec",
@@ -105570,9 +105570,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Average Earnings excl. Bonus (3Mo/Yr)",
       "impact": "low",
-      "actual": null,
+      "actual": "3.4%",
       "forecast": "3.4%",
-      "previous": "3.5%"
+      "previous": "3.6%"
     },
     {
       "date": "15 Dec",
