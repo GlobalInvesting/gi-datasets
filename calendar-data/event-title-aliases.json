@@ -1,29 +1,10 @@
 {
-  "generatedAt": "2026-12-15T15:35:56Z",
+  "generatedAt": "2026-12-16T02:31:35Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 127,
+  "aliasCount": 131,
   "aliases": [
-    {
-      "currency": "AUD",
-      "primary_title": "Australia Construction Work Done q/q",
-      "yahoo_title": "Construction Work Done",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-25",
-          "forecast_primary": 0.4,
-          "forecast_yahoo": null,
-          "actual_primary": 0.9,
-          "actual_yahoo": 0.9,
-          "previous_primary": -2.1,
-          "previous_yahoo": -2.1,
-          "actual_yahoo_raw": "0.9",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-2.1"
-        }
-      }
-    },
     {
       "currency": "USD",
       "primary_title": "United States GDP q/q",
@@ -2339,6 +2320,101 @@
           "actual_yahoo_raw": "15.9",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "7.8"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Imports y/y",
+      "yahoo_title": "Imports YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 22.5,
+          "forecast_yahoo": null,
+          "actual_primary": 27.5,
+          "actual_yahoo": 27.5,
+          "previous_primary": 21.6,
+          "previous_yahoo": 21.6,
+          "actual_yahoo_raw": "27.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "21.6"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Exports y/y",
+      "yahoo_title": "Exports YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 15.1,
+          "forecast_yahoo": null,
+          "actual_primary": 11.5,
+          "actual_yahoo": 11.5,
+          "previous_primary": 20.5,
+          "previous_yahoo": 20.5,
+          "actual_yahoo_raw": "11.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "20.5"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Core Machinery Orders m/m",
+      "yahoo_title": "Machinery Orders MM *",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 4.8,
+          "forecast_yahoo": null,
+          "actual_primary": 0.5,
+          "actual_yahoo": 0.5,
+          "previous_primary": -0.3,
+          "previous_yahoo": -0.3,
+          "actual_yahoo_raw": "0.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-0.3"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Core Machinery Orders y/y",
+      "yahoo_title": "Machinery Orders YY *",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": 9.2,
+          "forecast_yahoo": null,
+          "actual_primary": 6.6,
+          "actual_yahoo": 6.6,
+          "previous_primary": 13.4,
+          "previous_yahoo": 13.4,
+          "actual_yahoo_raw": "6.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "13.4"
+        }
+      }
+    },
+    {
+      "currency": "NZD",
+      "primary_title": "RBNZ Non-Resident Debt Holdings",
+      "yahoo_title": "RBNZ Offshore Holdings*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-16",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 56.3,
+          "actual_yahoo": 56.3,
+          "previous_primary": null,
+          "previous_yahoo": 55.3,
+          "actual_yahoo_raw": "56.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "55.3"
         }
       }
     },
