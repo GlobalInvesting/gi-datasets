@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T19:59:49Z",
+  "generatedAt": "2026-12-16T22:15:19Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 142,
+  "aliasCount": 144,
   "aliases": [
     {
       "currency": "USD",
@@ -2624,6 +2624,44 @@
           "actual_yahoo_raw": "24",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "25"
+        }
+      }
+    },
+    {
+      "currency": "NZD",
+      "primary_title": "New Zealand GDP q/q",
+      "yahoo_title": "GDP Prod Based QQ, SA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-16",
+          "forecast_primary": 0.2,
+          "forecast_yahoo": null,
+          "actual_primary": 0.3,
+          "actual_yahoo": 0.3,
+          "previous_primary": 0.2,
+          "previous_yahoo": 0.2,
+          "actual_yahoo_raw": "0.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.2"
+        }
+      }
+    },
+    {
+      "currency": "NZD",
+      "primary_title": "New Zealand GDP Expenditures q/q",
+      "yahoo_title": "GDP Exp Based QQ, SA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-16",
+          "forecast_primary": 0.0,
+          "forecast_yahoo": null,
+          "actual_primary": 0.6,
+          "actual_yahoo": 0.6,
+          "previous_primary": 0.4,
+          "previous_yahoo": 0.4,
+          "actual_yahoo_raw": "0.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.4"
         }
       }
     },
