@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-16T07:11:00Z",
-  "generatedAt": "2026-12-16T07:11:00Z",
+  "lastUpdate": "2026-12-16T07:40:48Z",
+  "generatedAt": "2026-12-16T07:40:48Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -3744,24 +3744,24 @@
       "std": 5.369358
     },
     "GBP/ppi input mom": {
-      "n": 3,
-      "mean": 1.266667,
-      "std": 1.106044
+      "n": 4,
+      "mean": 0.95,
+      "std": 1.103026
     },
     "GBP/ppi input yoy": {
-      "n": 3,
-      "mean": 2.866667,
-      "std": 2.466441
+      "n": 4,
+      "mean": 2.2,
+      "std": 2.415229
     },
     "GBP/ppi output mom": {
-      "n": 3,
-      "mean": 0.266667,
-      "std": 0.503322
+      "n": 4,
+      "mean": 0.25,
+      "std": 0.412311
     },
     "GBP/ppi output yoy": {
-      "n": 3,
-      "mean": 0.466667,
-      "std": 0.503322
+      "n": 4,
+      "mean": 0.375,
+      "std": 0.45
     },
     "GBP/inflation rate yoy": {
       "n": 3,
@@ -3779,27 +3779,27 @@
       "std": 0.152753
     },
     "GBP/core inflation rate mom": {
-      "n": 2,
-      "mean": 0.05,
-      "std": 0.070711
+      "n": 3,
+      "mean": 0.0,
+      "std": 0.1
     },
     "GBP/ppi core output mom": {
-      "n": 2,
-      "mean": 0.0,
-      "std": 0.141421
+      "n": 3,
+      "mean": 0.066667,
+      "std": 0.152753
     },
     "GBP/ppi core output yoy": {
-      "n": 2,
-      "mean": 0.0,
-      "std": 0.141421
+      "n": 3,
+      "mean": 0.066667,
+      "std": 0.152753
     },
     "GBP/retail price index mom": {
-      "n": 2,
-      "mean": 0.1,
-      "std": 0.141421
+      "n": 3,
+      "mean": 0.066667,
+      "std": 0.11547
     },
     "GBP/retail price index yoy": {
-      "n": 2,
+      "n": 3,
       "mean": 0.1,
       "std": 0.0
     },
@@ -3987,6 +3987,11 @@
       "n": 2,
       "mean": -8.5335,
       "std": 9.637158
+    },
+    "GBP/services inflation yoy": {
+      "n": 2,
+      "mean": -0.1,
+      "std": 0.0
     }
   },
   "events": [
@@ -105998,7 +106003,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom PPI Output YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "5.0%",
       "forecast": "4.9%",
       "previous": "5.1%"
     },
@@ -106011,7 +106016,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Retail Price Index MoM",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.2%",
       "forecast": "-0.2%",
       "previous": "0.6%"
     },
@@ -106050,7 +106055,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Core Inflation Rate MoM",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.2%",
       "forecast": "-0.1%",
       "previous": "0.3%"
     },
@@ -106076,7 +106081,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom PPI Output MoM",
       "impact": "low",
-      "actual": null,
+      "actual": "0.1%",
       "forecast": "-0.1%",
       "previous": "0.4%"
     },
@@ -106089,9 +106094,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom PPI Core Output MoM",
       "impact": "low",
-      "actual": null,
+      "actual": "0.3%",
       "forecast": "0.1%",
-      "previous": "0.1%"
+      "previous": "0.0%"
     },
     {
       "date": "16 Dec",
@@ -106102,7 +106107,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom PPI Core Output YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "3.1%",
       "forecast": "2.9%",
       "previous": "2.9%"
     },
@@ -106115,9 +106120,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom PPI Input MoM",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.5%",
       "forecast": "-0.5%",
-      "previous": "2.2%"
+      "previous": "2.4%"
     },
     {
       "date": "16 Dec",
@@ -106128,9 +106133,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom PPI Input YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "10%",
       "forecast": "9.8%",
-      "previous": "10.8%"
+      "previous": "11%"
     },
     {
       "date": "16 Dec",
@@ -106141,7 +106146,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Retail Price Index YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "4.5%",
       "forecast": "4.4%",
       "previous": "4.2%"
     },
@@ -106154,7 +106159,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Services Inflation YoY",
       "impact": "low",
-      "actual": null,
+      "actual": "3.7%",
       "forecast": "3.8%",
       "previous": "3.7%"
     },
