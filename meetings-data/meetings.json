@@ -156,8 +156,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-16",
       "cutProb": 0,
-      "hikeProb": 81,
-      "fwdRate": 4.1888
+      "hikeProb": 85,
+      "fwdRate": 4.1987
     },
     "JPY": {
       "nextMeeting": "18 Dec",
@@ -204,8 +204,8 @@
       "biasMethod": "ois",
       "biasUpdated": "2026-12-16",
       "cutProb": 0,
-      "hikeProb": 80,
-      "fwdRate": 1.45
+      "hikeProb": 82,
+      "fwdRate": 1.455
     },
     "AUD": {
       "nextMeeting": "9 Feb",
@@ -454,8 +454,8 @@
       "fwdRate": 4.5
     },
     "SEK": {
-      "nextMeeting": "16 Dec",
-      "nextMeetingISO": "2026-12-16",
+      "nextMeeting": "3 Feb",
+      "nextMeetingISO": "2027-02-03",
       "allMeetings": [
         "2026-01-29",
         "2026-03-19",
@@ -493,13 +493,13 @@
         "16 Dec"
       ],
       "source": "riksbank.se",
-      "bias": "cut",
+      "bias": "hold",
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
       "biasUpdated": "2026-12-16",
-      "cutProb": 100,
+      "cutProb": 0,
       "hikeProb": 0,
-      "fwdRate": 1.5
+      "fwdRate": 2.0
     }
   }
 }
