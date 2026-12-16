@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-16T12:21:23Z",
   "source": "retail-positioning-primary",
-  "apiBlocked": false,
+  "apiBlocked": true,
   "pairs": [
     {
       "sym": "EUR/USD",
@@ -494,5 +494,7 @@
     "averageDeposit": "86,602.24",
     "averageAccountProfit": "113,771.66",
     "averageAccountLoss": "-60,041.98"
-  }
+  },
+  "blockReason": "Network error on login: HTTP Error 404: Not Found",
+  "lastAttempt": "2026-12-16T13:20:53Z"
 }
