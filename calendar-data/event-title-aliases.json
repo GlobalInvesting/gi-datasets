@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T01:53:09Z",
+  "generatedAt": "2026-12-17T13:37:55Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 137,
+  "aliasCount": 139,
   "aliases": [
     {
       "currency": "NOK",
@@ -40,25 +40,6 @@
           "actual_yahoo_raw": "0.1",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.3"
-        }
-      }
-    },
-    {
-      "currency": "EUR",
-      "primary_title": "Finland Business Confidence",
-      "yahoo_title": "Business Climate*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-27",
-          "forecast_primary": 1.0,
-          "forecast_yahoo": null,
-          "actual_primary": 0.0,
-          "actual_yahoo": -0.01,
-          "previous_primary": 2.0,
-          "previous_yahoo": 0.09,
-          "actual_yahoo_raw": "-0.01",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.09"
         }
       }
     },
@@ -2134,6 +2115,25 @@
       }
     },
     {
+      "currency": "NZD",
+      "primary_title": "New Zealand Current Account - GDP Ratio",
+      "yahoo_title": "Current Account/GDP",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-15",
+          "forecast_primary": -3.2,
+          "forecast_yahoo": null,
+          "actual_primary": -3.7,
+          "actual_yahoo": -3.7,
+          "previous_primary": -3.2,
+          "previous_yahoo": -3.2,
+          "actual_yahoo_raw": "-3.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-3.2"
+        }
+      }
+    },
+    {
       "currency": "JPY",
       "primary_title": "Japan Imports y/y",
       "yahoo_title": "Imports YY",
@@ -2529,6 +2529,44 @@
           "actual_yahoo_raw": "4.8",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "4.9"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "BoE Interest Rate Decision",
+      "yahoo_title": "BOE Bank Rate",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-17",
+          "forecast_primary": 4.25,
+          "forecast_yahoo": null,
+          "actual_primary": 4.0,
+          "actual_yahoo": 4.0,
+          "previous_primary": 4.0,
+          "previous_yahoo": 4.0,
+          "actual_yahoo_raw": "4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "4"
+        }
+      }
+    },
+    {
+      "currency": "EUR",
+      "primary_title": "ECB Interest Rate Decision",
+      "yahoo_title": "ECB Refinancing Rate *",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-17",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 2.9,
+          "actual_yahoo": 2.9,
+          "previous_primary": 2.65,
+          "previous_yahoo": 2.65,
+          "actual_yahoo_raw": "2.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.65"
         }
       }
     },
