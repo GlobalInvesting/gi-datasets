@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-16",
+  "lastUpdate": "2026-12-17",
   "meetings": {
     "USD": {
       "nextMeeting": "27 Jan",
@@ -42,10 +42,10 @@
       "bias": "hike",
       "biasSource": "Fed Funds futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
-      "hikeProb": 100,
-      "fwdRate": 4.39
+      "hikeProb": 99,
+      "fwdRate": 4.3875
     },
     "EUR": {
       "nextMeeting": "17 Dec",
@@ -106,14 +106,14 @@
       "bias": "hike",
       "biasSource": "ESTR futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
-      "hikeProb": 82,
-      "fwdRate": 2.705
+      "hikeProb": 78,
+      "fwdRate": 2.695
     },
     "GBP": {
-      "nextMeeting": "17 Dec",
-      "nextMeetingISO": "2026-12-17",
+      "nextMeeting": "4 Feb",
+      "nextMeetingISO": "2027-02-04",
       "allMeetings": [
         "2026-02-05",
         "2026-03-19",
@@ -154,10 +154,10 @@
       "bias": "hike",
       "biasSource": "SONIA futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
-      "hikeProb": 85,
-      "fwdRate": 4.1987
+      "hikeProb": 100,
+      "fwdRate": 4.2352
     },
     "JPY": {
       "nextMeeting": "18 Dec",
@@ -202,7 +202,7 @@
       "bias": "hike",
       "biasSource": "OIS TONA curve + BoJ daily spot rate",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
       "hikeProb": 82,
       "fwdRate": 1.455
@@ -266,7 +266,7 @@
       "bias": "hold",
       "biasSource": "30-day Interbank Cash Rate futures",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 4.85
@@ -314,7 +314,7 @@
       "bias": "hold",
       "biasSource": "CORRA 1-Month futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 2.75
@@ -354,7 +354,7 @@
       "bias": "hold",
       "biasSource": "OIS SARON curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 0.0
@@ -400,7 +400,7 @@
       "bias": "hold",
       "biasSource": "OIS NZIONA curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 3.0
@@ -448,7 +448,7 @@
       "bias": "hold",
       "biasSource": "OIS NOWA curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 4.5
@@ -496,7 +496,7 @@
       "bias": "hold",
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-16",
+      "biasUpdated": "2026-12-17",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 2.0
