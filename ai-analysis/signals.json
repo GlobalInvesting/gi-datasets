@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-17T13:06:42Z",
+  "generated_at": "2026-12-17T17:58:50Z",
   "signals": [
     {
-      "time": "12:58",
+      "time": "17:56",
       "priority": "critical",
-      "title": "GBP/JPY — G10 Bilateral Theme + BoE Dovish Shift",
-      "text": "The G10 Currency Strength Scorecard establishes a 1.772% leader-to-laggard divergence this week, with JPY outperforming (+0.739%, n=7 pairs) while GBP sinks to the bottom (-1.032%, n=4 pairs). The move accelerated sharply following the Bank of England rate decision, where policymakers held the Bank Rate at 4.0% against consensus expectations for a 25bp hike to 4.25%. Dovish commentary underscored the decision, with BoE officials noting limited second-round energy effects and arguing there is no current case for further tightening. Cross carry still nominally favors Sterling via a +276bp SONIA-TONA spread, but the dovish policy pivot combined with an ESI reading of -7.0 triggers systematic liquidation of long GBP exposures. Spot trades at 205.62, breaking toward technical support as the bilateral gap widens. Trade bias: Bearish GBP/JPY; dovish BoE surprise overrides nominal carry support. Catalyst: BoJ Interest Rate Decision at ~02:30 UTC. Risk: BoJ leaves policy unadjusted without hawkish guidance, stalling the JPY leg of the move.",
+      "title": "GBP/USD — G10 Bilateral Theme + BoE Pause",
+      "text": "GBP/USD trades at 1.2773, maintaining a clear downtrend entirely below its falling SMA20/50/200 cluster at 1.3001, 1.3190, and 1.3359. The G10 scorecard triggers a critical bilateral signal, with USD leading at +0.502% across 9 pairs while GBP lags at −0.862% across 4 pairs, creating an extreme 1.364% spread. The Bank of England held Bank Rate unchanged at 4.00% in a narrow 5-4 vote against expectations of a 25bp hike, contrasting with the Federal Reserve policy rate of 4.25% where SOFR yields 4.20% versus SONIA at 3.99%, securing a 21bp carry advantage for the greenback. The UK 2Y sovereign yield spread versus the US contracted 37bp over the last 20 sessions to −1bp, eroding historical sterling yield support. CFTC data shows GBP leveraged funds holding net short −938 contracts at the 4th percentile of the 52-week range (z = −2.03) following a four-week outflow of 36,524 contracts. Options pricing reflects downside exposure with 25-delta risk reversals at −0.87 confirming put skew. Trade bias: Bearish GBP/USD, driven by policy divergence and institutional momentum. Catalyst: UK Retail Sales release at 07:00 UTC on 18 Dec. Risk: Close above the 20-day moving average at 1.3001 invalidating the short-term technical breakdown.",
       "evidence": [
-        "JPY 1W avg: +0.739% (n=7)",
-        "GBP 1W avg: -1.032% (n=4)",
-        "G10 spread: 1.772%"
+        "USD 1W avg: +0.502% (n=9)",
+        "GBP 1W avg: -0.862% (n=4)",
+        "G10 spread: 1.364%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "confirmed",
-        "pair": "GBP/JPY",
+        "pair": "GBP/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction",
-          "price moved 2.5 ATR with it over five sessions"
+          "price moved 4.2 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
@@ -30,14 +30,42 @@
       }
     },
     {
-      "time": "12:50",
+      "time": "17:52",
+      "priority": "critical",
+      "title": "USD/JPY — Carry Premium + Options Hedging Demand",
+      "text": "USD/JPY prints at 161.54, extending its established uptrend firmly above the rising SMA20 at 160.42 and SMA50 at 159.16. Spot holds well above the critical 160.00 intervention watch level, where historical official responses have emerged, yet the 297bp carry premium from SOFR at 4.20% versus TONA at 1.23% sustains institutional capital allocation into dollar longs. Cross-asset dynamics show a breakdown in conventional dynamics as the USD/JPY versus VIX 252-day correlation shifts to −0.275 (z = −2.00σ from the +0.245 norm), demonstrating that elevated equity volatility (VIX at 20.6) fails to stimulate typical JPY repatriation. Meanwhile, Saxo 1-month options reveal an elevated volatility risk premium of +2.2 percentage points (IV at 6.8% versus HV30 at 4.5%) combined with a 25-delta risk reversal of −1.47, indicating heavy topside dollar hedging demand. Positioning data from CFTC shows speculative JPY short covering with net positioning at −6,109 (96th percentile, z = +1.63) after a +29,426 WoW addition, reflecting short exhaustion ahead of central bank communication. Trade bias: Bullish USD/JPY, anchored by policy divergence and elevated carry return. Catalyst: BoJ Interest Rate Decision and Monetary Policy Statement on 18 Dec. Risk: MoF currency intervention or a hawkish rate increase above the current 1.25% policy rate.",
+      "evidence": [
+        "SOFR 4.20% vs TONA 1.23% — 297bp",
+        "USD/JPY IV: 6.8% vs HV30: 4.5% (VRP: +2.2%)",
+        "USD/JPY 25d RR: -1.47"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "confirmed",
+        "pair": "USD/JPY",
+        "direction": 1,
+        "supports": [
+          "technical regime points with the stated direction",
+          "price moved 1.2 ATR with it over five sessions"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-12-16"
+        }
+      }
+    },
+    {
+      "time": "17:48",
       "priority": "warning",
       "title": "AUD/USD — Positioning Exhaustion + Retail Divergence",
-      "text": "AUD/USD trades at 0.6432, remaining pinned beneath its falling SMA20 (0.6583) and SMA50 (0.6797) moving average cluster within an established downtrend. CFTC data shows leveraged funds holding AUD net short at -1,988 contracts, sitting at the 2nd percentile of its 52-week historical distribution (z -2.93) after shedding 43,183 contracts over the trailing 4 weeks. In contrast, retail sentiment on Retail sentiment data registers an extreme 88% net long bias, setting up a pronounced institutional-versus-retail divergence. While an AONIA-SOFR spread of +65bp provides carry support for AUD, ongoing macroeconomic misses reflected in an AUD ESI of -8.3 continue to suppress spot performance. The extended positioning percentile leaves the pair vulnerable to sharp short-covering rallies if US data softens, but the prevailing technical trend remains firmly lower. Trade bias: Bearish AUD/USD; retail long crowding faces ongoing trend continuation lower. Catalyst: US Initial Jobless Claims and Housing Starts at 13:30 UTC. Risk: A close back above the 20-day moving average at 0.6583 invalidates the immediate bearish setup.",
+      "text": "AUD/USD trades at 0.6441, positioned 3.86 ATR below its 20-day moving average within an entrenched downtrend capped by the SMA20 at 0.6583 and SMA50 at 0.6797. Despite a 65bp cash carry advantage favoring the Australian dollar (AONIA at 4.85% versus SOFR at 4.20%), speculative positioning exhibits severe institutional liquidations. CFTC leveraged funds stand net short −1,988 contracts, sitting at the 2nd percentile of its 52-week distribution (z = −2.93) following cumulative four-week net reductions of 43,183 contracts. A sharp divergence emerges from retail sentiment, where Retail sentiment data reports 87% of retail traders holding long positions against the institutional trend, generating heightened capitulation vulnerability. The options market reinforces defensive positioning with 1-month 25-delta risk reversals printing at −1.35. Trade bias: Bearish AUD/USD, following institutional trend persistence over retail dip-buying. Catalyst: US Michigan Consumer Sentiment on 18 Dec. Risk: Retail capitulation rally driving price back above the 20-day moving average at 0.6583.",
       "evidence": [
-        "AUD COT LF net: -1,988 (pctl 2, z -2.93)",
-        "AUD/USD Retail: 88% Long",
-        "AONIA vs SOFR: +65bp carry"
+        "AUD COT LF pctl: 2% (z: -2.93)",
+        "Retail positioning: 87% Long",
+        "AONIA 4.85% vs SOFR 4.20% — 65bp AUD carry premium"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -58,14 +86,14 @@
       }
     },
     {
-      "time": "12:44",
+      "time": "17:44",
       "priority": "warning",
-      "title": "EUR/USD — Bear Steepener + Policy Divergence",
-      "text": "EUR/USD trades at 1.0716, trading below its SMA20 (1.0866) and SMA50 (1.1044) cluster with price extended 3.13 ATR below the 20-day moving average. The US Treasury curve is establishing a bear-steepening regime, with the 2s10s spread widening to +22.5bp alongside a nominal 5Y yield of 4.66%. Sovereign rate structures heavily favor the dollar, evidenced by a +176bp SOFR-€STR overnight carry advantage and a -170bp 2Y yield differential between German Bunds and US Treasuries. Leveraged funds have aggressively expanded EUR short positioning, cutting net exposure by -26,301 contracts WoW to -117,791 contracts, placing positioning at the 2nd percentile of its 52-week range (z -1.80). Downward momentum is further supported by an options skew of -0.63 in 25-delta risk reversals, pointing to steady downside protection buying. Trade bias: Bearish EUR/USD; expanding sovereign yield advantage sustains downward trend. Catalyst: ECB Interest Rate Decision at 13:15 UTC followed by the press conference. Risk: ECB delivers an unexpected hawkish surprise or upward revision to inflation projections.",
+      "title": "EUR/USD — ECB Hike Repricing vs Technical Resistance",
+      "text": "EUR/USD trades at 1.0718 following the European Central Bank raising the deposit facility rate by 25bp to 2.75% while adjusting terminal inflation projections higher. The nominal policy rate spread narrows to 150bp in favor of the US (Fed at 4.25% versus ECB at 2.75%), while overnight index swaps establish a 176bp spread favoring the greenback (€STR at 2.44% versus SOFR at 4.20%). On an inflation-adjusted basis, the real policy differential maintains dollar dominance at +2.22% for the US versus +0.64% for the Eurozone. Price remains technically constrained well below its declining moving-average cluster, with the SMA20 at 1.0866 and SMA50 at 1.1044 marking intermediate resistance. CFTC figures highlight stretched institutional bears, with leveraged funds net short −117,791 contracts at the 2nd percentile of the 52-week range (z = −1.80) after a weekly reduction of 26,301 contracts. Trade bias: Bearish EUR/USD, reflecting persistent policy yield disadvantage despite the ECB move. Catalyst: Germany GfK Consumer Climate at 07:00 UTC on 18 Dec. Risk: Rebound and daily close clearing the 20-day moving average at 1.0866.",
       "evidence": [
-        "EUR COT LF net: -117,791 (pctl 2, z -1.80)",
-        "SOFR vs €STR: +176bp carry",
-        "EUR/USD 25d RR: -0.63"
+        "Fed 4.25% vs ECB 2.75% — 150bp",
+        "EUR COT LF net: -117,791 (pctl: 2%, z: -1.80)",
+        "EUR/USD: 1.0718 vs SMA20: 1.0866"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
