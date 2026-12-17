@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T22:08:34Z",
+  "generated_at": "2026-12-17T00:06:56Z",
   "signals": [
     {
-      "time": "22:00",
+      "time": "23:58",
       "priority": "critical",
-      "title": "USD/NOK — G10 Bilateral Theme + Oil Geopolitical Bid",
-      "text": "The G10 Currency Strength Scorecard establishes USD as the session leader up +1.069% across 9 pairs while NOK lags down −1.603% across 2 pairs, generating an extreme bilateral spread of 2.672%. USD/NOK trades at 10.149, holding above its SMA20/50/200 moving-average cluster (9.88/9.61/9.518) in an established uptrend extended 2.99 ATR above its 20-day mean. A 160bp policy differential favoring USD (Fed 4.25% vs Norges Bank 4.50% carries a nominal −25bp spread, though broader dollar liquidity demand overrides) combines with headline geopolitical friction following Treasury commentary on Middle East action to reinforce the greenback's leadership despite WTI crude gaining 3.52% to $78.8. Retail positioning sits at 100% long, showing retail participants chasing the breakout at historically vulnerable extremes while the BEER model notes the pair rich at z = +2.38σ. The bilateral spread and directional strength sustain dollar momentum, but the extended stretch warns of sharp positioning shakeouts on any central bank guidance shift. Trade bias: Bullish USD/NOK, momentum-led bilateral trend with extreme retail long stretch. Catalyst: Norges Bank Interest Rate Decision 17 Dec. Risk: Norges Bank delivers a hawkish policy stance that arrests NOK underperformance and pulls USD/NOK back toward the 9.88 SMA20.",
+      "title": "USD/NOK — G10 Bilateral Theme + Carry",
+      "text": "The G10 scorecard flags USD as the weekly leader with an average gain of +1.041% across 9 pairs, while NOK is the primary laggard at -1.560% across 2 pairs, generating a wide 2.601% spread. USD/NOK trades at 10.149, comfortably above its SMA20 at 9.880, SMA50 at 9.610, and SMA200 at 9.519 in an established uptrend. While Norges Bank maintains a 4.50% policy rate against the Fed 4.25% (a 25bp nominal rate advantage for NOK), broad dollar demand driven by US 10Y yields holding near 4.90% dominates cross-asset flows. Retail sentiment shows an extreme 100% long positioning on USD/NOK, highlighting crowded retail exposure that introduces technical squeeze risk on any trend pause. However, structural momentum remains firmly bid with DXY clearing 106.58. Trade bias: Bullish USD/NOK; upward trend structure intact above the 9.880 moving-average anchor. Catalyst: Norges Bank policy decision 17 Dec — hold expected. Risk: Norges Bank delivers an unexpected hawkish surprise or US yields retrace sharply below 4.70%.",
       "evidence": [
-        "USD 1W avg: +1.069% (n=9)",
-        "NOK 1W avg: -1.603% (n=2)",
-        "G10 spread: 2.672%"
+        "USD 1W avg: +1.041% (n=9)",
+        "NOK 1W avg: -1.560% (n=2)",
+        "G10 spread: 2.601%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -19,14 +19,43 @@
       }
     },
     {
-      "time": "21:56",
-      "priority": "critical",
-      "title": "USD/JPY — Carry Premium + Options Hedging Demand",
-      "text": "USD/JPY trades at 162.2, maintaining an uptrend positioned firmly above its SMA20/50/200 cluster at 160.42/159.16/159.20 after closing above its prior 10-day high. The 300bp policy differential (Fed 4.25% vs BoJ 1.25%, with OIS SOFR 4.14% vs TONA 1.23% providing a 291bp carry advantage) continues to support the dollar bid. The 160.00 threshold has historically triggered official verbal pushback, and intervention sensitivity heightens with spot holding above 162.00. Options pricing reveals immediate tension: ATM 1M IV runs at 6.9% against an HV30 of 4.5%, producing an elevated vol risk premium of +2.4 points alongside a 25d risk reversal put skew of −1.47. CFTC data shows JPY Leveraged Funds net short at −6,109 (pctl 96, z +1.63), where a WoW cover of +29,426 contracts highlights institutional de-risking into the move. Trade bias: Long USD/JPY, carry-supported while spot holds above 160.42 SMA20. Catalyst: BoJ Interest Rate Decision 18 Dec. Risk: Coordinated Ministry of Finance currency intervention forces spot below the 160.00 psychological threshold.",
+      "time": "23:55",
+      "priority": "warning",
+      "title": "NZD/USD — Macro Data Shock + ESI Weakness",
+      "text": "New Zealand Q3 GDP printed at 0.3% q/q against RBNZ expectations of 0.6%, compounded by Q2 being revised flat to 0.0%. NZD/USD trades at 0.5315, testing multi-year lows and remaining depressed well below its SMA20/50/200 cluster at 0.5420, 0.5535, and 0.5749. The New Zealand Economic Surprise Index sits at an extreme negative reading of -23.4, reflecting persistent macro disappointments that reinforce market pricing for RBNZ policy accommodation. Fed 4.25% vs RBNZ 3.00% creates a +125bp nominal carry spread favoring the dollar (OIS SOFR vs OCR differential at +120bp). While retail sentiment displays an extreme 92% net long bias attempting to catch the bottom, speculative leveraged funds remain net short -22,034 contracts, aligning institutional flow with fundamental growth deceleration. Trade bias: Bearish NZD/USD; macro underperformance and carry deficit favor ongoing weakness. Catalyst: New Zealand Trade Balance release. Risk: RBNZ pushes back against easing expectations at the next policy assessment.",
+      "evidence": [
+        "NZ GDP: 0.3% q/q (RBNZ est: 0.6%)",
+        "NZD ESI: -23.4",
+        "Fed 4.25% vs RBNZ 3.0% — +125bp"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "confirmed",
+        "pair": "NZD/USD",
+        "direction": -1,
+        "supports": [
+          "technical regime points with the stated direction",
+          "fundamental votes point with it",
+          "price moved 2.5 ATR with it over five sessions"
+        ],
+        "conflicts": [],
+        "read": {
+          "bias": "Bearish",
+          "conviction": "low",
+          "technical_alignment": "aligned",
+          "asof": "2026-12-16"
+        }
+      }
+    },
+    {
+      "time": "23:52",
+      "priority": "warning",
+      "title": "USD/JPY — Carry Premium + Options Hedging Skew",
+      "text": "USD/JPY trades at 162.16, holding well above its SMA20 at 160.42 and the 160.00 psychological threshold that historically prompted official intervention rhetoric. The rate backdrop remains dominated by Fed 4.25% vs BoJ 1.25%, delivering a +300bp policy spread and a +297bp OIS SOFR-TONA carry advantage that sustains structural carry demand. Saxo 1M implied volatility stands at 6.9% against a realized HV30 of 4.5%, generating a notable +2.4% Vol Risk Premium alongside a 25-delta Risk Reversal of -1.47 put skew. This combination indicates that while spot advances on yield support, institutional participants are actively paying up for downside put protection to guard against sudden Ministry of Finance action. CFTC data shows leveraged funds net short JPY at just -6,109 contracts (96th percentile of its 52-week range after a WoW build of +29,426 contracts), signaling speculative short-covering ahead of the BoJ rate decision. Trade bias: Bullish USD/JPY; structural carry demand remains intact while spot holds above 160.42. Catalyst: BoJ Interest Rate Decision 18 Dec — hike bias priced. Risk: BoJ delivers a surprise 25bp rate increase accompanied by direct currency intervention.",
       "evidence": [
         "Fed 4.25% vs BoJ 1.25% — 300bp",
-        "USD/JPY IV 6.9% vs HV30 4.5% — VRP +2.4%",
-        "USD/JPY: 162.2"
+        "USD/JPY VRP: +2.4% (IV 6.9% vs HV30 4.5%)",
+        "USD/JPY 25d RR: -1.47"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -47,42 +76,14 @@
       }
     },
     {
-      "time": "21:52",
-      "priority": "warning",
-      "title": "AUD/USD — COT Positioning Extreme + Retail Divergence",
-      "text": "AUD/USD prints at 0.6389, continuing a decisive downtrend positioned below its SMA20/50/200 cluster (0.6583/0.6797/0.7002) and extended 3.86 ATR below its 20-day moving average. Institutional positioning in AUD shows Leveraged Funds net short at −1,988 contracts, sitting at the 2nd percentile of its 52-week distribution with a 4-week liquidation of −43,183 contracts (z = −2.93). Conversely, retail sentiment on Retail sentiment data shows an extreme 89% long bias, creating a structural positioning divergence where retail traders attempt to catch falling knives against institutional liquidation. RBA at 4.85% vs Fed 4.25% gives AUD a 60bp nominal carry edge (OIS AONIA 4.85% vs SOFR 4.14% yields −71bp in AUD favor), yet AUD ESI sits at −9.8, underscoring domestic data misses that override the yield advantage. The options market confirms persistent downside pressure with a 25d risk reversal of −1.37. Trade bias: Bearish AUD/USD, structural institutional flow overpowering retail dip-buying. Catalyst: Australia Employment Change 17 Dec (00:30 UTC). Risk: Strong Australian labor data triggers a rapid short-covering squeeze toward 0.6583 SMA20.",
-      "evidence": [
-        "AUD COT LF pctl: 2 (z -2.93)",
-        "AUD/USD Retail: 89% long vs 11% short",
-        "AUD/USD: 0.6389"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "AUD/USD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 4.2 ATR with it over five sessions"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-16"
-        }
-      }
-    },
-    {
-      "time": "21:47",
-      "priority": "warning",
+      "time": "23:48",
+      "priority": "info",
       "title": "EUR/USD — Rate Differential + Technical Breakdown",
-      "text": "EUR/USD prints at 1.0670, trading below its SMA20/50/200 cluster (1.0866/1.1044/1.1428) following a bearish engulfing bar with an expansion of 3.13 ATR from its 20-day mean. A 160bp policy rate spread favors the dollar (Fed 4.25% vs ECB 2.65%), mirrored in OIS pricing where SOFR 4.14% vs €STR 2.44% delivers a 170bp dollar carry advantage. Institutional positioning confirms heavy selling: EUR Leveraged Funds hold net short −117,791 contracts (pctl 2, z −1.80) after reducing net exposure by −26,301 contracts WoW and −19,187 over 4 weeks. Options pricing reflects mild downside hedging via a 25d risk reversal at −0.63, while the US 5Y yield decomposition reflects 20D nominal contraction of −27bp driven by breakevens at −22bp (FRED, as of Dec 15). The policy spread and positioning cascade maintain downside momentum toward 1.0600. Trade bias: Bearish EUR/USD, policy divergence and moving-average breakdown dominant. Catalyst: ECB Interest Rate Decision 17 Dec. Risk: An unexpected 50bp rate hike or hawkish press conference by the ECB lifts spot back through 1.0866 SMA20.",
+      "text": "EUR/USD trades at 1.0675, printing a bearish engulfing bar that extends 3.12 ATR below its SMA20 at 1.0866, with overhead resistance at the SMA50 of 1.1044 and SMA200 of 1.1426. The rate environment heavily penalizes the single currency, with Fed 4.25% vs ECB 2.65% maintaining a +160bp policy spread in USD's favor, matched by €STR vs SOFR carrying a +176bp advantage. Institutional research from ING highlights fading economic momentum in the eurozone, raising expectations that any residual ECB policy tightening is concluding. CFTC positioning shows leveraged funds holding a deep net short of -117,791 contracts (2nd percentile of the 52-week range, z-score -1.80), reflecting heavily crowded institutional short exposure that leaves the pair vulnerable to brief short-covering spikes. Trade bias: Bearish EUR/USD; downward technical momentum driven by structural policy rate divergence. Catalyst: ECB Interest Rate Decision 17 Dec. Risk: ECB delivers an unexpectedly hawkish policy stance alongside upgraded growth projections.",
       "evidence": [
         "Fed 4.25% vs ECB 2.65% — 160bp",
-        "EUR COT LF net: -117,791 (pctl 2)",
-        "EUR/USD: 1.067"
+        "EUR COT LF net: -117,791 (pctl 2, z -1.80)",
+        "EUR/USD: 1.0675 vs SMA20 1.0866"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
