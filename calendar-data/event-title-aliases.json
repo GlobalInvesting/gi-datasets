@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T00:54:54Z",
+  "generatedAt": "2026-12-18T13:11:20Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 144,
+  "aliasCount": 147,
   "aliases": [
     {
       "currency": "AUD",
@@ -591,63 +591,6 @@
           "actual_yahoo_raw": "3.2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "3.3"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Coincident Index m/m",
-      "yahoo_title": "Coincident Index",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-07",
-          "forecast_primary": null,
-          "forecast_yahoo": null,
-          "actual_primary": 0.4,
-          "actual_yahoo": 0.4,
-          "previous_primary": 0.7,
-          "previous_yahoo": 0.7,
-          "actual_yahoo_raw": "0.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.7"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Lloyds House Price Index MoM",
-      "yahoo_title": "Lloyds House Prices MM*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-07",
-          "forecast_primary": 0.2,
-          "forecast_yahoo": null,
-          "actual_primary": 0.2,
-          "actual_yahoo": 0.2,
-          "previous_primary": -0.6,
-          "previous_yahoo": -0.6,
-          "actual_yahoo_raw": "0.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.6"
-        }
-      }
-    },
-    {
-      "currency": "NOK",
-      "primary_title": "Norway Manufacturing Production m/m",
-      "yahoo_title": "Manufacturing Output MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-07",
-          "forecast_primary": -0.4,
-          "forecast_yahoo": null,
-          "actual_primary": 0.3,
-          "actual_yahoo": 0.3,
-          "previous_primary": 0.0,
-          "previous_yahoo": 0.0,
-          "actual_yahoo_raw": "0.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0"
         }
       }
     },
@@ -2662,6 +2605,120 @@
           "actual_yahoo_raw": "-22",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "-22"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Retail Sales MoM",
+      "yahoo_title": "Retail Sales MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": -0.3,
+          "forecast_yahoo": null,
+          "actual_primary": 0.3,
+          "actual_yahoo": 0.3,
+          "previous_primary": 0.6,
+          "previous_yahoo": 0.7,
+          "actual_yahoo_raw": "0.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.7"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Retail Sales YoY",
+      "yahoo_title": "Retail Sales YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": 2.4,
+          "forecast_yahoo": null,
+          "actual_primary": 2.7,
+          "actual_yahoo": 2.7,
+          "previous_primary": 1.9,
+          "previous_yahoo": 2.3,
+          "actual_yahoo_raw": "2.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.3"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Retail Sales ex Fuel YoY",
+      "yahoo_title": "Retail Sales Ex-Fuel YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": 2.6,
+          "forecast_yahoo": null,
+          "actual_primary": 2.9,
+          "actual_yahoo": 2.9,
+          "previous_primary": 2.1,
+          "previous_yahoo": 2.5,
+          "actual_yahoo_raw": "2.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.5"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom Retail Sales ex Fuel MoM",
+      "yahoo_title": "Retail Sales Ex-Fuel MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": -0.5,
+          "forecast_yahoo": null,
+          "actual_primary": 0.1,
+          "actual_yahoo": 0.1,
+          "previous_primary": 0.9,
+          "previous_yahoo": 0.9,
+          "actual_yahoo_raw": "0.1",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "0.9"
+        }
+      }
+    },
+    {
+      "currency": "NOK",
+      "primary_title": "Norway NAV Unemployment Rate n.s.a.",
+      "yahoo_title": "Reg'd Unemployment NSA*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": 2.1,
+          "forecast_yahoo": null,
+          "actual_primary": 2.0,
+          "actual_yahoo": 2.0,
+          "previous_primary": 2.0,
+          "previous_yahoo": 2.0,
+          "actual_yahoo_raw": "2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom CBI Industrial Trends Orders",
+      "yahoo_title": "CBI Trends - Orders",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": -13.0,
+          "forecast_yahoo": null,
+          "actual_primary": -15.0,
+          "actual_yahoo": -15.0,
+          "previous_primary": -12.0,
+          "previous_yahoo": -12.0,
+          "actual_yahoo_raw": "-15",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-12"
         }
       }
     },
