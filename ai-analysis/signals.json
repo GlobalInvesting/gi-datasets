@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-18T05:41:21Z",
+  "generated_at": "2026-12-18T08:02:28Z",
   "signals": [
     {
-      "time": "05:35",
+      "time": "08:01",
       "priority": "critical",
-      "title": "GBP/JPY — G10 Bilateral Theme + BoJ Hike",
-      "text": "The G10 scorecard confirms an extreme bilateral divergence with JPY leading at +0.624% across 7 pairs and GBP lagging at −0.880% across 4 pairs, generating a wide 1.503% spread. The Bank of Japan raised its policy rate to 1.5% in a 7-2 vote, lifting the benchmark to a 31-year high while UK consumer confidence disappointed at −22. Spot trades at 205.88 after the BoE held Bank Rate at 4.0%, leaving a 250bp nominal carry buffer that faces ongoing erosion as the BoJ signals further policy tightening. This macro policy divergence drives broad cross liquidation, pushing GBP/JPY toward key moving averages. Technical momentum favors the yen as UK economic surprises run negative at an ESI of −7.1. Trade bias: Bearish GBP/JPY; widening divergence between tightening BoJ policy and stagnant UK macro fundamentals. Catalyst: BoJ Press Conference at 06:30 UTC. Risk: UK Retail Sales at 07:00 UTC prints well above the −0.3% MoM consensus, stalling downside momentum.",
+      "title": "GBP/JPY — G10 Bilateral Theme + Policy Divergence",
+      "text": "The G10 Currency Strength Scorecard registers JPY as the weekly leader at +0.485% across 7 pairs against GBP as the weekly laggard at −0.872% across 4 pairs, generating an extreme 1.357% spread. The Bank of Japan raised its policy rate by 25bp to 1.50% at the Tokyo session, narrowing the nominal rate differential against the Bank of England's 4.00% rate to 250bp. While BoE at 4.00% vs BoJ at 1.50% still maintains a +250bp carry premium favoring GBP, Governor Ueda signaled accelerating inflation heading into spring wage negotiations. Spot GBP/JPY trades at 206.145, while GBP/USD technicals show an established downtrend trading entirely below falling 20-day, 50-day, and 200-day moving averages (SMA20 at 1.2985). The bilateral performance gap confirms systemic sterling liquidation competing directly against post-hike yen repatriation. Trade bias: Bearish GBP/JPY; widening divergence favors persistent downside. Catalyst: UK CBI Industrial Trends Orders at 11:00 UTC. Risk: A sustained breakout above the intraday pivot at 207.00 invalidates the short-term distribution pattern.",
       "evidence": [
-        "JPY 1W avg: +0.624% (n=7)",
-        "GBP 1W avg: -0.880% (n=4)",
-        "G10 spread: 1.503%"
+        "JPY 1W avg: +0.485% (n=7)",
+        "GBP 1W avg: -0.872% (n=4)",
+        "G10 spread: 1.357%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -30,36 +30,20 @@
       }
     },
     {
-      "time": "05:32",
+      "time": "07:57",
       "priority": "warning",
-      "title": "USD/JPY — Intervention Risk + Vol Premium",
-      "text": "USD/JPY trades at 160.894, holding above its SMA20 at 160.51 and the SMA50/200 cluster near 159.24. Although spot breached 160.00 following the BoJ rate hike to 1.5%, the 160.00 threshold remains the focal level for Japanese Ministry of Finance verbal and physical intervention warnings. The 25-delta risk reversal sits at −1.47, revealing sustained put skew as options participants price base weakness, while 1M ATM implied volatility of 6.8% exceeds HV30 of 4.8%, generating an elevated vol risk premium of +2.0%. A Fed-BoJ cash spread of 275bp (SOFR-TONA spread of +295bp) maintains baseline support for the pair, but crowded JPY positioning (pctl 96, z +1.63) creates severe asymmetric downside risk on official intervention headlines. Trade bias: Neutral/bearish USD/JPY; elevated intervention hazard caps upside beyond 161.00. Catalyst: BoJ Press Conference at 06:30 UTC. Risk: Official remarks explicitly rule out currency intervention, allowing the +295bp SOFR-TONA carry advantage to extend spot gains.",
+      "title": "USD/JPY — Carry Support vs Elevated Volatility Skew",
+      "text": "USD/JPY trades at 161.214, holding above its rising moving average stack with SMA20 at 160.51 and SMA50 at 159.24. Fed 4.25% vs BoJ 1.5% maintains a 275bp carry premium favoring USD, sustained by a +295bp OIS SOFR-TONA spread. However, Saxo 1M options data reveals 1M ATM implied volatility at 6.8% against 30-day realized volatility of 4.5%, creating an elevated vol risk premium of +2.2 points. The 25-delta risk reversal sits at −1.47, indicating persistent demand for downside put protection. Even as spot holds above 161.00, the 160.00 benchmark remains the sensitive threshold where Ministry of Finance jawboning historically intensifies. Trade bias: Long USD/JPY, carry-supported while spot holds above the 20-day moving average. Catalyst: US Michigan Consumer Sentiment and Inflation Expectations at 15:00 UTC. Risk: A daily close below the SMA20 anchor at 160.51 confirms structural long liquidation.",
       "evidence": [
-        "USD/JPY: 160.894",
-        "VRP: +2.0% (IV 6.8% vs HV30 4.8%)",
-        "Fed 4.25% vs BoJ 1.5% — 275bp"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "not_directional",
-        "pair": "USD/JPY"
-      }
-    },
-    {
-      "time": "05:28",
-      "priority": "warning",
-      "title": "EUR/JPY — Extreme Options Put Skew",
-      "text": "EUR/JPY trades at 172.710, under heavy downward pressure following the BoJ rate increase to 1.5%. Options markets display an acute directional bias, with 1M 25-delta risk reversals printing at −1.66, marking an extreme put skew that signals intense institutional demand for downside protection against a yen snapback. While the ECB lifted its deposit rate to 2.75% to preserve a +125bp nominal policy advantage over the BoJ (+122bp €STR vs TONA), CFTC leveraged funds remain net short EUR by −117,791 contracts (2nd percentile, z −1.80), underscoring institutional vulnerability to cross-asset deleveraging. Technical support now aligns with short-term consolidation zones as negative EUR economic surprise trends (ESI −4.7) curb dip buying. Trade bias: Bearish EUR/JPY; aggressive options put demand outstrips the modest carry premium. Catalyst: Germany PPI and GfK Consumer Climate at 07:00 UTC. Risk: German economic sentiment surprises sharply higher, unwinding extreme EUR short positioning.",
-      "evidence": [
-        "EUR/JPY 25d RR: -1.66",
-        "EUR LF net: -117,791 (pctl 2, z -1.80)",
-        "ECB 2.75% vs BoJ 1.5% — 125bp"
+        "Fed 4.25% vs BoJ 1.5% — 275bp",
+        "USD/JPY VRP: +2.2% (IV 6.8% vs HV30 4.5%)",
+        "USD/JPY 25d RR: -1.47"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "unconfirmed",
-        "pair": "EUR/JPY",
-        "direction": -1,
+        "pair": "USD/JPY",
+        "direction": 1,
         "supports": [
           "technical regime points with the stated direction"
         ],
@@ -73,29 +57,45 @@
       }
     },
     {
-      "time": "05:24",
+      "time": "07:54",
       "priority": "warning",
-      "title": "AUD/USD — Positioning Exhaustion + Retail Divergence",
-      "text": "AUD/USD trades at 0.6468, well below its falling SMA20 at 0.6572, SMA50 at 0.6787, and SMA200 at 0.6997 in an entrenched technical downtrend. CFTC leveraged positioning indicates extreme bearish exhaustion, with net short contracts at −1,988 sitting in the 2nd percentile of its 52-week distribution (z −2.93) after shedding 43,183 contracts over four weeks. In sharp contrast, retail sentiment shows an extreme 85% long exposure, creating an acute positioning divergence that leaves the pair prone to a sharp squeeze against spec shorts if support holds. Macro fundamentals present friction as the RBA policy rate of 4.85% offers a 60bp carry advantage over the Fed's 4.25% (AONIA-SOFR spread of +67bp favors AUD), even while domestic economic surprise readings sit weak at an ESI of −8.3. Trade bias: Short AUD/USD; heavy retail crowding long into major moving average resistance keeps the primary trend lower. Catalyst: Fed Governor Bowman Speech at 16:00 UTC. Risk: A rebound in commodity sentiment drives a breakout above the SMA20 at 0.6572, forcing leveraged funds to cover crowded shorts.",
+      "title": "EUR/USD — Crowded Speculative Short vs Hawkish ECB",
+      "text": "EUR/USD trades at 1.0723, remaining in a broader downtrend positioned below its SMA20 at 1.0854 and SMA50 at 1.1034. CFTC Leveraged Funds positioning shows a net short of −117,791 contracts for the week ending December 8, standing at the 2nd percentile of its 52-week range with a z-score of −1.80. Recent ECB commentary from policymakers Rehn and Moulin underscores that borrowing costs remain moderate, following the bank's hike to 2.75%. Although Fed 4.25% vs ECB 2.75% maintains a +150bp carry advantage for the dollar, the extreme spec short positioning leaves downside momentum vulnerable to short-covering. The 25-delta risk reversal prints a mild −0.69 put skew, showing no institutional rush to chase lower strikes. Trade bias: Neutral/range EUR/USD; extreme short positioning limits incremental downside momentum. Catalyst: next ECB meeting (mkt: 100% hike priced). Risk: Leveraged funds expand net shorts past −130,000 contracts on renewed breakdown below 1.0700.",
       "evidence": [
-        "AUD LF net pctl: 2 (z -2.93)",
-        "Retail sentiment: 85% long",
-        "RBA 4.85% vs Fed 4.25% — -60bp AUD carry premium"
+        "EUR LF net: -117,791 (pctl 2, z -1.80)",
+        "Fed 4.25% vs ECB 2.75% — 150bp",
+        "EUR/USD: 1.0723 vs SMA20 1.0854"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "not_directional",
+        "pair": "EUR/USD"
+      }
+    },
+    {
+      "time": "07:49",
+      "priority": "warning",
+      "title": "NZD/USD — Positioning and Retail Divergence",
+      "text": "NZD/USD trades at 0.5352, pinned below its downward-sloping SMA20 at 0.5414 and SMA50 at 0.5530. CFTC positioning shows Leveraged Funds net short −22,034 contracts at the 37th percentile of its 52-week range, reflecting steady institutional selling alongside an Economic Surprise Index of −22.2. Conversely, Retail sentiment data retail sentiment shows 91% long vs 9% short, marking a severe retail positioning divergence against institutional flows. Fed 4.25% vs RBNZ 3.0% provides a +125bp carry premium supporting the dollar, while the OIS spread favors USD by +118bp. The heavy retail long exposure amid weak fundamental momentum creates high capitulation risk if spot tests recent lows. Trade bias: Bearish NZD/USD, contrarian to retail extreme long positioning. Catalyst: next RBNZ meeting (mkt: 100% hold priced). Risk: A technical recovery and daily close above the SMA20 at 0.5414 relieves immediate downside pressure.",
+      "evidence": [
+        "NZD/USD Retail: 91% Long",
+        "NZD LF net: -22,034 (pctl 37)",
+        "Fed 4.25% vs RBNZ 3.0% — 125bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "confirmed",
-        "pair": "AUD/USD",
+        "pair": "NZD/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction",
-          "price moved 1.1 ATR with it over five sessions"
+          "fundamental votes point with it"
         ],
         "conflicts": [],
         "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
+          "bias": "Bearish",
+          "conviction": "low",
+          "technical_alignment": "aligned",
           "asof": "2026-12-17"
         }
       }
