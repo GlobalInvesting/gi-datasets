@@ -1,48 +1,10 @@
 {
-  "generatedAt": "2026-12-17T19:09:44Z",
+  "generatedAt": "2026-12-18T00:54:54Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 141,
+  "aliasCount": 144,
   "aliases": [
-    {
-      "currency": "NOK",
-      "primary_title": "Norway GDP q/q",
-      "yahoo_title": "GDP Growth",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-26",
-          "forecast_primary": 0.0,
-          "forecast_yahoo": null,
-          "actual_primary": -0.3,
-          "actual_yahoo": -0.3,
-          "previous_primary": 0.7,
-          "previous_yahoo": 0.7,
-          "actual_yahoo_raw": "-0.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.7"
-        }
-      }
-    },
-    {
-      "currency": "NOK",
-      "primary_title": "Norway GDP Mainland q/q",
-      "yahoo_title": "GDP Growth Mainland",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-11-26",
-          "forecast_primary": 0.1,
-          "forecast_yahoo": null,
-          "actual_primary": 0.1,
-          "actual_yahoo": 0.1,
-          "previous_primary": 0.3,
-          "previous_yahoo": 0.3,
-          "actual_yahoo_raw": "0.1",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.3"
-        }
-      }
-    },
     {
       "currency": "AUD",
       "primary_title": "Australia Business Inventories q/q",
@@ -743,44 +705,6 @@
           "actual_yahoo_raw": "0",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.8"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Household Spending y/y",
-      "yahoo_title": "All Household Spending YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-07",
-          "forecast_primary": -3.7,
-          "forecast_yahoo": null,
-          "actual_primary": -1.4,
-          "actual_yahoo": -1.4,
-          "previous_primary": -6.8,
-          "previous_yahoo": -6.8,
-          "actual_yahoo_raw": "-1.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-6.8"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Household Spending m/m",
-      "yahoo_title": "All Household Spending MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-07",
-          "forecast_primary": 2.6,
-          "forecast_yahoo": null,
-          "actual_primary": 1.9,
-          "actual_yahoo": 1.9,
-          "previous_primary": -2.8,
-          "previous_yahoo": -2.8,
-          "actual_yahoo_raw": "1.9",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-2.8"
         }
       }
     },
@@ -2605,6 +2529,139 @@
           "actual_yahoo_raw": "62.7",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "63"
+        }
+      }
+    },
+    {
+      "currency": "NZD",
+      "primary_title": "New Zealand Food Price Index m/m",
+      "yahoo_title": "Food Price Index",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-17",
+          "forecast_primary": -0.6,
+          "forecast_yahoo": null,
+          "actual_primary": 0.5,
+          "actual_yahoo": 0.5,
+          "previous_primary": -0.4,
+          "previous_yahoo": -0.4,
+          "actual_yahoo_raw": "0.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-0.4"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan CPI y/y",
+      "yahoo_title": "CPI, Overall Nationwide",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-17",
+          "forecast_primary": 2.3,
+          "forecast_yahoo": null,
+          "actual_primary": 2.5,
+          "actual_yahoo": 2.5,
+          "previous_primary": 2.3,
+          "previous_yahoo": 2.3,
+          "actual_yahoo_raw": "2.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.3"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan CPI excl. Food and Energy y/y",
+      "yahoo_title": "CPI, Core Nationwide YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-17",
+          "forecast_primary": 2.4,
+          "forecast_yahoo": null,
+          "actual_primary": 2.2,
+          "actual_yahoo": 2.6,
+          "previous_primary": 2.2,
+          "previous_yahoo": 2.2,
+          "actual_yahoo_raw": "2.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.2"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Core CPI y/y",
+      "yahoo_title": "CPI, Core Nationwide YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-17",
+          "forecast_primary": 2.1,
+          "forecast_yahoo": null,
+          "actual_primary": 2.6,
+          "actual_yahoo": 2.6,
+          "previous_primary": 2.2,
+          "previous_yahoo": 2.2,
+          "actual_yahoo_raw": "2.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.2"
+        }
+      }
+    },
+    {
+      "currency": "NZD",
+      "primary_title": "New Zealand ANZ Business Confidence",
+      "yahoo_title": "ANZ Business Outlook*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": 57.3,
+          "forecast_yahoo": null,
+          "actual_primary": 54.3,
+          "actual_yahoo": 54.3,
+          "previous_primary": 57.0,
+          "previous_yahoo": 57.0,
+          "actual_yahoo_raw": "54.3",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "57"
+        }
+      }
+    },
+    {
+      "currency": "NZD",
+      "primary_title": "New Zealand ANZ Activity Outlook",
+      "yahoo_title": "ANZ Own Activity*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": 50.7,
+          "forecast_yahoo": null,
+          "actual_primary": 45.7,
+          "actual_yahoo": 45.7,
+          "previous_primary": 49.6,
+          "previous_yahoo": 49.6,
+          "actual_yahoo_raw": "45.7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "49.6"
+        }
+      }
+    },
+    {
+      "currency": "GBP",
+      "primary_title": "United Kingdom GfK Consumer Confidence",
+      "yahoo_title": "GfK/NIM Consumer Confidence",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": -21.0,
+          "forecast_yahoo": null,
+          "actual_primary": -22.0,
+          "actual_yahoo": -22.0,
+          "previous_primary": -22.0,
+          "previous_yahoo": -22.0,
+          "actual_yahoo_raw": "-22",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-22"
         }
       }
     },
