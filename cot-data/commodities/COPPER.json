@@ -1,21 +1,21 @@
 {
-  "netPosition": 23961,
-  "longPositions": 46789,
-  "shortPositions": 22828,
+  "netPosition": 22703,
+  "longPositions": 49534,
+  "shortPositions": 26831,
   "positionCategory": "Managed Money (speculative)",
   "secondaryCategory": "Swap Dealers",
   "tertiaryCategory": "Producer/Merchant/Processor/User (commercial hedgers)",
   "assetClass": "commodity",
   "displayName": "Copper",
-  "openInterestTotal": 309439,
+  "openInterestTotal": 323047,
   "contractMultiplier": 25000,
   "contractUnit": "POUNDS",
-  "assetManagerNet": 10876,
-  "assetManagerLong": 55778,
-  "assetManagerShort": 44902,
-  "dealerNet": -22047,
-  "dealerLong": 69700,
-  "dealerShort": 91747,
+  "assetManagerNet": 5728,
+  "assetManagerLong": 54128,
+  "assetManagerShort": 48400,
+  "dealerNet": -18287,
+  "dealerLong": 70763,
+  "dealerShort": 89050,
   "history": [
     {
       "weekEnding": "2022-02-08",
@@ -2040,12 +2040,20 @@
       "levShort": 22828,
       "assetManagerNet": 10876,
       "dealerNet": -22047
+    },
+    {
+      "weekEnding": "2026-12-16",
+      "levNet": 22703,
+      "levLong": 49534,
+      "levShort": 26831,
+      "assetManagerNet": 5728,
+      "dealerNet": -18287
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/other_lof.htm",
-  "reportDate": "2026-12-15",
-  "lastUpdate": "2026-12-15",
-  "weekEnding": "2026-12-08"
+  "reportDate": "2026-12-18",
+  "lastUpdate": "2026-12-18",
+  "weekEnding": "2026-12-16"
 }
