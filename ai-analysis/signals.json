@@ -1,40 +1,23 @@
 {
-  "generated_at": "2026-12-18T13:01:38Z",
+  "generated_at": "2026-12-18T17:49:12Z",
   "signals": [
     {
-      "time": "12:58",
+      "time": "17:44",
       "priority": "critical",
-      "title": "USD/JPY — Intervention Risk at 161.50 + Vol Skew",
-      "text": "USD/JPY trades at 161.51, holding entirely above its rising SMA20/50/200 cluster at 160.51, 159.24, and 159.22. Spot remains sustained well past 160.00, the threshold that previously triggered Ministry of Finance intervention and verbal escalation. The Bank of Japan lifted its policy rate to 1.50%, yet SOFR at 4.18% versus TONA at 1.23% preserves a wide favoring the dollar. Saxo Bank options analytics show 1M ATM implied volatility at 6.8% against HV30 of 4.3%, producing an elevated +2.4pt volatility risk premium, alongside a 25-delta risk reversal of -1.47 favoring yen calls. The options market is aggressively pricing tail downside protection via puts on the pair, reflecting sharp asymmetry against extended carry longs. Trade bias: Neutral/fading USD/JPY on intervention threat above 160.00. Catalyst: next BoJ meeting (mkt: 97% hike priced) — hike bias active. Risk: Sustained bilateral carry accumulation absorbing intervention warnings without official Ministry of Finance execution.",
+      "title": "GBP/NZD — G10 Bilateral Theme + ESI Divergence",
+      "text": "The G10 scorecard shows NZD leading at +0.516% across 4 pairs while GBP lags at −0.708% across 4 pairs, establishing an extreme 1.224% spread that triggers the critical bilateral threshold. GBP/USD trades weak at 1.2777 below its SMA20/50 cluster at 1.2985/1.3181, matching a deteriorating macro backdrop where UK ESI prints −5.6 following the CBI Industrial Trends miss at −15. Meanwhile, BoE at 4.0% vs RBNZ at 3.0% provides a +100bp nominal policy rate buffer for GBP, but spot performance is divorcing from carry as GBP speculative positioning remains vulnerable at pctl 4 (z −2.03) with a WoW reduction of −9,651 contracts. RBNZ at 3.0% maintains a mildly restrictive stance, while UK real rates sit in negative territory at −0.30%. The divergence reflects structural sterling selling despite nominal yield support. Trade bias: Bearish GBP/NZD, driven by systemic sterling underperformance across the G10 complex. Catalyst: next BoE meeting (mkt: 78% hike priced) determining policy trajectory. Risk: UK growth data rebounds sharply, narrowing the 1.224% G10 spread back below 0.80%.",
       "evidence": [
-        "USD/JPY spot: 161.51",
-        "USD/JPY VRP: +2.4% (IV 6.8% vs HV30 4.3%)",
-        "USD/JPY 25d RR: -1.47 put skew"
+        "NZD 1W avg: +0.516% (n=4)",
+        "GBP 1W avg: -0.708% (n=4)",
+        "G10 spread: 1.224%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "not_directional",
-        "pair": "USD/JPY"
-      }
-    },
-    {
-      "time": "12:54",
-      "priority": "warning",
-      "title": "GBP/JPY — G10 Bilateral Theme + Carry Tension",
-      "text": "The G10 Currency Strength Scorecard establishes a 1.055% performance spread between weekly leader JPY (+0.365%, 7 pairs) and laggard GBP (-0.690%, 4 pairs). GBP/JPY trades at 206.60, caught between structural carry and divergent momentum. Bank of England policy rate at 4.0% versus Bank of Japan at 1.50% yields a +250bp carry premium favoring sterling (SONIA 3.99% vs TONA 1.23% delivering +276bp). However, UK Economic Surprise Index sits at -5.6 while CFTC data shows GBP leveraged funds net short -938 with 52-week percentile compressed at 4 (z -2.03), following a 4-week liquidation of -36,524 contracts. Leveraged funds are cutting pound exposure rapidly even as the carry spread favors sterling, driving underperformance against the tightening yen. Trade bias: Bearish GBP/JPY on cross-market liquidation. Catalyst: next BoJ meeting (mkt: 97% hike priced) — hike bias active. Risk: Sterling rebounds on sustained retail sales momentum invalidating the relative performance gap.",
-      "evidence": [
-        "JPY 1W avg: +0.365% (n=7)",
-        "GBP 1W avg: -0.690% (n=4)",
-        "G10 spread: 1.055%"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "GBP/JPY",
+        "verdict": "unconfirmed",
+        "pair": "GBP/NZD",
         "direction": -1,
         "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.5 ATR with it over five sessions"
+          "price moved 1.4 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
@@ -46,25 +29,52 @@
       }
     },
     {
-      "time": "12:51",
+      "time": "17:41",
       "priority": "warning",
-      "title": "EUR/USD — Crowded Short + ECB Hawkish Pushback",
-      "text": "EUR/USD trades at 1.0709, positioned below its SMA20 at 1.0854, SMA50 at 1.1034, and SMA200 at 1.1424 in an established downtrend. CFTC leveraged positioning for EUR sits net short -117,791 contracts (27.7% long), standing at the 2nd percentile of its 52-week range (z -1.80) after a -26,301 WoW decline. This extreme spec short positioning collides directly with hawkish ECB rhetoric, where policymakers Makhlouf, Zigman, and Rehn signal readiness for further rate hikes. Fed policy at 4.25% versus ECB at 2.75% maintains a +150bp nominal spread (+174bp via SOFR vs €STR) favoring the dollar. The deep short crowding creates asymmetric short-covering risk on any hawkish repricing ahead of the 4 February ECB decision. Trade bias: Long EUR/USD, contrarian squeeze against crowded speculative shorts. Catalyst: next ECB meeting (mkt: 100% hike priced) — hike bias active. Risk: US Michigan inflation expectations print above 3.5%, reinforcing Fed hike expectations and pushing spot below 1.0650.",
+      "title": "USD/JPY — Carry Support vs Elevated Vol Premium",
+      "text": "USD/JPY trades at 161.67, holding well above its SMA20/50/200 cluster at 160.51/159.24/159.25 as the wider uptrend remains intact. Fed at 4.25% vs BoJ at 1.5% creates a +275bp carry differential, translating to a +295bp OIS SOFR-TONA carry advantage that sustains continuous upside pressure on spot. However, the options market is aggressively pricing tail risk: 1M ATM implied volatility sits at 6.4% against HV30 of 4.2%, yielding an elevated vol risk premium of +2.1%. Furthermore, 25d risk reversals print at −1.62, signaling heavy downside put protection demand even as retail traders remain 73% short. USD/JPY at 161.67 trades well above 160.00, which remains the key level that has previously triggered BoJ verbal warnings and heightens official intervention risk on further upside. Trade bias: Long USD/JPY, carry-supported while US-Japan rate spreads remain wide. Catalyst: next BoJ meeting (mkt: 100% hold priced). Risk: Ministry of Finance execution of coordinated FX intervention to defend against currency depreciation.",
       "evidence": [
-        "EUR COT LF net: -117,791 (pctl 2, z -1.80)",
-        "Fed 4.25% vs ECB 2.75% — 150bp",
-        "EUR/USD spot: 1.0709"
+        "Fed 4.25% vs BoJ 1.5% — 275bp",
+        "USD/JPY VRP: +2.1% (IV 6.4% vs HV30 4.2%)",
+        "USD/JPY 25d RR: -1.62"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "conflicted",
-        "pair": "EUR/USD",
+        "verdict": "confirmed",
+        "pair": "USD/JPY",
         "direction": 1,
-        "supports": [],
-        "conflicts": [
-          "technical regime (trend) points against the stated direction",
-          "close is already below the last swing low"
+        "supports": [
+          "technical regime points with the stated direction",
+          "fundamental votes point with it"
         ],
+        "conflicts": [],
+        "read": {
+          "bias": "Bullish",
+          "conviction": "low",
+          "technical_alignment": "aligned",
+          "asof": "2026-12-17"
+        }
+      }
+    },
+    {
+      "time": "17:38",
+      "priority": "warning",
+      "title": "EUR/USD — Crowded Short + Real Rate Disadvantage",
+      "text": "EUR/USD trades heavily at 1.0685, pinned below its downward-sloping SMA20 at 1.0854 and SMA50 at 1.1034. Fed 4.25% vs ECB 2.75% establishes a 150bp carry differential favoring the dollar, with the €STR-SOFR OIS basis compounding this at +174bp. CFTC data shows EUR leveraged funds net short −117,791 contracts (CFTC, week ending Dec 8), which sits in the extreme lower tail of historical positioning at pctl 2 and z −1.80 following a WoW liquidation of −26,301 contracts. The US 5Y yield decomposition shows a −27bp move over 20 days (FRED, as of Dec 15) led by breakevens (−22bp), leaving US real rates elevated at +2.22% against EUR real rates of just +0.64%. The heavy institutional net short position creates asymmetric downside exhaustion risk, yet immediate upside remains strictly capped by the rate gap. Trade bias: Bearish EUR/USD; persistent policy rate divergence limits recovery attempts. Catalyst: next ECB meeting (mkt: 100% hike priced). Risk: unexpected ECB hawkish repricing narrowing the 150bp policy rate deficit.",
+      "evidence": [
+        "Fed 4.25% vs ECB 2.75% — 150bp",
+        "EUR LF net: -117,791 (pctl 2, z -1.80)",
+        "US real rate: +2.22% vs EUR real rate: +0.64%"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unconfirmed",
+        "pair": "EUR/USD",
+        "direction": -1,
+        "supports": [
+          "technical regime points with the stated direction"
+        ],
+        "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
@@ -74,25 +84,24 @@
       }
     },
     {
-      "time": "12:44",
+      "time": "17:32",
       "priority": "info",
-      "title": "USD/CHF — Valuation Stretch + Bearish Divergence",
-      "text": "USD/CHF trades at 0.8682, extended 2.58 ATR above its 20-day moving average and holding above its SMA20/50/200 cluster at 0.8513, 0.8375, and 0.8103. Fed policy rate at 4.25% versus SNB at 0.00% creates a +425bp carry advantage favoring the dollar. However, server-computed BEER fair value regression flags the pair at z=+2.09, indicating spot is stretched well above fair value of 0.8390. Options markets reflect downside hedging with Saxo Bank 25-delta risk reversals at -0.62 put skew. The combination of multi-sigma valuation richness and put demand indicates diminishing returns for chasing carry at current highs. Trade bias: Bearish USD/CHF, mean-reversion toward fair value. Catalyst: Fed Governor Bowman speech at 16:00 UTC. Risk: US 2-year yield advances above 4.80%, re-widening the +448bp 2Y sovereign spread in favor of the dollar.",
+      "title": "USD/CHF — Technical Trend vs BEER Valuation Stretch",
+      "text": "USD/CHF trades at 0.8688, maintaining a clear uptrend comfortably above its SMA20 of 0.8513 and SMA50 of 0.8375. The pair is anchored by a massive policy divergence, with Fed 4.25% vs SNB 0.00% producing a +425bp carry differential in favor of the dollar. Despite this trend support, the BEER misvaluation model indicates spot is substantially stretched, printing a z-score of +2.09σ above its model-implied fair value of 0.8390. Technical extension sits at 2.57 ATR from the 20-day moving average, signaling overbought conditions within the broader advance. With VIX at 17.9 reflecting normal market volatility, carry flows continue to dominate over safe-haven demand, though structural mean-reversion pressure is accumulating. Trade bias: Bullish USD/CHF, carry-driven trend continuation. Catalyst: next SNB meeting (mkt: 100% hold priced). Risk: sharp equity drawdown driving safe-haven demand into CHF and triggering a fast reversion toward the 0.8390 fair value anchor.",
       "evidence": [
-        "USD/CHF spot: 0.8682 (fair value 0.8390, z=+2.09)",
         "Fed 4.25% vs SNB 0.0% — 425bp",
-        "USD/CHF 25d RR: -0.62 put skew"
+        "BEER Fair Value: z=+2.09σ (spot 0.8688 vs fair value 0.8390)",
+        "Technical extension: 2.57 ATR from SMA20 (0.8513)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "conflicted",
+        "verdict": "unconfirmed",
         "pair": "USD/CHF",
-        "direction": -1,
-        "supports": [],
-        "conflicts": [
-          "technical regime (trend) points against the stated direction",
-          "close is already above the last swing high"
+        "direction": 1,
+        "supports": [
+          "technical regime points with the stated direction"
         ],
+        "conflicts": [],
         "read": {
           "bias": "Mixed",
           "conviction": null,
