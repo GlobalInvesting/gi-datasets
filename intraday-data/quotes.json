@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:20:31Z",
+  "updated": "2026-12-20T21:24:46Z",
   "source": "mixed",
   "quotes": {
     "vix": {
@@ -35,16 +35,20 @@
       "pct1w_date": "2026-12-11"
     },
     "gold": {
-      "close": 3654.0442,
-      "prev_close": 3654.0249,
-      "chg": 0.0193,
-      "pct": 0.0005,
-      "source": "twelve_data",
+      "close": 3677.9,
+      "prev_close": 3677.9,
+      "chg": 0.0,
+      "pct": 0.0,
       "high": 3731.8,
       "low": 3644.2,
       "open": 3717.5,
+      "bid": 3672.1,
+      "ask": 3678.0,
       "market_state": "REGULAR",
-      "market_time": 1797631196
+      "market_time": 1797631196,
+      "source": "quote-pipeline-primary",
+      "pct1w": -1.7576,
+      "pct1w_date": "2026-12-11"
     },
     "wti": {
       "close": 80.69,
@@ -200,40 +204,40 @@
       "pct1w_date": "2026-12-11"
     },
     "btc": {
-      "close": 46617.69,
+      "close": 46636.96,
       "prev_close": 47038.066,
-      "chg": -420.376,
-      "pct": -0.8937,
+      "chg": -401.106,
+      "pct": -0.8527,
       "high": 47361.457,
       "low": 46065.48,
       "open": 47038.066,
       "bid": null,
       "ask": null,
       "market_state": "REGULAR",
-      "market_time": 1797801632,
+      "market_time": 1797801886,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.6664,
+      "pct1w": -0.6254,
       "pct1w_date": "2026-12-11",
-      "session_high": 47314.98,
-      "session_low": 45914.89
+      "session_high": 47374.91,
+      "session_low": 45984.96
     },
     "eth": {
-      "close": 1546.05,
+      "close": 1548.7,
       "prev_close": 1563.3247,
-      "chg": -17.2747,
-      "pct": -1.105,
+      "chg": -14.6247,
+      "pct": -0.9355,
       "high": 1580.9197,
       "low": 1522.3596,
       "open": 1563.3247,
       "bid": null,
       "ask": null,
       "market_state": "REGULAR",
-      "market_time": 1797801630,
+      "market_time": 1797801884,
       "source": "quote-pipeline-primary",
-      "pct1w": 6.7252,
+      "pct1w": 6.9081,
       "pct1w_date": "2026-12-11",
-      "session_high": 1578.96,
-      "session_low": 1518.57
+      "session_high": 1578.84,
+      "session_low": 1518.97
     },
     "nasdaq": {
       "close": 27826.762,
@@ -284,19 +288,19 @@
       "pct1w_date": "2026-12-11"
     },
     "nzx": {
-      "close": 14322.74,
+      "close": 14327.04,
       "prev_close": 14308.12,
-      "chg": 14.62,
-      "pct": 0.1022,
-      "high": 14322.74,
+      "chg": 18.92,
+      "pct": 0.1322,
+      "high": 14332.68,
       "low": 14308.12,
       "open": 14308.12,
       "bid": null,
       "ask": null,
       "market_state": "REGULAR",
-      "market_time": 1797800428,
+      "market_time": 1797800668,
       "source": "quote-pipeline-primary",
-      "pct1w": 1.9647,
+      "pct1w": 1.9953,
       "pct1w_date": "2026-12-11"
     },
     "eurusd": {
@@ -386,12 +390,12 @@
       "chg": 0.001,
       "pct": 0.155,
       "high": 0.6462,
-      "low": 0.6458,
+      "low": 0.6457,
       "open": 0.6462,
       "bid": 0.64583,
       "ask": 0.64625,
       "market_state": "CLOSED",
-      "market_time": 1797801612,
+      "market_time": 1797801847,
       "source": "quote-pipeline-primary",
       "pct1w": -0.5302,
       "pct1w_date": "2026-12-11",
@@ -465,16 +469,16 @@
       "close": 0.5355,
       "prev_close": 0.5348,
       "chg": 0.0007,
-      "pct": 0.1392,
+      "pct": 0.1285,
       "high": 0.5355,
       "low": 0.5349,
       "open": 0.5349,
       "bid": 0.53462,
       "ask": 0.5349,
       "market_state": "CLOSED",
-      "market_time": 1797801612,
+      "market_time": 1797801847,
       "source": "quote-pipeline-primary",
-      "pct1w": 0.1146,
+      "pct1w": 0.1039,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -485,7 +489,7 @@
       },
       "hv30": 9.26,
       "hv10": 11.61,
-      "pct1m": -2.3006,
+      "pct1m": -2.3111,
       "pct1m_date": "2026-11-20"
     },
     "eurgbp": {
@@ -516,19 +520,19 @@
       "pct1m_date": "2026-11-20"
     },
     "eurjpy": {
-      "close": 172.371,
+      "close": 172.37,
       "prev_close": 173.167,
-      "chg": -0.796,
-      "pct": -0.4597,
+      "chg": -0.797,
+      "pct": -0.4602,
       "high": 172.381,
       "low": 172.137,
       "open": 172.305,
       "bid": 172.298,
       "ask": 172.878,
       "market_state": "CLOSED",
-      "market_time": 1797801605,
+      "market_time": 1797801875,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.8593,
+      "pct1w": -0.8599,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -539,7 +543,7 @@
       },
       "hv30": 5.71,
       "hv10": 6.7,
-      "pct1m": -1.5985,
+      "pct1m": -1.5973,
       "pct1m_date": "2026-11-20"
     },
     "eurchf": {
@@ -597,19 +601,19 @@
       "pct1m_date": "2026-11-20"
     },
     "euraud": {
-      "close": 1.6528,
+      "close": 1.6527,
       "prev_close": 1.6632,
-      "chg": -0.0103,
-      "pct": -0.6223,
-      "high": 1.6529,
+      "chg": -0.0104,
+      "pct": -0.6283,
+      "high": 1.6531,
       "low": 1.6505,
       "open": 1.6507,
       "bid": 1.6507,
       "ask": 1.6512,
       "market_state": "CLOSED",
-      "market_time": 1797801612,
+      "market_time": 1797801847,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.2787,
+      "pct1w": -0.2848,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -618,9 +622,9 @@
         "low": 1.64966,
         "close": 1.65085
       },
-      "hv30": 6.09,
-      "hv10": 7.5,
-      "pct1m": 0.3126,
+      "hv30": 6.1,
+      "hv10": 7.52,
+      "pct1m": 0.3065,
       "pct1m_date": "2026-11-20"
     },
     "gbpjpy": {
@@ -705,19 +709,19 @@
       "pct1m_date": "2026-11-20"
     },
     "audjpy": {
-      "close": 104.165,
+      "close": 104.176,
       "prev_close": 103.968,
-      "chg": 0.197,
-      "pct": 0.1895,
+      "chg": 0.208,
+      "pct": 0.2001,
       "high": 104.237,
       "low": 104.095,
       "open": 104.095,
       "bid": 104.121,
       "ask": 104.855,
       "market_state": "CLOSED",
-      "market_time": 1797801238,
+      "market_time": 1797801788,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.6921,
+      "pct1w": -0.6817,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -727,24 +731,24 @@
         "close": 104.552
       },
       "hv30": 7.94,
-      "hv10": 9.58,
-      "pct1m": -2.0039,
+      "hv10": 9.59,
+      "pct1m": -1.9935,
       "pct1m_date": "2026-11-20"
     },
     "audnzd": {
-      "close": 1.2046,
+      "close": 1.2055,
       "prev_close": 1.2045,
-      "chg": 0.0001,
-      "pct": 0.01,
+      "chg": 0.001,
+      "pct": 0.0855,
       "high": 1.2076,
       "low": 1.2044,
       "open": 1.2076,
       "bid": 1.20763,
       "ask": 1.20863,
       "market_state": "CLOSED",
-      "market_time": 1797801630,
+      "market_time": 1797801847,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.7555,
+      "pct1w": -0.6805,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -754,24 +758,24 @@
         "close": 1.20664
       },
       "hv30": 5.21,
-      "hv10": 4.36,
-      "pct1m": -0.7972,
+      "hv10": 4.38,
+      "pct1m": -0.7758,
       "pct1m_date": "2026-11-20"
     },
     "audchf": {
-      "close": 0.559,
+      "close": 0.5601,
       "prev_close": 0.5579,
-      "chg": 0.0011,
-      "pct": 0.1954,
+      "chg": 0.0021,
+      "pct": 0.3836,
       "high": 0.5614,
       "low": 0.5587,
       "open": 0.5614,
       "bid": 0.55937,
       "ask": 0.56349,
       "market_state": "CLOSED",
-      "market_time": 1797801631,
+      "market_time": 1797801889,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.4665,
+      "pct1w": -0.2795,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -781,8 +785,8 @@
         "close": 0.56161
       },
       "hv30": 6.75,
-      "hv10": 4.97,
-      "pct1m": -0.3381,
+      "hv10": 4.98,
+      "pct1m": -0.3275,
       "pct1m_date": "2026-11-20"
     },
     "cadjpy": {
@@ -840,46 +844,46 @@
       "pct1m_date": "2026-11-20"
     },
     "nzdjpy": {
-      "close": 86.322,
+      "close": 86.314,
       "prev_close": 86.19,
-      "chg": 0.132,
-      "pct": 0.1532,
+      "chg": 0.124,
+      "pct": 0.1439,
       "high": 86.375,
       "low": 85.919,
       "open": 85.919,
       "bid": 86.125,
       "ask": 86.943,
       "market_state": "CLOSED",
-      "market_time": 1797801521,
+      "market_time": 1797801686,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.0949,
+      "pct1w": -0.1042,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
-        "open": 86.394,
+        "open": 86.395,
         "high": 86.708,
         "low": 85.903,
         "close": 86.638
       },
       "hv30": 8.2,
       "hv10": 9.83,
-      "pct1m": -1.3812,
+      "pct1m": -1.3904,
       "pct1m_date": "2026-11-20"
     },
     "eurnzd": {
-      "close": 1.9932,
+      "close": 1.9934,
       "prev_close": 2.0056,
-      "chg": -0.0123,
-      "pct": -0.6148,
+      "chg": -0.0122,
+      "pct": -0.6073,
       "high": 1.9942,
       "low": 1.9894,
       "open": 1.9935,
       "bid": 1.9894,
       "ask": 1.9901,
       "market_state": "CLOSED",
-      "market_time": 1797801612,
+      "market_time": 1797801847,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.8836,
+      "pct1w": -0.8762,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -889,8 +893,8 @@
         "close": 1.99192
       },
       "hv30": 4.58,
-      "hv10": 5.4,
-      "pct1m": -0.3843,
+      "hv10": 5.38,
+      "pct1m": -0.3768,
       "pct1m_date": "2026-11-20"
     },
     "gbpaud": {
@@ -964,7 +968,7 @@
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
-        "open": 0.93118,
+        "open": 0.93122,
         "high": 0.9344,
         "low": 0.92926,
         "close": 0.93187
@@ -1029,19 +1033,19 @@
       "pct1m_date": "2026-11-20"
     },
     "nzdchf": {
-      "close": 0.4637,
+      "close": 0.4636,
       "prev_close": 0.4633,
-      "chg": 0.0004,
-      "pct": 0.0863,
+      "chg": 0.0003,
+      "pct": 0.0648,
       "high": 0.4658,
       "low": 0.4611,
       "open": 0.4645,
       "bid": 0.4623,
       "ask": 0.4668,
       "market_state": "CLOSED",
-      "market_time": 1797801617,
+      "market_time": 1797801887,
       "source": "quote-pipeline-primary",
-      "pct1w": 0.2508,
+      "pct1w": 0.2292,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
@@ -1051,8 +1055,8 @@
         "close": 0.46535
       },
       "hv30": 6.09,
-      "hv10": 5.15,
-      "pct1m": 0.2335,
+      "hv10": 5.16,
+      "pct1m": 0.2118,
       "pct1m_date": "2026-11-20"
     },
     "usdnok": {
@@ -1126,10 +1130,10 @@
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
-        "open": 10.7441,
+        "open": 10.74393,
         "high": 10.75501,
         "low": 10.64632,
-        "close": 10.6517
+        "close": 10.65151
       },
       "hv30": 6.81,
       "hv10": 8.35,
@@ -1137,30 +1141,30 @@
       "pct1m_date": "2026-11-20"
     },
     "eursek": {
-      "close": 11.2448,
+      "close": 11.2446,
       "prev_close": 11.3173,
-      "chg": -0.0725,
-      "pct": -0.641,
+      "chg": -0.0727,
+      "pct": -0.6428,
       "high": 11.2479,
       "low": 11.239,
       "open": 11.239,
       "bid": 11.239,
       "ask": 11.248,
       "market_state": "CLOSED",
-      "market_time": 1797801612,
+      "market_time": 1797801847,
       "source": "quote-pipeline-primary",
-      "pct1w": -0.4201,
+      "pct1w": -0.422,
       "pct1w_date": "2026-12-11",
       "prev_bar": {
         "time": "2026-12-18",
-        "open": 11.31304,
+        "open": 11.31345,
         "high": 11.31794,
         "low": 11.24483,
         "close": 11.25056
       },
-      "hv30": 4.05,
+      "hv30": 4.06,
       "hv10": 5.54,
-      "pct1m": 0.5505,
+      "pct1m": 0.5486,
       "pct1m_date": "2026-11-20"
     },
     "silver": {
@@ -1291,7 +1295,7 @@
     "eurjpy": 5.71,
     "eurchf": 4.24,
     "eurcad": 4.94,
-    "euraud": 6.09,
+    "euraud": 6.1,
     "gbpjpy": 5.48,
     "gbpchf": 4.65,
     "gbpcad": 3.84,
@@ -1311,7 +1315,7 @@
     "usdnok": 9.26,
     "usdsek": 8.94,
     "eurnok": 6.81,
-    "eursek": 4.05
+    "eursek": 4.06
   },
   "correlations": [
     {
