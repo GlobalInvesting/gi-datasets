@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-20T23:46:22Z",
-  "generatedAt": "2026-12-20T23:46:22Z",
+  "lastUpdate": "2026-12-21T02:03:09Z",
+  "generatedAt": "2026-12-21T02:03:09Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -8,66 +8,26 @@
   "errorMessage": null,
   "fetchErrors": [],
   "rangeFrom": "2025-12-22",
-  "rangeTo": "2027-01-03",
-  "totalEvents": 8284,
+  "rangeTo": "2027-01-04",
+  "totalEvents": 8321,
   "currencyCounts": {
-    "GBP": 717,
-    "EUR": 2526,
-    "USD": 2611,
-    "CAD": 446,
-    "JPY": 671,
-    "CHF": 179,
-    "AUD": 443,
+    "GBP": 718,
+    "EUR": 2553,
+    "USD": 2615,
+    "CAD": 447,
+    "JPY": 673,
+    "CHF": 180,
+    "AUD": 444,
     "NZD": 213,
     "SEK": 272,
     "NOK": 206
   },
   "impactCounts": {
-    "medium": 3171,
-    "high": 1561,
-    "low": 3552
+    "medium": 3178,
+    "high": 1562,
+    "low": 3581
   },
   "surpriseStats": {
-    "EUR/estonia ppi mom": {
-      "n": 3,
-      "mean": 0.566667,
-      "std": 0.152753
-    },
-    "EUR/estonia ppi yoy": {
-      "n": 3,
-      "mean": 0.566667,
-      "std": 0.152753
-    },
-    "EUR/greece current account": {
-      "n": 3,
-      "mean": -0.186333,
-      "std": 0.885385
-    },
-    "EUR/slovenia ppi yoy": {
-      "n": 3,
-      "mean": -0.1,
-      "std": 0.1
-    },
-    "EUR/latvia ppi yoy": {
-      "n": 3,
-      "mean": 0.1,
-      "std": 0.458258
-    },
-    "EUR/latvia ppi mom": {
-      "n": 3,
-      "mean": 0.033333,
-      "std": 0.208167
-    },
-    "USD/chicago fed national activity index": {
-      "n": 5,
-      "mean": -0.05,
-      "std": 0.160468
-    },
-    "EUR/spain trade balance": {
-      "n": 3,
-      "mean": -1.05,
-      "std": 1.251141
-    },
     "EUR/netherlands consumer confidence": {
       "n": 3,
       "mean": 1.333333,
@@ -3428,6 +3388,21 @@
       "mean": -6.666667,
       "std": 0.57735
     },
+    "EUR/spain trade balance": {
+      "n": 2,
+      "mean": -1.762,
+      "std": 0.298399
+    },
+    "EUR/estonia ppi yoy": {
+      "n": 2,
+      "mean": 0.65,
+      "std": 0.070711
+    },
+    "EUR/estonia ppi mom": {
+      "n": 2,
+      "mean": 0.65,
+      "std": 0.070711
+    },
     "GBP/unemployment rate": {
       "n": 3,
       "mean": 0.033333,
@@ -3613,6 +3588,26 @@
       "mean": 0.1,
       "std": 0.0
     },
+    "EUR/greece current account": {
+      "n": 2,
+      "mean": -0.1385,
+      "std": 1.246629
+    },
+    "EUR/slovenia ppi yoy": {
+      "n": 2,
+      "mean": -0.05,
+      "std": 0.070711
+    },
+    "EUR/latvia ppi yoy": {
+      "n": 2,
+      "mean": 0.35,
+      "std": 0.212132
+    },
+    "EUR/latvia ppi mom": {
+      "n": 2,
+      "mean": 0.15,
+      "std": 0.070711
+    },
     "CAD/ippi mom": {
       "n": 3,
       "mean": -1.6,
@@ -3682,6 +3677,11 @@
       "n": 3,
       "mean": 0.1,
       "std": 0.72111
+    },
+    "USD/chicago fed national activity index": {
+      "n": 3,
+      "mean": 0.013333,
+      "std": 0.16563
     },
     "AUD/ppi qoq": {
       "n": 2,
@@ -107508,7 +107508,7 @@
       "flag": "🇳🇿",
       "event": "RBNZ Credit Card Spending y/y",
       "impact": "low",
-      "actual": null,
+      "actual": "1.8%",
       "forecast": "2.2%",
       "previous": "5.0%"
     },
@@ -110818,6 +110818,487 @@
       "actual": null,
       "forecast": "50.8",
       "previous": "49.1"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "00:30",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "Japan au Jibun Bank Manufacturing PMI",
+      "impact": "low",
+      "actual": null,
+      "forecast": "54.8",
+      "previous": "54.8"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "01:01",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Ireland AIB Manufacturing PMI",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "55.1"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "05:30",
+      "country": "AUD",
+      "currency": "AUD",
+      "flag": "🇦🇺",
+      "event": "RBA Index of Commodity Prices y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "05:30",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Netherlands Retail Sales YoY",
+      "impact": "low",
+      "actual": null,
+      "forecast": "2.6%",
+      "previous": "3.2%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "06:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Netherlands NEVI Manufacturing PMI",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "56.0"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Slovakia Harmonised Inflation Rate YoY Prel",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Slovakia Harmonised Inflation Rate MoM Prel",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "France New Car Registrations m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "0.6%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "France New Car Registrations y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "13.0%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:15",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Spain S&P Global Manufacturing PMI",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "51.4",
+      "previous": "52.3"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:30",
+      "country": "CHF",
+      "currency": "CHF",
+      "flag": "🇨🇭",
+      "event": "Switzerland procure.ch Manufacturing PMI",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "58.6",
+      "previous": "56.7"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:30",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Austria Unemployment Rate",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "7.6%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:30",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Austria Unemployed Persons",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "326.9K"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:45",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Italy S&P Global Manufacturing PMI",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "50.7",
+      "previous": "50.6"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:50",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "France S&P Global Manufacturing PMI",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "48.7",
+      "previous": "48.7"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "08:55",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Germany S&P Global Manufacturing PMI",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "52.1",
+      "previous": "52.1"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "09:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Greece S&P Global Manufacturing PMI",
+      "impact": "low",
+      "actual": null,
+      "forecast": "54.0",
+      "previous": "54.1"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "09:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Euro Area S&P Global Manufacturing PMI",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "52.1",
+      "previous": "52.1"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "09:30",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Euro Area Sentix Investor Confidence",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "09:30",
+      "country": "GBP",
+      "currency": "GBP",
+      "flag": "🇬🇧",
+      "event": "United Kingdom S&P Global Manufacturing PMI Final",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "53.0"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "10:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Greece Unemployment Rate",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "7.7%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Portugal Industrial Production YoY",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-3.0%",
+      "previous": "-2.9%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Portugal Industrial Production MoM",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-0.8%",
+      "previous": "1.3%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Portugal Business Confidence",
+      "impact": "low",
+      "actual": null,
+      "forecast": "2.3",
+      "previous": "2.4"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Portugal Consumer Confidence",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "-24.8"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "11:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Portugal Budget Balance",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-7.7B",
+      "previous": "-6.0B"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "13:50",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "France 3-Month BTF Auction",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "13:50",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "France 6-Month BTF Auction",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "13:50",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "France 12-Month BTF Auction",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "14:30",
+      "country": "CAD",
+      "currency": "CAD",
+      "flag": "🇨🇦",
+      "event": "Canada S&P Global Manufacturing PMI",
+      "impact": "low",
+      "actual": null,
+      "forecast": "48.8",
+      "previous": "50.1"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "14:45",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States S&P Global Manufacturing PMI",
+      "impact": "high",
+      "actual": null,
+      "forecast": "55.6",
+      "previous": "53.8"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "15:00",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States Construction Spending m/m",
+      "impact": "medium",
+      "actual": null,
+      "forecast": "0.5%",
+      "previous": "1.7%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "16:30",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States 3-Month Bill Auction",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "16:30",
+      "country": "USD",
+      "currency": "USD",
+      "flag": "🇺🇸",
+      "event": "United States 6-Month Bill Auction",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": null
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "17:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Italy New Car Registrations m/m",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "6.1%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "17:00",
+      "country": "EUR",
+      "currency": "EUR",
+      "flag": "🇪🇺",
+      "event": "Italy New Car Registrations y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": null,
+      "previous": "5.2%"
+    },
+    {
+      "date": "4 Jan",
+      "dateISO": "2027-01-04",
+      "timeUTC": "23:50",
+      "country": "JPY",
+      "currency": "JPY",
+      "flag": "🇯🇵",
+      "event": "BoJ Monetary Base y/y",
+      "impact": "low",
+      "actual": null,
+      "forecast": "-12.5%",
+      "previous": "-13.4%"
     }
   ]
 }
