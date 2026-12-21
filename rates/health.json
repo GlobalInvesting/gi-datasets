@@ -1,13 +1,13 @@
 {
-  "runTimestamp": "2026-12-20T14:13:40.951720Z",
-  "runDate": "2026-12-20",
+  "runTimestamp": "2026-12-21T17:45:06.502468Z",
+  "runDate": "2026-12-21",
   "crossCheckOk": true,
   "currencies": {
     "USD": {
       "status": "ok",
       "rate": "4.25",
       "source": "NYFed-EFFR",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "issues": []
     },
     "EUR": {
@@ -21,13 +21,13 @@
       "status": "ok",
       "rate": "4",
       "source": "BoE-CSV",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "issues": []
     },
     "JPY": {
-      "status": "ok",
+      "status": "cached",
       "rate": "1.5",
-      "source": "ff-calendar-actual",
+      "source": "cached-file",
       "date": "2026-12-18",
       "issues": []
     },
@@ -35,7 +35,7 @@
       "status": "ok",
       "rate": "2.75",
       "source": "BoC-Valet",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "issues": []
     },
     "AUD": {
@@ -49,7 +49,7 @@
       "status": "ok",
       "rate": "0.00",
       "source": "SNB-scraping",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "issues": []
     },
     "NZD": {
@@ -67,14 +67,17 @@
       "issues": []
     },
     "SEK": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "2.0",
-      "source": "BIS-CBPOL (merged history)",
+      "source": "cached-file",
       "date": "2026-12-01",
       "issues": []
     }
   },
   "issues": [],
-  "warnings": [],
-  "overallStatus": "ok"
+  "warnings": [
+    "JPY: kept cached 2026-12-18 value over older BIS-CBPOL candidate (2026-11-01) \u2014 likely a laggy fallback source",
+    "SEK: kept cached 2026-12-01 value over older BIS-CBPOL candidate (2026-11-01) \u2014 likely a laggy fallback source"
+  ],
+  "overallStatus": "degraded_cached"
 }
