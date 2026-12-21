@@ -1,15 +1,32 @@
 {
-  "generated_at": "2026-12-21T00:02:13Z",
+  "generated_at": "2026-12-21T05:55:37Z",
   "signals": [
     {
-      "time": "23:58",
+      "time": "05:54",
       "priority": "critical",
-      "title": "USD/JPY — Hormuz Disruption + Crowded Carry",
-      "text": "USD/JPY trades at 161.73, holding firmly above its SMA20 at 160.68 and SMA50 at 159.31 in an established uptrend. An overnight maritime escalation in the Strait of Hormuz with tankers ablaze introduces headline risk, yet the Fed at 4.25% vs BoJ at 1.5% maintains a +275bp carry differential (SOFR-TONA +294bp) that anchors the underlying bid. VIX at 17.4 indicates normal volatility, keeping carry dominant over flight-to-safety flows until market stress sharpens. However, options demand downside protection against official pushback, with 25d risk reversals printing at -1.62 alongside an elevated 1M vol risk premium of +2.2% (IV 6.4% vs HV30 4.2%). Leveraged funds extended net short JPY positioning by -30,451 contracts WoW to -36,560, reflecting carry persistence that leaves the spot market exposed to sudden de-risking if verbal or physical intervention accelerates above 160.00. Trade bias: Long USD/JPY, carry-supported above the 160.68 SMA20 baseline. Catalyst: BoJ trimmed mean core CPI release at 05:00 UTC. Risk: VIX closes above 25 or coordinated intervention materializes, triggering an immediate unwind of crowded leveraged shorts.",
+      "title": "NOK/EUR — G10 Bilateral Theme + ESI Divergence",
+      "text": "NOK leads the 1W G10 currency strength rankings at +0.745% across 2 pairs, while EUR lags at −0.562% across 9 pairs, establishing an extreme 1.307% bilateral spread. Fundamental performance drives this divergence, highlighted by Norway's ESI index running at +11.5 against the Eurozone's negative −4.0 reading. The Norges Bank policy rate of 4.5% provides a +160bp nominal carry advantage over the ECB's 2.9%, creating persistent support for the krone across European crosses. This fundamental gap reinforces the broader downtrend in EUR/USD, which trades at 1.0687 entirely below its falling SMA20/50/200 cluster at 1.0838, 1.1024, and 1.1418. Trade bias: Short EUR/NOK; policy divergence and economic surprise momentum favor sustained NOK outperformance. Catalyst: Norges Banknext CB meeting — hold priced. Risk: Eurozone data surprises significantly to the upside, compressing the 1W G10 performance spread below 0.80%.",
       "evidence": [
-        "Fed 4.25% vs BoJ 1.5% — 275bp",
-        "USD/JPY 25d RR: -1.62",
-        "USD/JPY VRP: +2.2% (IV 6.4% vs HV30 4.2%)"
+        "NOK 1W avg: +0.745% (n=2)",
+        "EUR 1W avg: -0.562% (n=9)",
+        "G10 spread: 1.307%"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unverified",
+        "pair": "EUR/NOK",
+        "direction": -1
+      }
+    },
+    {
+      "time": "05:51",
+      "priority": "critical",
+      "title": "USD/JPY — Carry Premium + Options Hedging Skew",
+      "text": "USD/JPY trades at 161.84, firmly established above the critical 160.00 intervention threshold and holding above its SMA20/50/200 cluster of 160.68, 159.31, and 159.26. A substantial +275bp Fed-BoJ carry spread (Fed 4.25% vs BoJ 1.5%) continues to anchor the bid during normal market conditions with VIX at 17.4. However, the options market reflects severe tail-risk anxiety, with 25d Risk Reversals printing at an extreme −1.62 put skew alongside an elevated Vol Risk Premium of +2.2% (1M ATM IV 6.4% vs HV30 4.2%). JPY speculative positioning also remains net short at −36,560 contracts, leaving carry trades exposed to abrupt positioning flushes. Trade bias: Long USD/JPY, carry-supported while VIX remains contained below 25. Catalyst: BoJ meeting minutes at 23:50 UTC. Risk: Official MoF intervention or a sustained break below the SMA20 at 160.68 invalidates the immediate carry thesis.",
+      "evidence": [
+        "USD/JPY 25d RR: -1.62 (Saxo, 1M tenor, indicative mid)",
+        "USD/JPY VRP: +2.2% (IV 6.4% vs HV30 4.2%)",
+        "Fed 4.25% vs BoJ 1.5% — 275bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -29,57 +46,45 @@
       }
     },
     {
-      "time": "23:54",
+      "time": "05:48",
       "priority": "warning",
-      "title": "GBP/NZD — G10 Bilateral Theme + ESI Divergence",
-      "text": "GBP/NZD exhibits the primary divergence across the G10 currency strength scorecard over the 1-week trailing window. NZD leads the G10 complex with a 1W average gain of +0.481% across 4 pairs, whereas GBP is the primary laggard, dropping -0.655% across 4 pairs, generating a wide bilateral spread of 1.136%. This price momentum directly conflicts with macro underpinnings, as BoE at 4.0% vs RBNZ at 3.0% maintains a +100bp nominal carry advantage favoring sterling. Furthermore, the Economic Surprise Index highlights divergence, with NZD printing persistent misses at -22.2 ESI while GBP sits at -5.9 ESI. The persistent outperformance of NZD despite lower policy yields and deteriorating macro data surprises signals a stretched bilateral move that faces flow exhaustion. Trade bias: Bearish GBP/NZD, following scorecard momentum toward short-term exhaustion. Catalyst: United Kingdom current account release at 07:00 UTC. Risk: Spread compresses back below 0.80% as sterling stabilizes against commodity crosses.",
+      "title": "AUD/USD — Positioning Exhaustion + Carry Support",
+      "text": "AUD/USD trades at 0.6475, positioned 2.04 ATR below its 20-day moving average within an established downtrend capped by the SMA20/50/200 cluster at 0.6564, 0.6776, and 0.6995. Leveraged funds hold a net long position of +7,416 contracts, yet this sits at the 6th percentile of its 52-week range with a z-score of −2.16, indicating acute institutional liquidation over recent weeks despite a +9,404 WoW rebound. RBA holds at 4.85%. Implied volatility trades at 7.9% against a 30-day realized volatility of 8.5%, generating a negative vol risk premium of −0.5% that suggests options market complacency. Trade bias: Neutral AUD/USD; structural carry advantage conflicts with bearish trend structure. Catalyst: RBA minutes preview release. Risk: Daily close above the SMA20 at 0.6564 triggers a broader short-covering squeeze toward 0.6776.",
       "evidence": [
-        "NZD 1W avg: +0.481% (n=4)",
-        "GBP 1W avg: -0.655% (n=4)",
-        "G10 spread: 1.136%"
+        "AUD LF net: +7,416 (pctl 6, z -2.16)",
+        "RBA 4.85% vs Fed 4.25% — 60bp AUD carry premium",
+        "AUD/USD VRP: -0.5% (IV 7.9% vs HV30 8.5%)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "confirmed",
-        "pair": "GBP/NZD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.1 ATR with it over five sessions"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-18"
-        }
+        "verdict": "not_directional",
+        "pair": "AUD/USD"
       }
     },
     {
-      "time": "23:42",
-      "priority": "info",
-      "title": "AUD/USD — Technical Compression + Positioning Headwind",
-      "text": "AUD/USD trades at 0.6468, remaining below its falling SMA20 at 0.6564, SMA50 at 0.6776, and SMA200 at 0.6995 following persistent distribution over the past month. RBA at 4.85% vs Fed at 4.25% yields a -60bp carry differential in favor of the Australian dollar (-68bp AONIA-SOFR), yet spot has failed to convert this positive yield cushion into upward momentum. CFTC Leveraged Funds hold net longs of +7,416 contracts, but position quality has deteriorated to the 6th percentile of its 52-week window (z = -2.16) despite a +9,404 WoW rebuild. China fiscal expansion rhetoric and official tolerance for yuan appreciation provide a mild offset, though options markets retain a bearish tilt with 1M 25d risk reversals at -1.21 put skew. The technical downtrend structure keeps price compressed 2.04 ATR below its 20-day moving average, dampening upside follow-through. Trade bias: Bearish AUD/USD, respecting technical moving average resistance over carry yield. Catalyst: United States ADP employment change release at 13:15 UTC. Risk: Sustained close above the SMA20 at 0.6564 invalidates the bearish continuation structure.",
+      "time": "05:42",
+      "priority": "warning",
+      "title": "NZD/USD — Sentiment Divergence + ESI Deterioration",
+      "text": "NZD/USD trades at 0.5360, locked in a broader downtrend beneath its descending SMA20/50/200 resistance block at 0.5408, 0.5525, and 0.5744. CFTC leveraged funds hold a net short of −21,484 contracts (29.0% long), which directly diverges from extreme retail sentiment where 90% of retail positions sit long. This heavy retail buying into weakness faces persistent macro headwinds, evidenced by New Zealand's Economic Surprise Index sliding to −22.2, the weakest reading across the G10. The Federal Reserve's 4.25% policy rate also maintains a commanding +125bp carry advantage over the RBNZ's 3.0% cash rate, ensuring institutional flows lean in favor of the dollar. Trade bias: Bearish NZD/USD, contrarian to extreme retail long positioning. Catalyst: NZ Westpac Consumer Confidence at 20:00 UTC. Risk: Sustained close above the SMA20 at 0.5408 forces institutional short-covering.",
       "evidence": [
-        "RBA 4.85% vs Fed 4.25% — -60bp",
-        "AUD COT LF pctl: 6 (z -2.16)",
-        "AUD/USD 25d RR: -1.21"
+        "NZD/USD retail: 90% long / 10% short",
+        "NZD COT LF net: -21,484",
+        "Fed 4.25% vs RBNZ 3.0% — 125bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "confirmed",
-        "pair": "AUD/USD",
+        "pair": "NZD/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction",
-          "price moved 1.3 ATR with it over five sessions"
+          "fundamental votes point with it"
         ],
         "conflicts": [],
         "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
+          "bias": "Bearish",
+          "conviction": "low",
+          "technical_alignment": "aligned",
           "asof": "2026-12-18"
         }
       }
