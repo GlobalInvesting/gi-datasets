@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-22T19:29:51Z",
+  "generated_at": "2026-12-22T22:01:49Z",
   "signals": [
     {
-      "time": "19:28",
+      "time": "21:58",
       "priority": "critical",
       "title": "NOK/EUR — G10 Bilateral Theme + ESI Divergence",
-      "text": "The G10 scorecard flags a critical bilateral theme as NOK leads at +0.983% across 2 pairs while EUR lags at −0.635% across 9 pairs, generating a 1.618% leader-to-laggard spread. Diverging economic momentum reinforces the move, with Norway ESI registering +14.7 against Eurozone ESI at −5.1. Norges Bank policy rate of 4.50% holds a +160bp nominal premium over the ECB policy rate of 2.90%, underpinning broad NOK demand despite thin holiday liquidity. The fundamental backdrop reflects persistent Eurozone macro underperformance contrasted with resilient Norwegian domestic indicators. Trade bias: Long NOK against EUR; macro outperformance and carry support continued bilateral separation. Catalyst: Spain Q3 GDP release at 08:00 UTC. Risk: Eurozone growth metrics rebound unexpectedly and compress the 1W currency spread below 0.80%.",
+      "text": "NOK leads G10 performance with a 1W average of +1.061% across 2 pairs, while EUR lags at -0.671% across 9 pairs, generating a 1.732% spread that breaches the critical threshold. Macro surprise data reinforces this divergence, with Norway's ESI index printing at +14.7 against the Eurozone's negative -5.1. Norges Bank policy rate at 4.5% versus ECB 2.9% maintains a substantial +160bp nominal policy spread supporting NOK over EUR. EUR/USD remains locked in a confirmed downtrend below its SMA20/50/200 cluster at 1.0703, trading entirely below its falling 20-day average. Trade bias: Bearish EUR/NOK; cyclical macro outperformance and carry favor continued Scandinavian outperformance. Catalyst: Spain Q3 GDP release at 08:00 UTC. Risk: Sharp retracement in crude oil below $80/bbl unwinds petroleum-linked NOK momentum.",
       "evidence": [
-        "NOK 1W avg: +0.983% (n=2)",
-        "EUR 1W avg: -0.635% (n=9)",
-        "G10 spread: 1.618%"
+        "NOK 1W avg: +1.061% (n=2)",
+        "EUR 1W avg: -0.671% (n=9)",
+        "G10 spread: 1.732%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "unverified",
-        "pair": "NOK/EUR",
-        "direction": 1
+        "pair": "EUR/NOK",
+        "direction": -1
       }
     },
     {
-      "time": "19:25",
-      "priority": "critical",
-      "title": "USD/JPY — Options Skew + Rate Differential",
-      "text": "USD/JPY trades at 161.67, holding above the 160.00 threshold that previously triggered verbal intervention warnings, with the SMA20/50 cluster positioned at 160.82 and 159.37. The 25d risk reversal registers an extreme put skew of −1.59 (Saxo Bank, 1M tenor, indicative mid), signaling heavy demand for downside protection. However, speculative positioning remains net short JPY at −36,560 contracts with leveraged funds adding −7,939 contracts WoW (CFTC, week ending Dec 16). The OIS benchmark spread provides to the US dollar (SOFR 4.18% vs TONA 1.23%), which continues to sustain spot demand against unilateral hedging flows. Intervention risk accelerates on a sustained push away from 160.00, though carry dominates until cross-asset volatility breaks higher. Trade bias: Long USD/JPY; spot driven by carry while heavy options put skew flags institutional tail-risk hedging. Catalyst: BoJ Monetary Policy Meeting Minutes at 23:50 UTC. Risk: Ministry of Finance confirms physical currency intervention, driving an immediate test of the 159.37 SMA50.",
+      "time": "21:55",
+      "priority": "warning",
+      "title": "USD/JPY — Crowded Carry + Downside Options Skew",
+      "text": "USD/JPY trades at 161.67, holding above its SMA20/50/200 cluster (SMA20 at 160.94) within an active uptrend. Fed 4.25% vs BoJ 1.5% delivers a +275bp policy rate advantage and a +295bp SOFR-TONA OIS carry spread favoring USD. However, 25d risk reversals print at -1.59 (Saxo, 1M tenor, indicative mid), registering a strong put skew as the options market pays up for base downside protection above 160.00. CFTC positioning shows Leveraged Funds net short JPY by -36,560 contracts (pctl 71), confirming the spot carry grind remains crowded while derivative desks hedge tail risk. 160.00 remains the key level that has previously triggered MoF verbal warnings; intervention risk rises on a sustained break further into the 160s. Trade bias: Long USD/JPY, carry-supported while VIX remains contained at 17.4. Catalyst: BoJ Monetary Policy Meeting Minutes at 23:50 UTC. Risk: Coordinated MoF/BoJ intervention forces an immediate unwind of levered short-JPY carry.",
       "evidence": [
-        "25d RR: -1.59 put skew",
-        "SOFR 4.18% vs TONA 1.23% — +295bp",
-        "JPY COT LF net: -36,560"
+        "USD/JPY 25d RR: -1.59",
+        "USD/JPY OIS spread: +295bp",
+        "USD/JPY: 161.67"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -41,46 +41,35 @@
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-12-21"
+          "asof": "2026-12-22"
         }
       }
     },
     {
-      "time": "19:22",
+      "time": "21:52",
       "priority": "warning",
-      "title": "EUR/USD — Crowded Short + Trend Structure",
-      "text": "EUR/USD trades at 1.0705, trading entirely below its falling SMA20 (1.0828), SMA50 (1.1014), and SMA200 (1.1414) with a formal downtrend in force. Leveraged funds hold a crowded net short of −119,630 contracts, sitting at the 2nd percentile of its 52-week range with a z-score of −1.73 (CFTC, week ending Dec 16). Flow shows further short accumulation of −7,010 contracts WoW and −37,039 over 4 weeks, demonstrating institutional conviction rather than exhaustion. The policy backdrop remains fundamentally restrictive for the cross, with SOFR at 4.18% versus €STR at 2.45% creating favoring the dollar. Downside momentum remains intact, though extended positioning leaves spot vulnerable to short-covering on any hawkish ECB shift. Trade bias: Short EUR/USD; persistent downward trend structure supported by a +173bp OIS carry deficit. Catalyst: US Core PCE Price Index at 13:30 UTC tomorrow. Risk: Leveraged funds trigger a positioning squeeze on a daily close back above the SMA20 at 1.0828.",
+      "title": "AUD/USD — Positioning Exhaustion + Vol Complacency",
+      "text": "AUD/USD trades at 0.6506, printing entirely below its falling 20-day moving average (0.6551) within a broader downtrend structure despite a four-day counter-trend bounce. CFTC positioning shows Leveraged Funds net long AUD at +7,416 contracts, sitting at the 8th percentile of its 52-week range with a z-score of -2.01, indicating historically washed-out spec positioning. In options markets, 1M ATM implied volatility sits at 7.5% against 30-day realized volatility of 8.3%, generating a negative volatility risk premium of -0.7pt reflecting notable options complacency. RBA at 4.85% vs Fed 4.25% yields a -60bp carry advantage for AUD (AONIA-SOFR spread favors AUD by 67bp), but domestic data momentum lags with AUD ESI at -7.6. Trade bias: Neutral/bearish AUD/USD; technical overhead resistance at the SMA20 caps the counter-trend extension. Catalyst: US Core PCE release tomorrow at 13:30 UTC. Risk: US Core PCE prints below the 0.3% consensus, driving broad USD liquidation.",
       "evidence": [
-        "EUR COT LF net: -119,630 (pctl 2, z -1.73)",
-        "SOFR 4.18% vs €STR 2.45% — +173bp",
-        "EUR/USD: 1.0705 below SMA20 1.0828"
+        "AUD COT z(52w): -2.01",
+        "AUD/USD VRP: -0.7%",
+        "AUD/USD SMA20: 0.6551"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "unconfirmed",
-        "pair": "EUR/USD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-21"
-        }
+        "verdict": "not_directional",
+        "pair": "AUD/USD"
       }
     },
     {
-      "time": "19:15",
+      "time": "21:47",
       "priority": "warning",
-      "title": "USD/NOK — Retail Extreme vs Uptrend Structure",
-      "text": "USD/NOK trades at 9.959, remaining above its rising SMA20 (9.908), SMA50 (9.636), and SMA200 (9.523) inside a broader uptrend. Retail sentiment data retail sentiment registers an extreme 100% long positioning, exposing retail accounts to severe contrarian unwind risk. The pair is undergoing a counter-trend pullback following a bearish engulfing bar printed two sessions ago with a body spanning 1.5 ATR. Macro fundamentals favor the krone on the margin, as Norges Bank holds rates at 4.50% against the Fed at 4.25%, yielding a +25bp nominal policy advantage for NOK alongside a firm +14.7 domestic ESI print. The combination of complete retail one-way exposure and an active counter-trend retracement creates asymmetric downside risk. Trade bias: Bearish USD/NOK, contrarian setup against an absolute retail long extreme. Catalyst: US Initial Jobless Claims at 13:30 UTC tomorrow. Risk: Spot reclaims upward momentum and invalidates the pullback on a break above 10.050.",
+      "title": "USD/NOK — Positioning Divergence + Technical Pullback",
+      "text": "USD/NOK trades at 9.927, tracing a counter-trend pullback inside a larger uptrend while holding above its rising SMA20/50/200 cluster (SMA20 at 9.915, SMA50 at 9.644). Retail positioning via Retail sentiment data displays an extreme 100% long bias, completely diverging from institutional flow where broader USD speculative net length stands at just +1,384 contracts after a WoW reduction of -1,077. Macro fundamentals heavily favor NOK via Brent/WTI crude strength (+3.49% to $84.50/bbl) and Norges Bank 4.5% vs Fed 4.25% rate parity (+25bp spread favors NOK). Norway's ESI of +14.7 highlights domestic economic outperformance against the US -0.4 print. Trade bias: Bearish USD/NOK, contrarian to extreme retail long positioning. Catalyst: US Initial Jobless Claims tomorrow at 13:30 UTC. Risk: WTI crude drops below $80/bbl, reversing the terms-of-trade bid for NOK.",
       "evidence": [
-        "Retail sentiment: 100% Long / 0% Short",
-        "Norges Bank 4.5% vs Fed 4.25% — +25bp NOK premium",
-        "USD/NOK: 9.959 above SMA20 9.908"
+        "USD/NOK Retail: 100% long",
+        "WTI Crude: $84.5 (+3.49%)",
+        "USD/NOK SMA20: 9.915"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
