@@ -4,17 +4,18 @@
   "shortPositions": 26831,
   "positionCategory": "Managed Money (speculative)",
   "secondaryCategory": "Swap Dealers",
-  "tertiaryCategory": "Producer/Merchant",
+  "tertiaryCategory": "Producer/Merchant/Processor/User (commercial hedgers)",
   "assetClass": "commodity",
   "displayName": "Copper",
+  "openInterestTotal": 323047,
+  "contractMultiplier": 25000,
+  "contractUnit": "POUNDS",
   "assetManagerNet": 5728,
   "assetManagerLong": 54128,
   "assetManagerShort": 48400,
   "dealerNet": -18287,
   "dealerLong": 70763,
   "dealerShort": 89050,
-  "wowNetChange": -1242,
-  "levNetPctOI": 29.7,
   "history": [
     {
       "weekEnding": "2022-02-08",
@@ -2054,7 +2055,10 @@
       "levLong": 49534,
       "levShort": 26831,
       "assetManagerNet": 5728,
-      "dealerNet": -18287
+      "dealerNet": -18287,
+      "dealerLong": 70763,
+      "dealerShort": 89050,
+      "openInterestTotal": 323047
     }
   ],
   "sourceType": "options_futures_combined",

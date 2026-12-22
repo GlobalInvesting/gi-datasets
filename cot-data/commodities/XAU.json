@@ -4,17 +4,18 @@
   "shortPositions": 23865,
   "positionCategory": "Managed Money (speculative)",
   "secondaryCategory": "Swap Dealers",
-  "tertiaryCategory": "Producer/Merchant",
+  "tertiaryCategory": "Producer/Merchant/Processor/User (commercial hedgers)",
   "assetClass": "commodity",
   "displayName": "Gold",
+  "openInterestTotal": 534846,
+  "contractMultiplier": 100,
+  "contractUnit": "TROY OUNCES",
   "assetManagerNet": -191416,
   "assetManagerLong": 20845,
   "assetManagerShort": 212261,
   "dealerNet": 786,
   "dealerLong": 17435,
   "dealerShort": 16649,
-  "wowNetChange": -994,
-  "levNetPctOI": 69.5,
   "history": [
     {
       "weekEnding": "2016-12-27",
@@ -4190,7 +4191,10 @@
       "levLong": 132431,
       "levShort": 23865,
       "assetManagerNet": -191416,
-      "dealerNet": 786
+      "dealerNet": 786,
+      "dealerLong": 17435,
+      "dealerShort": 16649,
+      "openInterestTotal": 534846
     }
   ],
   "sourceType": "options_futures_combined",
