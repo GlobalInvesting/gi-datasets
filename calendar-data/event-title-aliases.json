@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T14:28:36Z",
+  "generatedAt": "2026-12-22T17:38:07Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 129,
+  "aliasCount": 131,
   "aliases": [
     {
       "currency": "NZD",
@@ -363,25 +363,6 @@
           "actual_yahoo_raw": "2.75",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "2.5"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Existing Home Sales m/m",
-      "yahoo_title": "Exist. Home Sales % Chg",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-09",
-          "forecast_primary": 0.2,
-          "forecast_yahoo": null,
-          "actual_primary": -6.2,
-          "actual_yahoo": -6.2,
-          "previous_primary": -5.5,
-          "previous_yahoo": -5.5,
-          "actual_yahoo_raw": "-6.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-5.5"
         }
       }
     },
@@ -2377,6 +2358,63 @@
           "actual_yahoo_raw": "91.2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "90.3"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States CB Consumer Confidence Index",
+      "yahoo_title": "Consumer Confidence*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-22",
+          "forecast_primary": 111.8,
+          "forecast_yahoo": null,
+          "actual_primary": 92.2,
+          "actual_yahoo": 92.2,
+          "previous_primary": 103.3,
+          "previous_yahoo": 103.3,
+          "actual_yahoo_raw": "92.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "103.3"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "Richmond Fed Manufacturing Shipments",
+      "yahoo_title": "Rich Fed Mfg Shipments",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-22",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 7.0,
+          "actual_yahoo": 7.0,
+          "previous_primary": null,
+          "previous_yahoo": 2.0,
+          "actual_yahoo_raw": "7",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "Richmond Fed Services Revenues",
+      "yahoo_title": "Rich Fed, Services Index",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-22",
+          "forecast_primary": 0.0,
+          "forecast_yahoo": null,
+          "actual_primary": -8.0,
+          "actual_yahoo": -8.0,
+          "previous_primary": -7.0,
+          "previous_yahoo": -7.0,
+          "actual_yahoo_raw": "-8",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-7"
         }
       }
     },
