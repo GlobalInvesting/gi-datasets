@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-22T07:01:27Z",
-  "generatedAt": "2026-12-22T07:01:27Z",
+  "lastUpdate": "2026-12-22T07:14:52Z",
+  "generatedAt": "2026-12-22T07:14:52Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -1173,6 +1173,11 @@
       "mean": 0.2,
       "std": 0.1
     },
+    "GBP/current account": {
+      "n": 2,
+      "mean": 4.164,
+      "std": 2.737917
+    },
     "GBP/gdp yoy": {
       "n": 4,
       "mean": 0.175,
@@ -1187,6 +1192,26 @@
       "n": 3,
       "mean": -1.3,
       "std": 0.0
+    },
+    "GBP/business investment qoq final": {
+      "n": 2,
+      "mean": 1.05,
+      "std": 1.343503
+    },
+    "GBP/business investment yoy final": {
+      "n": 2,
+      "mean": 3.45,
+      "std": 1.343503
+    },
+    "GBP/gdp growth rate qoq final": {
+      "n": 2,
+      "mean": 0.0,
+      "std": 0.141421
+    },
+    "GBP/gdp growth rate yoy final": {
+      "n": 2,
+      "mean": 0.05,
+      "std": 0.212132
     },
     "EUR/france cpi mom": {
       "n": 6,
@@ -3494,9 +3519,9 @@
       "std": 0.152753
     },
     "GBP/public sector net borrowing ex banks": {
-      "n": 2,
-      "mean": -0.15,
-      "std": 1.626346
+      "n": 3,
+      "mean": 0.633333,
+      "std": 1.778576
     },
     "GBP/retail price index mom": {
       "n": 3,
@@ -107610,9 +107635,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Public Sector Net Borrowing Ex Banks",
       "impact": "low",
-      "actual": null,
+      "actual": "-8.7B",
       "forecast": "-10.9B",
-      "previous": "-17.0B"
+      "previous": "-16.4B"
     },
     {
       "date": "22 Dec",
@@ -107623,7 +107648,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom GDP Growth Rate YoY Final",
       "impact": "low",
-      "actual": null,
+      "actual": "1.8%",
       "forecast": "1.9%",
       "previous": "1.4%"
     },
@@ -107636,9 +107661,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Current Account",
       "impact": "medium",
-      "actual": null,
+      "actual": "-14B",
       "forecast": "-20.1B",
-      "previous": "-19.9B"
+      "previous": "-14B"
     },
     {
       "date": "22 Dec",
@@ -107649,9 +107674,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Business Investment QoQ Final",
       "impact": "low",
-      "actual": null,
+      "actual": "2.4%",
       "forecast": "0.4%",
-      "previous": "1.8%"
+      "previous": "1.4%"
     },
     {
       "date": "22 Dec",
@@ -107662,7 +107687,7 @@
       "flag": "🇬🇧",
       "event": "United Kingdom GDP Growth Rate QoQ Final",
       "impact": "low",
-      "actual": null,
+      "actual": "0.6%",
       "forecast": "0.7%",
       "previous": "0.5%"
     },
@@ -107675,9 +107700,9 @@
       "flag": "🇬🇧",
       "event": "United Kingdom Business Investment YoY Final",
       "impact": "low",
-      "actual": null,
-      "forecast": "3%",
-      "previous": "5.2%"
+      "actual": "5.5%",
+      "forecast": "3.0%",
+      "previous": "4.9%"
     },
     {
       "date": "22 Dec",
