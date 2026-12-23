@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T17:29:18Z",
+  "generatedAt": "2026-12-23T20:01:41Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 125,
+  "aliasCount": 126,
   "aliases": [
     {
       "currency": "CAD",
@@ -2301,6 +2301,25 @@
           "actual_yahoo_raw": "1.22",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "-0.26"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "Dallas Fed Trimmed Mean PCE Inflation Rate",
+      "yahoo_title": "Dallas Fed PCE*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-23",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 2.4,
+          "actual_yahoo": 2.4,
+          "previous_primary": null,
+          "previous_yahoo": 2.8,
+          "actual_yahoo_raw": "2.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.8"
         }
       }
     },
