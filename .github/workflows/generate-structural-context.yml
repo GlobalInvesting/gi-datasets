@@ -78,6 +78,12 @@ jobs:
               fi
             fi
           fi
+          if [ "$SKIP" = "true" ] && [ "$(date -u +%u)" -le 5 ]; then
+            if ! python3 -c "import json,sys; from datetime import datetime,timezone; ts=json.load(open('site/ai-analysis/currency-drivers.json'))['generated_at']; sys.exit((datetime.now(timezone.utc)-datetime.fromisoformat(ts.replace('Z','+00:00'))).total_seconds()>20*3600)"; then
+              echo "currency-drivers.json is older than 20h - not skipping."
+              SKIP=false
+            fi
+          fi
           echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
 
       - name: Checkout terminal frontend (esi-core.js, the single ESI implementation)
@@ -239,3 +245,14 @@ jobs:
           done
           echo "::error::All push attempts exhausted - data from this run was not published."
           exit 1
+
+      - name: Fail the run if currency drivers were not refreshed
+        if: steps.guard.outputs.skip != 'true'
+        working-directory: site
+        run: |
+          if [ "$(date -u +%u)" -le 5 ]; then
+            if ! python3 -c "import json,sys; from datetime import datetime,timezone; ts=json.load(open('ai-analysis/currency-drivers.json'))['generated_at']; sys.exit((datetime.now(timezone.utc)-datetime.fromisoformat(ts.replace('Z','+00:00'))).total_seconds()>20*3600)"; then
+              echo "::error::currency-drivers.json was not refreshed - check the generation step for an empty AI response."
+              exit 1
+            fi
+          fi
