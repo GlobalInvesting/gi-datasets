@@ -54,6 +54,7 @@ jobs:
         env:
           SITE_DIR: .
           OHLC_FULL_REFRESH: ${{ github.event.schedule != '2,32 * * * 1-5' }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 private-scripts/fetch_ohlc.py
 
       - name: Fetch credit spread OHLC — HY/IG OAS (D1 finalization run only)
