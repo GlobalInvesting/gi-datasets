@@ -1,6 +1,6 @@
 {
-  "runTimestamp": "2026-12-22T15:42:23.942799Z",
-  "runDate": "2026-12-22",
+  "runTimestamp": "2026-12-23T10:39:56.605483Z",
+  "runDate": "2026-12-23",
   "crossCheckOk": true,
   "currencies": {
     "USD": {
@@ -21,7 +21,7 @@
       "status": "ok",
       "rate": "4",
       "source": "BoE-CSV",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "issues": []
     },
     "JPY": {
@@ -49,7 +49,7 @@
       "status": "ok",
       "rate": "0.00",
       "source": "SNB-scraping",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "issues": []
     },
     "NZD": {
@@ -67,14 +67,17 @@
       "issues": []
     },
     "SEK": {
-      "status": "cached",
-      "rate": "2.0",
-      "source": "cached-file",
+      "status": "fallback",
+      "rate": "2.00",
+      "source": "global-rates.com",
       "date": "2026-12-01",
       "issues": []
     }
   },
   "issues": [],
-  "warnings": [],
-  "overallStatus": "ok"
+  "warnings": [
+    "JPY: kept history value 1.5% over undated global-rates.com candidate 1.25% \u2014 a rate change must come from a dated source",
+    "NZD: kept history value 3.0% over undated global-rates.com candidate 2.75% \u2014 a rate change must come from a dated source"
+  ],
+  "overallStatus": "degraded_cached"
 }
