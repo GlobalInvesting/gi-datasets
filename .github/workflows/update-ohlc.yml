@@ -187,7 +187,7 @@ jobs:
             echo "Push rejected (attempt $i) — retrying in $((i * 2))s..."
             sleep $((i * 2))
           done
-          echo "⚠️  All push attempts exhausted — data will refresh on next scheduled run."
+          echo "::error::All push attempts exhausted - data from this run was not published."
           echo "pushed=false" >> "$GITHUB_OUTPUT"
-          exit 0
+          exit 1
 

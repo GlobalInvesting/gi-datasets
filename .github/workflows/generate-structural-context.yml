@@ -237,5 +237,5 @@ jobs:
             echo "Push rejected (attempt $i) — retrying in $((i * 2))s..."
             sleep $((i * 2))
           done
-          echo "⚠️  All push attempts exhausted — structural context will publish on next scheduled run."
-          exit 0
+          echo "::error::All push attempts exhausted - data from this run was not published."
+          exit 1

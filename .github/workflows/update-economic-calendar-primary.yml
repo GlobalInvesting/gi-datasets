@@ -198,9 +198,9 @@ jobs:
             echo "Push rejected (attempt $i) — retrying in $((i * 2))s..."
             sleep $((i * 2))
           done
-          echo "⚠️  All push attempts exhausted — data refreshes on next scheduled run."
+          echo "::error::All push attempts exhausted - data from this run was not published."
           echo "pushed=false" >> "$GITHUB_OUTPUT"
-          exit 0
+          exit 1
 
       - name: Dispatch calendar-actual-changed if any new actual detected
         if: steps.gate.outputs.run == 'true'
@@ -223,7 +223,7 @@ jobs:
             'hits=[ev["currency"]+":"+(ev.get("title") or ev.get("event") or "?") for ev in events if ev.get("released") and ev.get("dateISO") in window and (ev.get("actual") or "").strip()]' \
             'print(",".join(hits[:5]) if hits else "")' \
             > /tmp/check_new_actual.py
-          NEW_ACTUAL=$(python3 /tmp/check_new_actual.py 2>/dev/null || echo "")
+          NEW_ACTUAL=$(python3 /tmp/check_new_actual.py)
 
           if [ -z "${NEW_ACTUAL}" ]; then
             echo "No fresh actuals in the last 2 days — skipping dispatch."
@@ -243,7 +243,8 @@ jobs:
           if [ "${HTTP_CODE}" = "204" ]; then
             echo "Dispatch accepted (204) -- update-economic-calendar.yml will start shortly."
           else
-            echo "WARNING: dispatch to gi-datasets returned HTTP ${HTTP_CODE} -- check SCRIPTS_PAT scope/expiry."
+            echo "::error::dispatch to gi-datasets returned HTTP ${HTTP_CODE} -- check SCRIPTS_PAT scope/expiry."
+            touch /tmp/dispatch_failed
             cat /tmp/dispatch3.json 2>/dev/null || true
           fi
 
@@ -272,7 +273,7 @@ jobs:
             'open("/tmp/new_rate_dec_keys.json","w").write(json.dumps([key(ev) for ev in new]))' \
             'print(",".join(hits) if hits else "")' \
             > /tmp/check_rate_dec.py
-          RATE_DEC=$(python3 /tmp/check_rate_dec.py 2>/dev/null || echo "")
+          RATE_DEC=$(python3 /tmp/check_rate_dec.py)
 
           if [ -z "${RATE_DEC}" ]; then
             echo "No NEW Interest Rate Decision actuals since the last dispatch — skipping."
@@ -293,7 +294,8 @@ jobs:
             echo "Dispatch accepted (204) -- update-rates.yml will start shortly."
             echo "1" > /tmp/cb_dispatch_ok
           else
-            echo "WARNING: dispatch to globalinvesting-scripts returned HTTP ${HTTP_CODE_1} -- check SCRIPTS_PAT scope/expiry."
+            echo "::error::dispatch to globalinvesting-scripts returned HTTP ${HTTP_CODE_1} -- check SCRIPTS_PAT scope/expiry."
+            touch /tmp/dispatch_failed
             cat /tmp/dispatch1.json 2>/dev/null || true
           fi
 
@@ -307,7 +309,8 @@ jobs:
           if [ "${HTTP_CODE_2}" = "204" ]; then
             echo "Dispatch accepted (204) -- workflow_meetings.yml will start shortly."
           else
-            echo "WARNING: dispatch to globalinvesting-engine returned HTTP ${HTTP_CODE_2} -- check PAT_TOKEN scope/expiry."
+            echo "::error::dispatch to globalinvesting-engine returned HTTP ${HTTP_CODE_2} -- check PAT_TOKEN scope/expiry."
+            touch /tmp/dispatch_failed
             cat /tmp/dispatch2.json 2>/dev/null || true
           fi
 
@@ -358,3 +361,11 @@ jobs:
             sleep $((i * 2))
           done
           echo "WARNING: could not persist dispatch log after 3 attempts — a duplicate dispatch is possible on the next matching run, not a data-loss risk."
+
+      - name: Fail the run if a downstream dispatch was rejected
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          if [ -f /tmp/dispatch_failed ]; then
+            echo "::error::At least one downstream dispatch was rejected - dependent data was not refreshed."
+            exit 1
+          fi
