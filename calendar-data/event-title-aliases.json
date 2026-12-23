@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T14:11:54Z",
+  "generatedAt": "2026-12-23T17:29:18Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 124,
+  "aliasCount": 125,
   "aliases": [
     {
       "currency": "CAD",
@@ -249,25 +249,6 @@
           "actual_yahoo_raw": "0",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Cleveland Fed Median CPI m/m",
-      "yahoo_title": "Cleveland Fed CPI*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-10",
-          "forecast_primary": 0.3,
-          "forecast_yahoo": null,
-          "actual_primary": 0.3,
-          "actual_yahoo": 0.3,
-          "previous_primary": 0.3,
-          "previous_yahoo": 0.3,
-          "actual_yahoo_raw": "0.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.3"
         }
       }
     },
@@ -2282,6 +2263,44 @@
           "actual_yahoo_raw": "0.2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "-0.3"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States New Home Sales m/m",
+      "yahoo_title": "New Home Sales Chg MM",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-23",
+          "forecast_primary": 0.7,
+          "forecast_yahoo": null,
+          "actual_primary": -11.1,
+          "actual_yahoo": -11.1,
+          "previous_primary": 14.2,
+          "previous_yahoo": 14.2,
+          "actual_yahoo_raw": "-11.1",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "14.2"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States EIA Refinery Utilization Rate Change",
+      "yahoo_title": "EIA Wkly Crude Cushing*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-23",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 1.2,
+          "actual_yahoo": 1.22,
+          "previous_primary": null,
+          "previous_yahoo": -0.26,
+          "actual_yahoo_raw": "1.22",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-0.26"
         }
       }
     },
