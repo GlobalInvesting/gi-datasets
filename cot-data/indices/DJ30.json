@@ -1,21 +1,21 @@
 {
-  "netPosition": 6134,
-  "longPositions": 17241,
-  "shortPositions": 11107,
+  "netPosition": 7732,
+  "longPositions": 13378,
+  "shortPositions": 5646,
   "positionCategory": "Leveraged Funds (speculative)",
   "secondaryCategory": "Asset Manager/Institutional",
   "tertiaryCategory": "Dealer/Intermediary",
   "assetClass": "equityIndex",
   "displayName": "Dow Jones Industrial Average",
-  "openInterestTotal": 105170,
+  "openInterestTotal": 75788,
   "contractMultiplier": 5,
   "contractUnit": "USD",
-  "assetManagerNet": 1706,
-  "assetManagerLong": 16840,
-  "assetManagerShort": 15134,
-  "dealerNet": -11448,
-  "dealerLong": 39155,
-  "dealerShort": 50603,
+  "assetManagerNet": -2040,
+  "assetManagerLong": 11762,
+  "assetManagerShort": 13802,
+  "dealerNet": -8132,
+  "dealerLong": 34872,
+  "dealerShort": 43004,
   "history": [
     {
       "weekEnding": "2016-12-27",
@@ -5738,17 +5738,6 @@
       "openInterestTotal": 94873
     },
     {
-      "weekEnding": "2026-12-14",
-      "levNet": 5275,
-      "levLong": 15428,
-      "levShort": 10153,
-      "assetManagerNet": 1180,
-      "dealerNet": -8823,
-      "dealerLong": 42141,
-      "dealerShort": 50964,
-      "openInterestTotal": 99176
-    },
-    {
       "weekEnding": "2026-12-16",
       "levNet": 6134,
       "levLong": 17241,
@@ -5758,12 +5747,23 @@
       "dealerLong": 39155,
       "dealerShort": 50603,
       "openInterestTotal": 105170
+    },
+    {
+      "weekEnding": "2026-12-21",
+      "levNet": 7732,
+      "levLong": 13378,
+      "levShort": 5646,
+      "assetManagerNet": -2040,
+      "dealerNet": -8132,
+      "dealerLong": 34872,
+      "dealerShort": 43004,
+      "openInterestTotal": 75788
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/financial_lof.htm",
-  "reportDate": "2026-12-22",
-  "lastUpdate": "2026-12-22",
-  "weekEnding": "2026-12-16"
+  "reportDate": "2026-12-24",
+  "lastUpdate": "2026-12-24",
+  "weekEnding": "2026-12-21"
 }

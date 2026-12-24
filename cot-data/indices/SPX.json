@@ -1,21 +1,21 @@
 {
-  "netPosition": -154565,
-  "longPositions": 277189,
-  "shortPositions": 431754,
+  "netPosition": -360673,
+  "longPositions": 131886,
+  "shortPositions": 492559,
   "positionCategory": "Leveraged Funds (speculative)",
   "secondaryCategory": "Asset Manager/Institutional",
   "tertiaryCategory": "Dealer/Intermediary",
   "assetClass": "equityIndex",
   "displayName": "S&P 500",
-  "openInterestTotal": 3871751,
+  "openInterestTotal": 2771868,
   "contractMultiplier": 50,
   "contractUnit": "USD",
-  "assetManagerNet": 891394,
-  "assetManagerLong": 1123432,
-  "assetManagerShort": 232038,
-  "dealerNet": -901009,
-  "dealerLong": 177428,
-  "dealerShort": 1078437,
+  "assetManagerNet": 905401,
+  "assetManagerLong": 1109066,
+  "assetManagerShort": 203665,
+  "dealerNet": -645800,
+  "dealerLong": 143975,
+  "dealerShort": 789775,
   "history": [
     {
       "weekEnding": "2022-02-08",
@@ -2801,17 +2801,6 @@
       "openInterestTotal": 3197993
     },
     {
-      "weekEnding": "2026-12-14",
-      "levNet": -150699,
-      "levLong": 282818,
-      "levShort": 433517,
-      "assetManagerNet": 891273,
-      "dealerNet": -893567,
-      "dealerLong": 172393,
-      "dealerShort": 1065960,
-      "openInterestTotal": 3677016
-    },
-    {
       "weekEnding": "2026-12-16",
       "levNet": -154565,
       "levLong": 277189,
@@ -2821,12 +2810,23 @@
       "dealerLong": 177428,
       "dealerShort": 1078437,
       "openInterestTotal": 3871751
+    },
+    {
+      "weekEnding": "2026-12-21",
+      "levNet": -360673,
+      "levLong": 131886,
+      "levShort": 492559,
+      "assetManagerNet": 905401,
+      "dealerNet": -645800,
+      "dealerLong": 143975,
+      "dealerShort": 789775,
+      "openInterestTotal": 2771868
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/financial_lof.htm",
-  "reportDate": "2026-12-22",
-  "lastUpdate": "2026-12-22",
-  "weekEnding": "2026-12-16"
+  "reportDate": "2026-12-24",
+  "lastUpdate": "2026-12-24",
+  "weekEnding": "2026-12-21"
 }
