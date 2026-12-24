@@ -1,5 +1,5 @@
 {
-  "runTimestamp": "2026-12-24T15:34:15.731368Z",
+  "runTimestamp": "2026-12-24T17:08:41.577802Z",
   "runDate": "2026-12-24",
   "crossCheckOk": true,
   "currencies": {
@@ -11,9 +11,9 @@
       "issues": []
     },
     "EUR": {
-      "status": "ok",
+      "status": "cached",
       "rate": "2.9",
-      "source": "ECB-HTML-DFR+spread",
+      "source": "cached-file",
       "date": "2026-12-24",
       "issues": []
     },
@@ -39,10 +39,10 @@
       "issues": []
     },
     "AUD": {
-      "status": "ok",
+      "status": "fallback",
       "rate": "4.85",
-      "source": "RBA-HTML",
-      "date": "2026-12-09",
+      "source": "global-rates.com",
+      "date": "2026-12-01",
       "issues": []
     },
     "CHF": {
@@ -76,6 +76,7 @@
   },
   "issues": [],
   "warnings": [
+    "EUR: kept cached 2026-12-24 value over older ECB-SDMX candidate (2026-12-23) \u2014 likely a laggy fallback source",
     "JPY: kept history value 1.5% over undated global-rates.com candidate 1.25% \u2014 a rate change must come from a dated source",
     "NZD: kept history value 3.0% over undated global-rates.com candidate 2.75% \u2014 a rate change must come from a dated source"
   ],
