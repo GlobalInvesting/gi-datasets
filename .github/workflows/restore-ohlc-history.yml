@@ -1,0 +1,52 @@
+name: Restore OHLC History (manual)
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: update-ohlc
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: actions/checkout@v6
+        with:
+          repository: GlobalInvesting/globalinvesting-scripts
+          token: ${{ secrets.SCRIPTS_PAT }}
+          path: private-scripts
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Restore, commit and push
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 private-scripts/restore_ohlc_history.py .
+            git add ohlc-data/
+            if git diff --staged --quiet; then
+              echo "Nothing to restore."
+              exit 0
+            fi
+            git commit -q -m "Restore OHLC bars from repository history"
+            if git push origin main; then
+              exit 0
+            fi
+            sleep $((i * 2))
+          done
+          echo "::error::All push attempts exhausted - restored bars were not published."
+          exit 1
