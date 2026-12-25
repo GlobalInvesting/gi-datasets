@@ -1,29 +1,10 @@
 {
-  "generatedAt": "2026-12-24T20:04:19Z",
+  "generatedAt": "2026-12-25T01:36:39Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
   "aliasCount": 121,
   "aliases": [
-    {
-      "currency": "CAD",
-      "primary_title": "Canada Labor Productivity q/q",
-      "yahoo_title": "Labor Productivity Rate",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-03",
-          "forecast_primary": 0.2,
-          "forecast_yahoo": null,
-          "actual_primary": -0.6,
-          "actual_yahoo": -0.6,
-          "previous_primary": 1.0,
-          "previous_yahoo": 1.0,
-          "actual_yahoo_raw": "-0.6",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "1"
-        }
-      }
-    },
     {
       "currency": "EUR",
       "primary_title": "Greece GDP Growth Rate QoQ",
@@ -211,25 +192,6 @@
           "actual_yahoo_raw": "0",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0"
-        }
-      }
-    },
-    {
-      "currency": "NZD",
-      "primary_title": "New Zealand BusinessNZ Manufacturing Index",
-      "yahoo_title": "Manufacturing PMI",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-10",
-          "forecast_primary": 57.1,
-          "forecast_yahoo": null,
-          "actual_primary": 54.1,
-          "actual_yahoo": 54.1,
-          "previous_primary": 54.9,
-          "previous_yahoo": 54.9,
-          "actual_yahoo_raw": "54.1",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "54.9"
         }
       }
     },
@@ -2225,6 +2187,44 @@
           "actual_yahoo_raw": "2.4",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "2.8"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Unemployment Rate",
+      "yahoo_title": "Unemployment Rate",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-24",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 2.5,
+          "actual_yahoo": 2.5,
+          "previous_primary": null,
+          "previous_yahoo": 2.4,
+          "actual_yahoo_raw": "2.5",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2.4"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Jobs to Applicants Ratio",
+      "yahoo_title": "Jobs/Applicants Ratio",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-24",
+          "forecast_primary": 1.19,
+          "forecast_yahoo": null,
+          "actual_primary": 1.2,
+          "actual_yahoo": 1.2,
+          "previous_primary": 1.19,
+          "previous_yahoo": 1.19,
+          "actual_yahoo_raw": "1.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "1.19"
         }
       }
     },
