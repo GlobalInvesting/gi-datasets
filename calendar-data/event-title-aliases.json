@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T01:36:39Z",
+  "generatedAt": "2026-12-25T14:10:46Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 121,
+  "aliasCount": 116,
   "aliases": [
     {
       "currency": "EUR",
@@ -192,82 +192,6 @@
           "actual_yahoo_raw": "0",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Industrial Production YoY",
-      "yahoo_title": "Industrial Output YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-11",
-          "forecast_primary": 1.4,
-          "forecast_yahoo": null,
-          "actual_primary": 1.8,
-          "actual_yahoo": 1.8,
-          "previous_primary": 3.1,
-          "previous_yahoo": 3.1,
-          "actual_yahoo_raw": "1.8",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "3.1"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Industrial Production MoM",
-      "yahoo_title": "Industrial Output MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-11",
-          "forecast_primary": 0.0,
-          "forecast_yahoo": null,
-          "actual_primary": 0.3,
-          "actual_yahoo": 0.3,
-          "previous_primary": 0.3,
-          "previous_yahoo": 0.3,
-          "actual_yahoo_raw": "0.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.3"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Manufacturing Production YoY",
-      "yahoo_title": "Manufacturing Output YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-11",
-          "forecast_primary": 3.9,
-          "forecast_yahoo": null,
-          "actual_primary": 3.6,
-          "actual_yahoo": 3.6,
-          "previous_primary": 4.4,
-          "previous_yahoo": 4.4,
-          "actual_yahoo_raw": "3.6",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "4.4"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Manufacturing Production MoM",
-      "yahoo_title": "Manufacturing Output MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-11",
-          "forecast_primary": -0.1,
-          "forecast_yahoo": null,
-          "actual_primary": -0.4,
-          "actual_yahoo": -0.4,
-          "previous_primary": 0.7,
-          "previous_yahoo": 0.7,
-          "actual_yahoo_raw": "-0.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.7"
         }
       }
     },
@@ -1185,25 +1109,6 @@
     },
     {
       "currency": "USD",
-      "primary_title": "United States Import Price Index m/m",
-      "yahoo_title": "Import Prices MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 1.6,
-          "forecast_yahoo": null,
-          "actual_primary": 0.8,
-          "actual_yahoo": 0.8,
-          "previous_primary": 1.1,
-          "previous_yahoo": 1.1,
-          "actual_yahoo_raw": "0.8",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "1.1"
-        }
-      }
-    },
-    {
-      "currency": "USD",
       "primary_title": "United States Export Price Index m/m",
       "yahoo_title": "Export Prices MM",
       "evidence": {
@@ -1216,25 +1121,6 @@
           "previous_primary": 1.1,
           "previous_yahoo": 1.1,
           "actual_yahoo_raw": "-0.7",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "1.1"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Import Price Index excl. Petroleum m/m",
-      "yahoo_title": "Import Prices MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 0.7,
-          "forecast_yahoo": null,
-          "actual_primary": 0.8,
-          "actual_yahoo": 0.8,
-          "previous_primary": 0.8,
-          "previous_yahoo": 1.1,
-          "actual_yahoo_raw": "0.8",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "1.1"
         }
@@ -1617,25 +1503,6 @@
           "actual_yahoo_raw": "2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "2"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom CBI Industrial Trends Orders",
-      "yahoo_title": "CBI Trends - Orders",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": -13.0,
-          "forecast_yahoo": null,
-          "actual_primary": -15.0,
-          "actual_yahoo": -15.0,
-          "previous_primary": -12.0,
-          "previous_yahoo": -12.0,
-          "actual_yahoo_raw": "-15",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-12"
         }
       }
     },
@@ -2225,6 +2092,44 @@
           "actual_yahoo_raw": "1.2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "1.19"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Construction Orders y/y",
+      "yahoo_title": "Construction Orders YY*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-25",
+          "forecast_primary": 24.4,
+          "forecast_yahoo": null,
+          "actual_primary": 24.2,
+          "actual_yahoo": 24.2,
+          "previous_primary": 39.9,
+          "previous_yahoo": 39.9,
+          "actual_yahoo_raw": "24.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "39.9"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Housing Starts y/y",
+      "yahoo_title": "Housing Starts YY*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-25",
+          "forecast_primary": 2.0,
+          "forecast_yahoo": null,
+          "actual_primary": 4.9,
+          "actual_yahoo": 4.9,
+          "previous_primary": -10.0,
+          "previous_yahoo": -10.0,
+          "actual_yahoo_raw": "4.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-10"
         }
       }
     },
