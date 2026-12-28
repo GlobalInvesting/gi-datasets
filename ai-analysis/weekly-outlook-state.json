@@ -1,7 +1,306 @@
 {
   "_schema": 2,
-  "_week_of": "2026-12-21",
+  "_week_of": "2026-12-28",
   "snapshot": {
+    "AUD/JPY": {
+      "close": 105.61,
+      "position": "above_sma20_below_sma50_below_sma200",
+      "carry_bp": 337,
+      "cot": {
+        "AUD": 54.5,
+        "JPY": 43.2
+      }
+    },
+    "AUD/USD": {
+      "close": 0.6526,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 66,
+      "cot": {
+        "AUD": 54.5
+      }
+    },
+    "EUR/CHF": {
+      "close": 0.9223,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 274,
+      "cot": {
+        "EUR": 26.8,
+        "CHF": 27.1
+      }
+    },
+    "EUR/GBP": {
+      "close": 0.8366,
+      "position": "above_sma20_above_sma50_below_sma200",
+      "carry_bp": -129,
+      "cot": {
+        "EUR": 26.8,
+        "GBP": 45.8
+      }
+    },
+    "GBP/CHF": {
+      "close": 1.1044,
+      "position": "below_sma20_above_sma50_above_sma200",
+      "carry_bp": 402,
+      "cot": {
+        "GBP": 45.8,
+        "CHF": 27.1
+      }
+    },
+    "GBP/AUD": {
+      "close": 1.962,
+      "position": "below_sma20_above_sma50_above_sma200",
+      "carry_bp": -87,
+      "cot": {
+        "GBP": 45.8,
+        "AUD": 54.5
+      }
+    },
+    "EUR/AUD": {
+      "close": 1.6395,
+      "position": "below_sma20_above_sma50_above_sma200",
+      "carry_bp": -215,
+      "cot": {
+        "EUR": 26.8,
+        "AUD": 54.5
+      }
+    },
+    "EUR/USD": {
+      "close": 1.0711,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": -149,
+      "cot": {
+        "EUR": 26.8
+      }
+    },
+    "NZD/USD": {
+      "close": 0.5395,
+      "position": "above_sma20_below_sma50_below_sma200",
+      "carry_bp": -119,
+      "cot": {
+        "NZD": 29.7
+      }
+    },
+    "USD/CHF": {
+      "close": 0.8611,
+      "position": "above_sma20_above_sma50_above_sma200",
+      "carry_bp": 423,
+      "cot": {
+        "CHF": 27.1
+      }
+    },
+    "EUR/NZD": {
+      "close": 1.9816,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": -30,
+      "cot": {
+        "EUR": 26.8,
+        "NZD": 29.7
+      }
+    },
+    "USD/CAD": {
+      "close": 1.4341,
+      "position": "below_sma20_above_sma50_above_sma200",
+      "carry_bp": 137,
+      "cot": {
+        "CAD": 31.8
+      }
+    },
+    "GBP/USD": {
+      "close": 1.2779,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": -21,
+      "cot": {
+        "GBP": 45.8
+      }
+    },
+    "GBP/JPY": {
+      "close": 207.161,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 251,
+      "cot": {
+        "GBP": 45.8,
+        "JPY": 43.2
+      }
+    },
+    "CHF/JPY": {
+      "close": 187.815,
+      "position": "above_sma20_below_sma50_below_sma200",
+      "carry_bp": -152,
+      "cot": {
+        "CHF": 27.1,
+        "JPY": 43.2
+      }
+    },
+    "USD/JPY": {
+      "close": 161.8,
+      "position": "above_sma20_above_sma50_above_sma200",
+      "carry_bp": 271,
+      "cot": {
+        "JPY": 43.2
+      }
+    },
+    "GBP/NZD": {
+      "close": 2.3709,
+      "position": "below_sma20_below_sma50_above_sma200",
+      "carry_bp": 98,
+      "cot": {
+        "GBP": 45.8,
+        "NZD": 29.7
+      }
+    },
+    "AUD/CHF": {
+      "close": 0.5628,
+      "position": "above_sma20_below_sma50_below_sma200",
+      "carry_bp": 489,
+      "cot": {
+        "AUD": 54.5,
+        "CHF": 27.1
+      }
+    },
+    "CAD/JPY": {
+      "close": 112.86,
+      "position": "above_sma20_above_sma50_below_sma200",
+      "carry_bp": 134,
+      "cot": {
+        "CAD": 31.8,
+        "JPY": 43.2
+      }
+    },
+    "GBP/CAD": {
+      "close": 1.8355,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 116,
+      "cot": {
+        "GBP": 45.8,
+        "CAD": 31.8
+      }
+    },
+    "EUR/CAD": {
+      "close": 1.5339,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": -12,
+      "cot": {
+        "EUR": 26.8,
+        "CAD": 31.8
+      }
+    },
+    "AUD/CAD": {
+      "close": 0.9346,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 203,
+      "cot": {
+        "AUD": 54.5,
+        "CAD": 31.8
+      }
+    },
+    "EUR/JPY": {
+      "close": 172.8,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 122,
+      "cot": {
+        "EUR": 26.8,
+        "JPY": 43.2
+      }
+    },
+    "AUD/NZD": {
+      "close": 1.2077,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 185,
+      "cot": {
+        "AUD": 54.5,
+        "NZD": 29.7
+      }
+    },
+    "NZD/CHF": {
+      "close": 0.4657,
+      "position": "above_sma20_above_sma50_above_sma200",
+      "carry_bp": 304,
+      "cot": {
+        "NZD": 29.7,
+        "CHF": 27.1
+      }
+    },
+    "NZD/CAD": {
+      "close": 0.7739,
+      "position": "above_sma20_below_sma50_below_sma200",
+      "carry_bp": 18,
+      "cot": {
+        "NZD": 29.7,
+        "CAD": 31.8
+      }
+    },
+    "CAD/CHF": {
+      "close": 0.6016,
+      "position": "above_sma20_above_sma50_above_sma200",
+      "carry_bp": 286,
+      "cot": {
+        "CAD": 31.8,
+        "CHF": 27.1
+      }
+    },
+    "NZD/JPY": {
+      "close": 86.633,
+      "position": "below_sma20_below_sma50_below_sma200",
+      "carry_bp": 152,
+      "cot": {
+        "NZD": 29.7,
+        "JPY": 43.2
+      }
+    },
+    "_cb": {
+      "USD": {
+        "prob": 100,
+        "bias": "hike",
+        "next_meeting_iso": "2027-01-27"
+      },
+      "EUR": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-02-04"
+      },
+      "GBP": {
+        "prob": 81,
+        "bias": "hike",
+        "next_meeting_iso": "2027-02-04"
+      },
+      "JPY": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-01-22"
+      },
+      "AUD": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-02-09"
+      },
+      "NZD": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-02-10"
+      },
+      "CAD": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-01-27"
+      },
+      "CHF": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-03-18"
+      },
+      "NOK": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-01-21"
+      },
+      "SEK": {
+        "prob": null,
+        "bias": "hold",
+        "next_meeting_iso": "2027-02-03"
+      }
+    }
+  },
+  "baseline": {
     "GBP/USD": {
       "close": 1.2764,
       "position": "below_sma20_below_sma50_below_sma200",
@@ -297,305 +596,6 @@
         "prob": null,
         "bias": "hold",
         "next_meeting_iso": "2027-02-03"
-      }
-    }
-  },
-  "baseline": {
-    "GBP/JPY": {
-      "close": 208.397,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 275,
-      "cot": {
-        "GBP": 49.6,
-        "JPY": 48.3
-      }
-    },
-    "EUR/GBP": {
-      "close": 0.835,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": -154,
-      "cot": {
-        "EUR": 27.7,
-        "GBP": 49.6
-      }
-    },
-    "EUR/JPY": {
-      "close": 174.016,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 121,
-      "cot": {
-        "EUR": 27.7,
-        "JPY": 48.3
-      }
-    },
-    "AUD/JPY": {
-      "close": 105.271,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 362,
-      "cot": {
-        "AUD": 48.9,
-        "JPY": 48.3
-      }
-    },
-    "EUR/CHF": {
-      "close": 0.9306,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": 248,
-      "cot": {
-        "EUR": 27.7,
-        "CHF": 28.0
-      }
-    },
-    "EUR/AUD": {
-      "close": 1.653,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": -241,
-      "cot": {
-        "EUR": 27.7,
-        "AUD": 48.9
-      }
-    },
-    "USD/JPY": {
-      "close": 161.39,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": 292,
-      "cot": {
-        "JPY": 48.3
-      }
-    },
-    "GBP/NZD": {
-      "close": 2.3991,
-      "position": "below_sma20_above_sma50_above_sma200",
-      "carry_bp": 99,
-      "cot": {
-        "GBP": 49.6,
-        "NZD": 27.1
-      }
-    },
-    "GBP/AUD": {
-      "close": 1.9796,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": -86,
-      "cot": {
-        "GBP": 49.6,
-        "AUD": 48.9
-      }
-    },
-    "EUR/NZD": {
-      "close": 2.0031,
-      "position": "below_sma20_above_sma50_above_sma200",
-      "carry_bp": -56,
-      "cot": {
-        "EUR": 27.7,
-        "NZD": 27.1
-      }
-    },
-    "GBP/CHF": {
-      "close": 1.1145,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": 403,
-      "cot": {
-        "GBP": 49.6,
-        "CHF": 28.0
-      }
-    },
-    "GBP/USD": {
-      "close": 1.2913,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": -16,
-      "cot": {
-        "GBP": 49.6
-      }
-    },
-    "EUR/USD": {
-      "close": 1.0785,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": -171,
-      "cot": {
-        "EUR": 27.7
-      }
-    },
-    "EUR/CAD": {
-      "close": 1.5503,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": -31,
-      "cot": {
-        "EUR": 27.7,
-        "CAD": 26.9
-      }
-    },
-    "CAD/JPY": {
-      "close": 112.235,
-      "position": "above_sma20_above_sma50_below_sma200",
-      "carry_bp": 152,
-      "cot": {
-        "CAD": 26.9,
-        "JPY": 48.3
-      }
-    },
-    "CHF/JPY": {
-      "close": 186.973,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": -127,
-      "cot": {
-        "CHF": 28.0,
-        "JPY": 48.3
-      }
-    },
-    "GBP/CAD": {
-      "close": 1.8565,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 124,
-      "cot": {
-        "GBP": 49.6,
-        "CAD": 26.9
-      }
-    },
-    "NZD/JPY": {
-      "close": 86.852,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 177,
-      "cot": {
-        "NZD": 27.1,
-        "JPY": 48.3
-      }
-    },
-    "NZD/CHF": {
-      "close": 0.4645,
-      "position": "above_sma20_above_sma50_below_sma200",
-      "carry_bp": 304,
-      "cot": {
-        "NZD": 27.1,
-        "CHF": 28.0
-      }
-    },
-    "AUD/USD": {
-      "close": 0.6527,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 70,
-      "cot": {
-        "AUD": 48.9
-      }
-    },
-    "USD/CAD": {
-      "close": 1.4379,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": 140,
-      "cot": {
-        "CAD": 26.9
-      }
-    },
-    "AUD/NZD": {
-      "close": 1.2119,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 185,
-      "cot": {
-        "AUD": 48.9,
-        "NZD": 27.1
-      }
-    },
-    "USD/CHF": {
-      "close": 0.8631,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": 419,
-      "cot": {
-        "CHF": 28.0
-      }
-    },
-    "AUD/CHF": {
-      "close": 0.563,
-      "position": "above_sma20_below_sma50_below_sma200",
-      "carry_bp": 489,
-      "cot": {
-        "AUD": 48.9,
-        "CHF": 28.0
-      }
-    },
-    "NZD/CAD": {
-      "close": 0.7738,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 25,
-      "cot": {
-        "NZD": 27.1,
-        "CAD": 26.9
-      }
-    },
-    "AUD/CAD": {
-      "close": 0.9378,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": 210,
-      "cot": {
-        "AUD": 48.9,
-        "CAD": 26.9
-      }
-    },
-    "NZD/USD": {
-      "close": 0.5384,
-      "position": "below_sma20_below_sma50_below_sma200",
-      "carry_bp": -115,
-      "cot": {
-        "NZD": 27.1
-      }
-    },
-    "CAD/CHF": {
-      "close": 0.6002,
-      "position": "above_sma20_above_sma50_above_sma200",
-      "carry_bp": 279,
-      "cot": {
-        "CAD": 26.9,
-        "CHF": 28.0
-      }
-    },
-    "_cb": {
-      "USD": {
-        "prob": 87,
-        "bias": "hike",
-        "next_meeting_iso": "2027-01-27"
-      },
-      "EUR": {
-        "prob": 80,
-        "bias": "hike",
-        "next_meeting_iso": "2026-12-17"
-      },
-      "GBP": {
-        "prob": 81,
-        "bias": "hike",
-        "next_meeting_iso": "2026-12-17"
-      },
-      "JPY": {
-        "prob": 83,
-        "bias": "hike",
-        "next_meeting_iso": "2026-12-18"
-      },
-      "AUD": {
-        "prob": null,
-        "bias": "hold",
-        "next_meeting_iso": "2027-02-09"
-      },
-      "NZD": {
-        "prob": 46,
-        "bias": "hike",
-        "next_meeting_iso": "2027-02-10"
-      },
-      "CAD": {
-        "prob": 100,
-        "bias": "hike",
-        "next_meeting_iso": "2027-01-27"
-      },
-      "CHF": {
-        "prob": 48,
-        "bias": "hike",
-        "next_meeting_iso": "2027-03-18"
-      },
-      "NOK": {
-        "prob": null,
-        "bias": "hold",
-        "next_meeting_iso": "2026-12-17"
-      },
-      "SEK": {
-        "prob": 100,
-        "bias": "cut",
-        "next_meeting_iso": "2026-12-16"
       }
     }
   }
