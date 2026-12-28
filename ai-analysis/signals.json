@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T17:55:48Z",
+  "generated_at": "2026-12-28T22:02:16Z",
   "signals": [
     {
-      "time": "17:52",
+      "time": "21:58",
       "priority": "critical",
-      "title": "USD/JPY — Intervention Risk + Extreme Options Skew",
-      "text": "USD/JPY prints at 162.67, extending above its SMA20 at 161.32 and SMA50 at 159.66 within an intact uptrend. A 271bp OIS carry advantage (SOFR 4.19% vs TONA 1.48%) and Fed 4.25% vs BoJ 1.50% continue to underpin the dollar. However, spot holds well past 160.00, the primary threshold that previously triggered official Japanese currency management. The options market displays defensive positioning, with USD/JPY 1M 25-delta risk reversal at -1.59 indicating heavy put skew alongside elevated 3.0-point volatility risk premium (IV 6.8% vs HV30 3.8%). With VIX at 15.9 confirming normal volatility rather than a flight to safety, spot strength is carry-driven, but downside skew underscores heightened asymmetric risk of official intervention above 162.00. Trade bias: Long USD/JPY, carry-supported but constrained by intervention risk. Catalyst: next BoJ meeting (mkt: 100% hold priced). Risk: Japanese Ministry of Finance conducts coordinated market intervention, driving spot below the SMA20 at 161.32.",
+      "title": "USD/JPY — Carry Premium + Options Hedging Skew",
+      "text": "USD/JPY trades at 162.76, advancing through the prior 10-day closing high and holding above its SMA20/50/200 cluster at 161.47, 159.75, and 159.35. A 275bp policy rate gap between Fed 4.25% and BoJ 1.50% yields a +271bp OIS carry premium favoring USD, keeping spot firmly bid while 160.00 marks the historical threshold for verbal intervention warnings. Options markets reflect acute hedging against an intervention-driven pullback, with 25d risk reversals at −1.59 indicating significant put skew alongside an elevated vol risk premium of +2.9% as 1M IV at 6.8% trades well above HV30 of 3.9%. JPY COT Leveraged Funds net short stands at −25,129 contracts, leaving speculative short interest exposed if official authorities step in. Correlation between USD/JPY and VIX sits at −0.300 against a 252-day norm of +0.245 (z = −1.55σ), showing typical carry dynamics persisting despite elevated bond market implied volatility. Trade bias: Long USD/JPY; carry advantage sustains upside while below verbal escalation thresholds. Catalyst: next BoJ meeting — hold bias priced. Risk: BoJ or Ministry of Finance delivers coordinated physical currency intervention.",
       "evidence": [
+        "Fed 4.25% vs BoJ 1.5% — 275bp",
         "USD/JPY 25d RR: -1.59 put skew",
-        "USD/JPY VRP: +3.0% (IV 6.8% vs HV30 3.8%)",
-        "Fed 4.25% vs BoJ 1.5% — 275bp"
+        "USD/JPY VRP: +2.9% (IV 6.8% vs HV30 3.9%)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -18,41 +18,54 @@
         "direction": 1,
         "supports": [
           "technical regime points with the stated direction",
-          "fundamental votes point with it"
+          "fundamental votes point with it",
+          "price moved 1.1 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
           "bias": "Bullish",
           "conviction": "low",
           "technical_alignment": "aligned",
-          "asof": "2026-12-25"
+          "asof": "2026-12-28"
         }
       }
     },
     {
-      "time": "17:48",
+      "time": "21:55",
       "priority": "warning",
-      "title": "JPY — G10 Outperformance + Carry Deficit",
-      "text": "JPY registers as the persistent underperformer across G10 currencies over the trailing week, averaging -0.525% across 7 pairs to meet the outperformance trigger. Widening yield differentials remain the primary driver, with JP 10Y JGBs at 2.72% leaving a -229bp point-in-time spread against US 10Y yields at 5.01%. Cross-currency carry further penalizes the yen, highlighted by GBP/JPY where BoE 4.0% vs BoJ 1.50% provides a +250bp carry premium favoring the pound as spot trades at 207.53. In addition, real policy rates remain deeply negative in Japan at -1.90% (policy rate 1.50% minus 3.40% inflation expectations), eroding structural yield appeal. Downside momentum in the yen persists across crosses until global rate differentials compress. Trade bias: Bearish JPY across major crosses, driven by structural carry deficits. Catalyst: next BoJ meeting (mkt: 100% hold priced). Risk: Sharp compression in sovereign yield spreads against US Treasuries triggers broad carry liquidation.",
+      "title": "GBP/JPY — G10 Bilateral Theme + Carry",
+      "text": "GBP/JPY trades at 207.89 as the weekly G10 strength scorecard identifies a clear bilateral divergence between GBP and JPY. The 1.000% leader-to-laggard spread reflects GBP outperforming at +0.342% across 4 pairs while JPY lags at −0.657% across 7 pairs. The widening divergence is structurally anchored by a +250bp rate differential between BoE 4.00% and BoJ 1.50%, generating a +251bp OIS carry advantage for GBP. BoE meeting bias points toward another rate hike while the BoJ remains on hold, reinforcing yield support for the cross. However, the ESI divergence between GBP at −5.4 and JPY at −1.4 suggests domestic UK economic momentum provides limited independent fundamental backing. Trade bias: Bullish GBP/JPY; carry differential favors continued divergence. Catalyst: next BoJ meeting — hold bias priced. Risk: BoJ shifts forward guidance toward accelerated rate normalization.",
       "evidence": [
-        "JPY 1W avg: -0.525% (n=7)",
-        "BoE 4.0% vs BoJ 1.5% — 250bp",
-        "JPY real policy rate: -1.90%"
+        "GBP 1W avg: +0.342% (n=4)",
+        "JPY 1W avg: -0.657% (n=7)",
+        "G10 spread: 1.000%"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "unparsed"
+        "verdict": "caution",
+        "pair": "GBP/JPY",
+        "direction": 1,
+        "supports": [],
+        "conflicts": [
+          "technical regime (pullback) points against the stated direction"
+        ],
+        "read": {
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
+          "asof": "2026-12-28"
+        }
       }
     },
     {
-      "time": "17:45",
+      "time": "21:52",
       "priority": "warning",
-      "title": "EUR/USD — Crowded Short + Floor Test",
-      "text": "EUR/USD trades at 1.0670, holding below its downward-sloping SMA20 at 1.0776 and SMA50 at 1.0974 with lower swing highs and lows intact. CFTC positioning shows Leveraged Funds net short -123,141 contracts, located at the 2nd percentile of its 52-week historical distribution (z = -1.79σ) to confirm an extremely crowded institutional short. A Fed 4.25% vs ECB 2.75% rate differential yields a 150bp carry advantage favoring the dollar (149bp on an OIS SOFR-€STR basis), which sustains the downtrend. However, with spot testing support at 1.0662 and positioning stretched near annual extremes, short-covering sensitivity is elevated on any pause in dollar momentum. Desk flows indicate downside trend integrity while below 1.0776, but reward-to-risk for initiating fresh shorts deteriorates at these levels. Trade bias: Bearish EUR/USD, constrained by crowded speculative positioning. Catalyst: Spain CPI y/y release. Risk: Daily close above the SMA20 at 1.0776 triggers short covering toward 1.0974.",
+      "title": "EUR/USD — Crowded Short + Rate Differential",
+      "text": "EUR/USD trades at 1.0670, holding below its downward-sloping SMA20, SMA50, and SMA200 cluster at 1.0765, 1.0963, and 1.1393. CFTC data shows speculative positioning stretched, with Leveraged Funds net short −123,141 contracts, placing EUR at the 2nd percentile of its 52-week range (z = −1.79σ) after a WoW reduction of −3,511 contracts. Structural downward pressure remains anchored by monetary divergence, as Fed 4.25% vs ECB 2.75% provides a +150bp policy spread and a +149bp OIS carry advantage supporting the dollar. Furthermore, the US 5Y yield gained +20bp over 5 sessions (FRED, as of Dec 22) split between real +7bp and breakeven +13bp, underscoring resilient US rate support. Options pricing aligns with downside continuation, showing a moderate put skew with 25d risk reversals at −0.86 alongside contained volatility where IV of 6.6% sits near HV30 of 6.0% (VRP +0.6%). Trade bias: Short EUR/USD; monetary policy divergence reinforces prevailing downtrend. Catalyst: FOMC Minutes on 29 Dec. Risk: Geopolitical de-escalation triggers short covering from extreme 52-week net short positioning.",
       "evidence": [
-        "EUR LF net: -123,141 (pctl 2, z -1.79)",
         "Fed 4.25% vs ECB 2.75% — 150bp",
-        "EUR/USD: 1.0670 below SMA20 1.0776"
+        "EUR COT LF net: -123,141 (pctl 2, z -1.79)",
+        "EUR/USD: 1.0670"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -68,37 +81,35 @@
           "bias": "Bearish",
           "conviction": "low",
           "technical_alignment": "aligned",
-          "asof": "2026-12-25"
+          "asof": "2026-12-28"
         }
       }
     },
     {
-      "time": "17:38",
+      "time": "21:48",
       "priority": "info",
-      "title": "AUD/USD — Technical Downtrend + Cross-Asset Vol Divergence",
-      "text": "AUD/USD prints at 0.6503, remaining pinned beneath its SMA20 at 0.6532 and SMA50 at 0.6731 within an established technical downtrend. Even with RBA 4.85% vs Fed 4.25% maintaining a -60bp carry deficit for the dollar (-66bp via OIS AONIA-SOFR), the pair fails to muster upside traction. Cross-asset dynamics highlight conflicting signals: the MOVE bond volatility index sits at the 75th percentile of its trailing year at 90.3, while equity VIX sits subdued at the 26th percentile (16.0), indicating fixed-income markets are pricing substantial monetary policy uncertainty that broader risk assets have yet to reflect. Furthermore, Australia's Economic Surprise Index stands at -7.8, reflecting persistent domestic data disappointments that weigh on cyclical sentiment. The 25-delta risk reversal at -1.10 reinforces a moderate put skew as options traders price continuing downside vulnerability. Trade bias: Bearish AUD/USD, tracking rate market volatility and soft domestic data. Catalyst: next RBA meeting (mkt: 100% hold priced). Risk: Spot clears and sustains above the SMA20 at 0.6532, invalidating the immediate downward swing structure.",
+      "title": "AUD/USD — Technical Downtrend + Carry Contradiction",
+      "text": "AUD/USD prints at 0.6513, positioned below its SMA20 at 0.6527, SMA50 at 0.6722, and SMA200 at 0.6978 within an established downtrend. RBA policy rate at 4.85% vs Fed 4.25% offers an inverted 60bp nominal spread and a −66bp OIS carry advantage favoring AUD, yet spot continues to decline against this yield support. Speculative positioning shows Leveraged Funds net long +10,165 contracts, which sits at the 8th percentile of its 52-week range (z = −1.88σ) following a 4-week liquidation of −13,737 contracts. Australia's ESI index at −7.8 confirms ongoing negative domestic economic surprises that offset nominal yield appeal. Options markets price further downside risk, with 25d risk reversals registering a −1.10 put skew while implied volatility sits at 7.8% against realized HV30 of 8.0%. Trade bias: Bearish AUD/USD; technical breakdown overrides positive carry. Catalyst: next Fed meeting — hike bias priced. Risk: RBA delivers hawkish forward guidance at the upcoming 9 Feb meeting.",
       "evidence": [
-        "RBA 4.85% vs Fed 4.25% — -60bp AUD premium",
-        "MOVE index: 90.3 (75th percentile)",
-        "AUD/USD 25d RR: -1.10 put skew"
+        "RBA 4.85% vs Fed 4.25% — -60bp",
+        "AUD COT LF pctl: 8 (z -1.88)",
+        "AUD/USD 25d RR: -1.10"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "caution",
+        "verdict": "confirmed",
         "pair": "AUD/USD",
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction",
           "fundamental votes point with it"
         ],
-        "conflicts": [
-          "price moved 1.3 ATR against it over five sessions"
-        ],
+        "conflicts": [],
         "read": {
           "bias": "Bearish",
           "conviction": "low",
           "technical_alignment": "aligned",
-          "asof": "2026-12-25"
+          "asof": "2026-12-28"
         }
       }
     }
