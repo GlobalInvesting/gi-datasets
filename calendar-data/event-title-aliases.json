@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T01:30:32Z",
+  "generatedAt": "2026-12-28T17:06:28Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 112,
+  "aliasCount": 106,
   "aliases": [
     {
       "currency": "EUR",
@@ -420,139 +420,6 @@
           "actual_yahoo_raw": "17",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "15"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Industrial Production m/m",
-      "yahoo_title": "Industrial O/P Prelim MM SA",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-27",
-          "forecast_primary": -0.7,
-          "forecast_yahoo": null,
-          "actual_primary": 0.2,
-          "actual_yahoo": 0.2,
-          "previous_primary": -1.4,
-          "previous_yahoo": -1.4,
-          "actual_yahoo_raw": "0.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-1.4"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Capacity Utilization Rate",
-      "yahoo_title": "Capacity Utilization MM SA*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-14",
-          "forecast_primary": -1.4,
-          "forecast_yahoo": null,
-          "actual_primary": -0.2,
-          "actual_yahoo": -0.2,
-          "previous_primary": 1.6,
-          "previous_yahoo": 1.6,
-          "actual_yahoo_raw": "-0.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "1.6"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada CPI m/m",
-      "yahoo_title": "CPI Inflation MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-14",
-          "forecast_primary": 0.1,
-          "forecast_yahoo": null,
-          "actual_primary": -0.6,
-          "actual_yahoo": -0.6,
-          "previous_primary": 0.2,
-          "previous_yahoo": 0.2,
-          "actual_yahoo_raw": "-0.6",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.2"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada CPI y/y",
-      "yahoo_title": "CPI Inflation YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-14",
-          "forecast_primary": 3.3,
-          "forecast_yahoo": null,
-          "actual_primary": 2.4,
-          "actual_yahoo": 2.4,
-          "previous_primary": 3.1,
-          "previous_yahoo": 3.1,
-          "actual_yahoo_raw": "2.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "3.1"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada Core CPI m/m",
-      "yahoo_title": "CPI BoC Core MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-14",
-          "forecast_primary": 0.2,
-          "forecast_yahoo": null,
-          "actual_primary": -0.3,
-          "actual_yahoo": -0.3,
-          "previous_primary": 0.4,
-          "previous_yahoo": 0.4,
-          "actual_yahoo_raw": "-0.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.4"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada Core CPI y/y",
-      "yahoo_title": "CPI BoC Core YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-14",
-          "forecast_primary": 1.9,
-          "forecast_yahoo": null,
-          "actual_primary": 1.8,
-          "actual_yahoo": 1.8,
-          "previous_primary": 2.0,
-          "previous_yahoo": 2.0,
-          "actual_yahoo_raw": "1.8",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "2"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada Median CPI y/y",
-      "yahoo_title": "CPI BoC Core YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-14",
-          "forecast_primary": 2.1,
-          "forecast_yahoo": null,
-          "actual_primary": 2.0,
-          "actual_yahoo": 1.8,
-          "previous_primary": 2.0,
-          "previous_yahoo": 2.0,
-          "actual_yahoo_raw": "1.8",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "2"
         }
       }
     },
@@ -1507,25 +1374,6 @@
       }
     },
     {
-      "currency": "GBP",
-      "primary_title": "United Kingdom CBI Distributive Trades",
-      "yahoo_title": "CBI Distributive Trades*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-21",
-          "forecast_primary": 8.0,
-          "forecast_yahoo": null,
-          "actual_primary": -16.0,
-          "actual_yahoo": -16.0,
-          "previous_primary": 9.0,
-          "previous_yahoo": 9.0,
-          "actual_yahoo_raw": "-16",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "9"
-        }
-      }
-    },
-    {
       "currency": "USD",
       "primary_title": "Chicago Fed National Activity Index",
       "yahoo_title": "National Activity Index",
@@ -2021,6 +1869,25 @@
     },
     {
       "currency": "JPY",
+      "primary_title": "Japan Industrial Production m/m",
+      "yahoo_title": "Industrial O/P Prelim MM SA",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-27",
+          "forecast_primary": -0.7,
+          "forecast_yahoo": null,
+          "actual_primary": 0.2,
+          "actual_yahoo": 0.2,
+          "previous_primary": -1.4,
+          "previous_yahoo": -1.4,
+          "actual_yahoo_raw": "0.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-1.4"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
       "primary_title": "Japan Industrial Production Forecast 1-month Ahead m/m",
       "yahoo_title": "IP Forecast 1 Mth Ahead",
       "evidence": {
@@ -2054,6 +1921,25 @@
           "actual_yahoo_raw": "13.6",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "-1.1"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "Dallas Fed Manufacturing Index",
+      "yahoo_title": "Dallas Fed Mfg Bus Idx*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-28",
+          "forecast_primary": 6.2,
+          "forecast_yahoo": null,
+          "actual_primary": -1.9,
+          "actual_yahoo": -1.9,
+          "previous_primary": 6.8,
+          "previous_yahoo": 6.8,
+          "actual_yahoo_raw": "-1.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "6.8"
         }
       }
     },
