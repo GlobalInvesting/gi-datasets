@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T18:59:23Z",
+  "generatedAt": "2026-12-28T01:30:32Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 111,
+  "aliasCount": 112,
   "aliases": [
     {
       "currency": "EUR",
@@ -426,19 +426,19 @@
     {
       "currency": "JPY",
       "primary_title": "Japan Industrial Production m/m",
-      "yahoo_title": "Industrial O/P Rev MM SA *",
+      "yahoo_title": "Industrial O/P Prelim MM SA",
       "evidence": {
         "yahoo": {
-          "dateISO": "2026-12-14",
-          "forecast_primary": -1.6,
+          "dateISO": "2026-12-27",
+          "forecast_primary": -0.7,
           "forecast_yahoo": null,
-          "actual_primary": -1.4,
-          "actual_yahoo": -1.4,
-          "previous_primary": -1.6,
-          "previous_yahoo": -1.6,
-          "actual_yahoo_raw": "-1.4",
+          "actual_primary": 0.2,
+          "actual_yahoo": 0.2,
+          "previous_primary": -1.4,
+          "previous_yahoo": -1.4,
+          "actual_yahoo_raw": "0.2",
           "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-1.6"
+          "previous_yahoo_raw": "-1.4"
         }
       }
     },
@@ -648,44 +648,6 @@
           "actual_yahoo_raw": "11.5",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "20.5"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Core Machinery Orders m/m",
-      "yahoo_title": "Machinery Orders MM *",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-15",
-          "forecast_primary": 4.8,
-          "forecast_yahoo": null,
-          "actual_primary": 0.5,
-          "actual_yahoo": 0.5,
-          "previous_primary": -0.3,
-          "previous_yahoo": -0.3,
-          "actual_yahoo_raw": "0.5",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.3"
-        }
-      }
-    },
-    {
-      "currency": "JPY",
-      "primary_title": "Japan Core Machinery Orders y/y",
-      "yahoo_title": "Machinery Orders YY *",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-15",
-          "forecast_primary": 9.2,
-          "forecast_yahoo": null,
-          "actual_primary": 6.6,
-          "actual_yahoo": 6.6,
-          "previous_primary": 13.4,
-          "previous_yahoo": 13.4,
-          "actual_yahoo_raw": "6.6",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "13.4"
         }
       }
     },
@@ -2035,6 +1997,63 @@
           "actual_yahoo_raw": "4.9",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "-10"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Retail Sales y/y",
+      "yahoo_title": "Retail Sales YY",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-27",
+          "forecast_primary": 5.7,
+          "forecast_yahoo": null,
+          "actual_primary": 2.2,
+          "actual_yahoo": 2.2,
+          "previous_primary": 3.6,
+          "previous_yahoo": 3.6,
+          "actual_yahoo_raw": "2.2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.6"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Industrial Production Forecast 1-month Ahead m/m",
+      "yahoo_title": "IP Forecast 1 Mth Ahead",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-27",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 2.4,
+          "actual_yahoo": 2.4,
+          "previous_primary": 3.9,
+          "previous_yahoo": 3.9,
+          "actual_yahoo_raw": "2.4",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "3.9"
+        }
+      }
+    },
+    {
+      "currency": "JPY",
+      "primary_title": "Japan Industrial Production Forecast 2-month Ahead m/m",
+      "yahoo_title": "IP Forecast 2 Mth Ahead*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-27",
+          "forecast_primary": null,
+          "forecast_yahoo": null,
+          "actual_primary": 13.6,
+          "actual_yahoo": 13.6,
+          "previous_primary": -1.1,
+          "previous_yahoo": -1.1,
+          "actual_yahoo_raw": "13.6",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "-1.1"
         }
       }
     },
