@@ -94,6 +94,12 @@ jobs:
           SITE_DIR: .
         run: python3 private-scripts/fetch_ofr_fsi.py
 
+      - name: Build technical screener
+        continue-on-error: true
+        env:
+          SITE_DIR: .
+        run: python3 private-scripts/build_screener.py
+
       - name: Display summary
         if: always()
         run: |
@@ -145,6 +151,9 @@ jobs:
           if [ -d ofr-fsi-data ] && [ "$(ls -A ofr-fsi-data 2>/dev/null)" ]; then
             cp -r ofr-fsi-data/ /tmp/ofr_fsi_fresh/
           fi
+          if [ -f screener-data/screener.json ]; then
+            cp -r screener-data/ /tmp/screener_fresh/
+          fi
           TIMESTAMP=$(date -u '+%Y-%m-%d %H:%M UTC')
 
           for i in 1 2 3 4 5; do
@@ -172,6 +181,11 @@ jobs:
               mkdir -p ofr-fsi-data
               cp -r /tmp/ofr_fsi_fresh/. ofr-fsi-data/
               git add ofr-fsi-data/
+            fi
+            if [ -d /tmp/screener_fresh ]; then
+              mkdir -p screener-data
+              cp -r /tmp/screener_fresh/. screener-data/
+              git add screener-data/
             fi
             if git diff --quiet && git diff --staged --quiet; then
               echo "No changes vs remote HEAD — skipping commit."
