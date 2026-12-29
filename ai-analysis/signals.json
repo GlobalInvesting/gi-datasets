@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-29T20:13:43Z",
+  "generated_at": "2026-12-29T22:04:55Z",
   "signals": [
     {
-      "time": "20:08",
+      "time": "22:00",
       "priority": "critical",
-      "title": "USD/JPY — Intervention Risk + Vol Premium Skew",
-      "text": "USD/JPY prints at 162.73, well clear of its SMA20/50/200 cluster at 161.47/159.75/159.35 with an established uptrend in force. The 274bp OIS carry advantage via SOFR 4.22% versus TONA 1.48% sustains structural long demand, but trading extended past the 160.00 intervention threshold has triggered acute defensive hedging. Saxo 1M implied volatility sits at 6.9% against a 30-day realized volatility of 3.8%, generating an elevated vol risk premium of +3.1% alongside a pronounced 25-delta risk reversal put skew of -1.59. Furthermore, USD/JPY correlation to VIX has broken to -0.300 versus its +0.245 252-day norm (z = -1.55σ), showing the pair's sensitivity to sudden risk-off positioning unwinds. Trade bias: Neutral USD/JPY; severe options put skew and elevated intervention risk constrain further upside momentum. Catalyst: BoJ policy decision 22 Jan — market bias on hold. Risk: Coordinated MoF currency intervention drives an immediate technical break back below the 161.47 20-day moving average.",
+      "title": "USD/JPY — Intervention Risk + Vol Premium",
+      "text": "USD/JPY trades at 162.76, holding firmly above its SMA20 at 161.47 and SMA50 at 159.75 with an established uptrend in force. BoJ holds at 1.5%. Options markets reflect acute hedging against sudden official action, with 1M IV at 6.9% against HV30 of 3.8%, driving an elevated 3.1-point vol risk premium. That demand appears directional, as 25-delta risk reversals print at -1.59, marking an extreme put skew in favor of JPY calls. While JPY CFTC leveraged funds remain net short -25,129 contracts, late-session holiday liquidity runs thin at 0.37x baseline, raising the hazard of outsized slippage on any policy check. Trade bias: Neutral/defensive USD/JPY, intervention risk dominant above 160.00. Catalyst: next BoJ meeting (mkt: 100% hold priced). Risk: Explicit verbal intervention or rate check by Japanese authorities triggering an immediate break below the 161.47 SMA20 anchor.",
       "evidence": [
-        "USD/JPY: 162.73 (SMA20: 161.47)",
-        "USD/JPY IV vs HV30: 6.9% vs 3.8% (VRP +3.1%)",
-        "USD/JPY 25d RR: -1.59 (put skew)"
+        "USD/JPY spot: 162.76",
+        "VRP / 25d RR: +3.1pt / -1.59 put skew",
+        "Fed 4.25% vs BoJ 1.5% — 275bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -18,14 +18,14 @@
       }
     },
     {
-      "time": "20:04",
+      "time": "21:56",
       "priority": "warning",
-      "title": "EUR/USD — Bearish Trend Structure + Real Rate Divergence",
-      "text": "EUR/USD trades at 1.0627, anchored below its falling SMA20/50/200 stack at 1.0765/1.0963/1.1393 with the broader downtrend structure firmly entrenched. Fed policy rate at 4.25% versus ECB 2.75% provides a +150bp nominal carry advantage to the dollar, mirrored by a +151bp OIS spread via SOFR 4.22% versus €STR 2.71%. This structural policy divergence is reinforced on a real rate basis, where the US delivers +2.09% against the Eurozone's +0.59%, yielding a +150bp real policy spread in favor of the greenback. CFTC data confirms speculative positioning is stretched, with EUR leveraged funds net short -123,141 contracts sitting in the 2nd percentile of its 52-week historical distribution (z = -1.79). Cross-asset bond volatility remains elevated with the MOVE index at the 75th percentile of its trailing year versus VIX at the 23rd percentile, reflecting persistent rates uncertainty that benefits USD funding. Trade bias: Bearish EUR/USD; persistent real yield deficit and structural moving-average resistance favor continued downside pressure. Catalyst: Spain CPI release 30 Dec — 3.6% forecast. Risk: A daily close above the SMA20 resistance at 1.0765 triggers short-covering across stretched speculative positions.",
+      "title": "EUR/USD — Crowded Short + Bear Steepener",
+      "text": "EUR/USD trades at 1.0628, printing entirely below its descending SMA20 of 1.0765, SMA50 of 1.0963, and SMA200 of 1.1393. The Fed 4.25% vs ECB 2.75% policy differential provides a 150bp carry advantage favoring the dollar, while the US Treasury 2s10s curve sits in a bear steepener regime at +21.4bp. Speculative positioning is heavily extended, with EUR leveraged funds net short -123,141 contracts, residing in the 2nd percentile of its trailing 52-week distribution at z=-1.79. US 5Y yields rose +21bp over 20D (FRED, as of Dec 24), driven by real yields (+18bp real, +3bp breakeven), which reinforces the structural greenback bid even as the options market shows a moderate EUR put skew of -0.81. While the macro trend remains firmly negative, such depressed positioning percentiles leave spot vulnerable to violent covering squeezes on any data miss. Trade bias: Bearish EUR/USD, macro divergence intact but crowded positioning limits fresh short additions. Catalyst: Spain CPI release at 08:00 UTC. Risk: A close back above the 20-day SMA at 1.0765 invalidates immediate downside momentum.",
       "evidence": [
-        "EUR/USD: 1.0627 (SMA20: 1.0765)",
+        "EUR COT LF net: -123,141 (pctl 2, z -1.79)",
         "Fed 4.25% vs ECB 2.75% — 150bp",
-        "EUR COT LF net: -123,141 (pctl 2, z -1.79)"
+        "US 5Y 20D Δ: +21bp (real +18bp, breakeven +3bp)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -46,14 +46,14 @@
       }
     },
     {
-      "time": "20:01",
+      "time": "21:52",
       "priority": "warning",
-      "title": "GBP/USD — Crowded Speculative Short + 2Y Spread Widening",
-      "text": "GBP/USD holds at 1.2729, tracking below its downward-sloping SMA20 at 1.2877 and SMA50 at 1.3114. CFTC speculative positioning reveals heavy institutional short exposure, with GBP leveraged funds net short -9,640 contracts, falling to the 2nd percentile of its trailing 52-week range (z = -2.34) following a WoW drop of -6,250. Short-end sovereign rate spreads have moved steadily in the dollar's favor, with the UK-US 2Y yield differential compressing 20bp over 5 sessions and 45bp over 20 sessions to -19bp. In the options space, 25-delta risk reversals print at -0.87, maintaining a steady put skew for downside protection. Trade bias: Bearish GBP/USD; persistent 2Y spread compression against the dollar keeps rallies capped beneath moving-average resistance. Catalyst: UK Nationwide Housing Prices 30 Dec — forecast 0.2% YoY. Risk: Leveraged funds covering crowded short positions forces a technical rebound toward the SMA20 at 1.2877.",
+      "title": "GBP/USD — Positioning Extreme + Rate Divergence",
+      "text": "GBP/USD trades at 1.2731, tracking below its SMA20 of 1.2877 and SMA50 of 1.3114 in a persistent technical downtrend. The Fed 4.25% vs BoE 4.0% policy setting delivers a 25bp carry edge to the greenback, further amplified by UK-US 2Y yield spreads widening 45bp in USD's favor over the trailing 20 sessions to -19bp. Leveraged funds hold a GBP net short of -9,640 contracts, falling into the 2nd percentile of its 52-week range with an extreme z-score of -2.34 following WoW selling of -6,250 contracts. Options pricing displays a -0.87 risk reversal put skew, illustrating institutional preference for cable downside protection. Despite the negative technical trend and yield headwind, positioning is stretched near annual lows, implying that incremental selling faces diminishing follow-through. Trade bias: Bearish GBP/USD, yield divergence intact against crowded speculative shorts. Catalyst: UK Nationwide Housing Prices at 07:00 UTC. Risk: A rebound clearing the 1.2877 SMA20 resistance level resets the short setup.",
       "evidence": [
-        "GBP/USD: 1.2729 (SMA20: 1.2877)",
         "GBP COT LF net: -9,640 (pctl 2, z -2.34)",
-        "UK-US 2Y spread: -19bp (20D Δ -45bp)"
+        "BoE 4.0% vs Fed 4.25% — -25bp GBP carry deficit",
+        "UK-US 2Y spread: 20D Δ -45bp to -19bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -73,14 +73,14 @@
       }
     },
     {
-      "time": "19:56",
-      "priority": "info",
-      "title": "NZD/USD — Retail Divergence + Negative Data Momentum",
-      "text": "NZD/USD trades at 0.5364, positioned beneath its SMA20/50 cluster at 0.5384/0.5496 within an ongoing counter-trend pullback. Retail sentiment data retail sentiment shows 88% of retail accounts net long, diverging sharply from institutional positioning where CFTC leveraged funds hold -19,913 net short contracts. Fundamental divergence is further reflected in macroeconomic data momentum, with the NZD Economic Surprise Index printing at an extreme -22.9 on persistent data misses, while policy carry yields a +125bp advantage to the dollar via Fed 4.25% versus RBNZ 3.0%. Trade bias: Bearish NZD/USD; contrarian retail long positioning extreme indicates high risk of long liquidation toward trend lows. Catalyst: RBNZ policynext CB meeting — market bias on hold. Risk: RBNZ adopts an unexpected hawkish policy guidance shift that forces institutional short covering back through SMA50 at 0.5496.",
+      "time": "21:47",
+      "priority": "warning",
+      "title": "NZD/USD — Retail Extreme + Data Degradation",
+      "text": "NZD/USD trades at 0.5363, holding below its SMA20 of 0.5384 and SMA50 of 0.5496 within an established broader downtrend. Retail positioning from Retail sentiment data prints at an extreme 88% long vs 12% short, creating a stark divergence against institutional sentiment where CFTC leveraged funds remain net short -19,913 contracts. Fundamental deterioration confirms this technical headwind, as the New Zealand Economic Surprise Index sits deeply negative at -22.9 with 17 misses against just 7 beats over the trailing 90 days. Concurrently, the Fed 4.25% vs RBNZ 3.0% policy rate spread yields a substantial 125bp carry premium supporting the US dollar. Retail dip-buyers are aggressively fading the broader macro trend, creating high capitulation risk if support fails. Trade bias: Bearish NZD/USD, contrarian alignment against retail long extreme. Catalyst: next RBNZ meeting (mkt: 100% hold priced). Risk: A daily close above the SMA20 resistance at 0.5384 alleviates near-term selling pressure.",
       "evidence": [
-        "NZD/USD: 0.5364 (SMA20: 0.5384)",
-        "NZD/USD retail: 88% long / 12% short",
-        "NZD ESI: -22.9 (persistent misses)"
+        "NZD/USD retail sentiment: 88% long / 12% short",
+        "NZD ESI: -22.9 (strong negative)",
+        "Fed 4.25% vs RBNZ 3.0% — 125bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
