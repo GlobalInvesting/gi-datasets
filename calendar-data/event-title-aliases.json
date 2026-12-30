@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:38:08Z",
+  "generatedAt": "2026-12-30T17:52:51Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
@@ -515,25 +515,6 @@
           "actual_yahoo_raw": "2.9",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "2.65"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Housing Starts m/m",
-      "yahoo_title": "House Starts MM: Change",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": -8.4,
-          "forecast_yahoo": null,
-          "actual_primary": -7.1,
-          "actual_yahoo": -7.1,
-          "previous_primary": 9.9,
-          "previous_yahoo": 9.9,
-          "actual_yahoo_raw": "-7.1",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "9.9"
         }
       }
     },
@@ -1686,7 +1667,7 @@
           "dateISO": "2026-12-30",
           "forecast_primary": 107.1,
           "forecast_yahoo": null,
-          "actual_primary": null,
+          "actual_primary": 103.9,
           "actual_yahoo": 103.9,
           "previous_primary": 106.1,
           "previous_yahoo": 106.1,
@@ -1712,6 +1693,25 @@
           "actual_yahoo_raw": "2.9",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "3.6"
+        }
+      }
+    },
+    {
+      "currency": "USD",
+      "primary_title": "United States MNI Chicago Business Barometer",
+      "yahoo_title": "Chicago PMI*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-30",
+          "forecast_primary": 59.4,
+          "forecast_yahoo": null,
+          "actual_primary": 53.9,
+          "actual_yahoo": 53.9,
+          "previous_primary": 57.4,
+          "previous_yahoo": 57.4,
+          "actual_yahoo_raw": "53.9",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "57.4"
         }
       }
     },
