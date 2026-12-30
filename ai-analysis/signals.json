@@ -1,44 +1,59 @@
 {
-  "generated_at": "2026-12-30T00:07:27Z",
+  "generated_at": "2026-12-30T19:53:32Z",
   "signals": [
     {
-      "time": "23:58",
+      "time": "19:43",
       "priority": "critical",
-      "title": "USD/JPY — Crowded Carry vs Options Hedging Skew",
-      "text": "USD/JPY prints at 162.73, maintaining an intact uptrend positioned cleanly above its SMA20 at 161.66 and SMA50 at 159.93. The Fed 4.25% vs BoJ 1.5% policy gap delivers a +274bp OIS carry advantage via SOFR over TONA, anchoring systematic spot demand despite US 10Y yields holding firm at 5.064%. However, the options surface exhibits acute asymmetry: 1M ATM implied volatility sits at 6.9% against a 3.8% 30-day realized volatility, generating an elevated vol risk premium of +3.1 points alongside a sharp 25-delta risk reversal put skew of −1.59. With spot now trading substantially through the 160.00 threshold where authorities previously escalated verbal rhetoric, the options market is paying up heavily for downside protection while leveraged funds trimmed shorts WoW by +11,431 contracts. Trade bias: Long USD/JPY, carry-supported with downside protection necessary against intervention risk. Catalyst: FOMC Minutes at 19:00 UTC today. Risk: BoJ or Ministry of Finance intervention execution that triggers a rapid unwind toward the SMA50 at 159.93.",
+      "title": "USD/JPY — FOMC Minutes + Vol Skew Asymmetry",
+      "text": "USD/JPY trades at 162.28, holding above its SMA20 at 161.64, SMA50 at 159.92, and SMA200 at 159.39 in an established daily uptrend. December FOMC minutes indicate almost all participants judge further rate hikes appropriate, sustaining the structural carry foundation where the Fed at 4.25% maintains a 275bp advantage over the BoJ at 1.5%. However, options pricing reflects pronounced asymmetry as 25-delta risk reversals print at -1.68 alongside an elevated 1-month implied volatility of 6.9% versus 3.7% 30-day realized volatility, generating an extreme 3.2-point vol risk premium. While JPY speculative positioning shows leveraged funds net short 25,129 contracts, the aggressive options skew for downside protection highlights escalating official intervention sensitivity above 162.00. Trade bias: Long USD/JPY on carry advantage; asymmetric downside tail risk requires tight stops. Catalyst: next BoJ meeting — hold priced. Risk: Direct Ministry of Finance intervention or verbal escalation triggers rapid unwind of leveraged yen shorts toward 159.92.",
       "evidence": [
-        "Fed 4.25% vs BoJ 1.5% — 275bp carry",
-        "USD/JPY 25d RR: -1.59 (put skew)",
-        "USD/JPY VRP: +3.1% (IV 6.9% vs HV30 3.8%)"
+        "Fed 4.25% vs BoJ 1.5% — 275bp",
+        "USD/JPY 25d RR: -1.68 (strong put skew)",
+        "USD/JPY VRP: +3.2% (IV 6.9% vs HV30 3.7%)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "confirmed",
+        "verdict": "unconfirmed",
         "pair": "USD/JPY",
         "direction": 1,
         "supports": [
-          "technical regime points with the stated direction",
-          "fundamental votes point with it",
-          "price moved 1.1 ATR with it over five sessions"
+          "technical regime points with the stated direction"
         ],
         "conflicts": [],
         "read": {
-          "bias": "Bullish",
-          "conviction": "low",
-          "technical_alignment": "aligned",
+          "bias": "Mixed",
+          "conviction": null,
+          "technical_alignment": "technical_neutral",
           "asof": "2026-12-30"
         }
       }
     },
     {
-      "time": "23:54",
+      "time": "19:39",
       "priority": "warning",
-      "title": "EUR/USD — Yield Divergence + Crowded Short Exhaustion",
-      "text": "EUR/USD trades at 1.063, remaining suppressed within a well-defined downtrend trading entirely below its SMA20 at 1.0741 and SMA50 at 1.0938. The Fed at 4.25% (hiking bias) vs ECB at 2.75% (hold bias) generates a +150bp policy rate spread and a +151bp SOFR vs €STR OIS advantage favoring the dollar, reinforced by DE 2Y spreads versus US 2Y widening by 15bp over 5 sessions to −178bp. CFTC speculative positioning shows leveraged funds heavily net short EUR at −123,141 contracts, sitting at the 2nd percentile of its 52-week range with a z-score of −1.79. With 5Y US real yields expanding +18bp over 20 days per FRED decomposition, dollar strength is structurally anchored, but stretched euro positioning limits immediate selling momentum into support. Trade bias: Bearish EUR/USD; structurally pressured by rate differentials but capped by crowded short positioning. Catalyst: Spain CPI release at 08:00 UTC today. Risk: A daily close above the SMA20 at 1.0741 that triggers a short-covering squeeze toward 1.0850.",
+      "title": "USD/NOK — G10 Bilateral Theme + Monetary Divergence",
+      "text": "USD/NOK prints at 10.011, trading entirely above its SMA20 at 9.962 and SMA50 at 9.709 within a defined bull trend. The G10 Currency Strength Scorecard triggers a bilateral warning as USD leads peer performance at +0.492% across 9 pairs while NOK lags at -0.360% across 2 pairs, creating a 0.852% spread. The underlying macro backdrop diverges as the hawkish December FOMC minutes reinforce USD upward momentum against a sliding crude backdrop, with WTI dropping 2.91% to $76.6. Retail positioning displays extreme crowding with 97% of retail accounts net long the pair, running counter to the prevailing technical momentum. Trade bias: Bullish USD/NOK; energy weakness and policy divergence favor further upside expansion. Catalyst: Norges Banknext CB meeting — hold priced. Risk: Rebound in WTI crude oil above $80.00 and sharp retail liquidation drive mean reversion below the 9.962 20-day moving average.",
       "evidence": [
-        "Fed 4.25% vs ECB 2.75% — 150bp spread",
-        "EUR LF net: -123,141 (pctl 2, z -1.79)",
-        "EUR/USD: 1.063 (below SMA20 1.0741)"
+        "USD 1W avg: +0.492% (n=9)",
+        "NOK 1W avg: -0.360% (n=2)",
+        "G10 spread: 0.852%"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unverified",
+        "pair": "USD/NOK",
+        "direction": 1
+      }
+    },
+    {
+      "time": "19:36",
+      "priority": "warning",
+      "title": "EUR/USD — Crowded Short + Policy Yield Drag",
+      "text": "EUR/USD trades at 1.0606, remaining pinned beneath its descending SMA20 at 1.0740 and SMA50 at 1.0938 with a persistent downtrend structure. CFTC data shows institutional positioning heavily stretched, with leveraged funds net short 123,141 contracts sitting at the 2nd percentile of their 52-week range (z = -1.79) following a 4-week decline of 40,550 contracts. The nominal Fed policy rate of 4.25% against the ECB at 2.75% produces a 150bp carry differential in favor of the dollar, reinforced by €STR vs SOFR running at a 151bp gap. While BEER fair value models flag spot as cheap at z = -1.61, the 20-day US 5-year yield increase of 21bp (FRED, as of Dec 24) led by an 18bp climb in real yields keeps downward pressure firmly intact. Trade bias: Bearish EUR/USD; structural real-yield advantage limits corrective upside. Catalyst: next Fed meeting — hike bias priced. Risk: Short covering on euro area data beats pushes spot through the descending 20-day moving average at 1.0740.",
+      "evidence": [
+        "Fed 4.25% vs ECB 2.75% — 150bp",
+        "EUR COT LF net: -123,141 (pctl 2, z -1.79)",
+        "EUR/USD 2Y spread: -176bp (20D Δ -19bp)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -47,7 +62,8 @@
         "direction": -1,
         "supports": [
           "technical regime points with the stated direction",
-          "fundamental votes point with it"
+          "fundamental votes point with it",
+          "price moved 1.2 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
@@ -59,14 +75,14 @@
       }
     },
     {
-      "time": "23:51",
-      "priority": "warning",
-      "title": "GBP/USD — Positioning Extreme + Real Yield Headwind",
-      "text": "GBP/USD trades at 1.2732, printing a fresh 2026 low and trading below its SMA20 at 1.2849 and SMA50 at 1.3088. CFTC leveraged funds positioning sits at net short −9,640 contracts following a WoW drop of −6,250, placing sterling positioning at the 2nd percentile of its trailing 52-week distribution with a z-score of −2.34. While the nominal policy gap between the Fed at 4.25% and BoE at 4.0% is narrow at 25bp, the real rate differential is severely inverted, with UK real policy rates at −0.30% against US real rates at +2.09% amid UK 2Y spreads weakening by 20bp over 5 sessions to −19bp. Options market participants reflect this persistent drag through a 25-delta risk reversal of −0.87 put skew. Trade bias: Bearish GBP/USD; driven by negative real policy yields and downward moving average structure. Catalyst: UK Nationwide Housing Prices at 07:00 UTC today. Risk: A technical rebound above the 1.2849 SMA20 resistance level that invalidates the breakdown.",
+      "time": "19:31",
+      "priority": "info",
+      "title": "GBP/USD — Positioning Exhaustion at Technical Lows",
+      "text": "GBP/USD trades at 1.2704, holding beneath its downward-sloping SMA20 at 1.2848 and SMA50 at 1.3087 as spot tests fresh annual closing lows. CFTC positioning shows leveraged funds net short 9,640 contracts, falling to the 2nd percentile of the 52-week historical distribution with a z-score of -2.34 following weekly selling of 6,250 contracts. The BoE at 4.0% faces a modest policy deficit against the Fed at 4.25%, yielding a 25bp carry advantage to the US dollar while the 2-year gilt spread against Treasuries has compressed 40bp in USD's favor over the past 20 sessions. Options markets reinforce this defensive tone with 25-delta risk reversals printing at -0.87, though extreme spec short percentiles indicate downside momentum is increasingly saturated. Trade bias: Bearish GBP/USD; trend structure remains intact despite stretched short positioning. Catalyst: next BoE meeting — hike bias priced. Risk: Squeeze above the 20-day moving average at 1.2848 forces an unwind of crowded spec shorts.",
       "evidence": [
-        "GBP LF net: -9,640 (pctl 2, z -2.34)",
-        "UK real rate -0.30% vs US +2.09%",
-        "GBP/USD: 1.2732 (below SMA20 1.2849)"
+        "Fed 4.25% vs BoE 4.0% — 25bp",
+        "GBP COT LF net: -9,640 (pctl 2, z -2.34)",
+        "UK-US 2Y spread: -16bp (20D Δ -40bp)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -81,34 +97,6 @@
           "bias": "Mixed",
           "conviction": null,
           "technical_alignment": "technical_neutral",
-          "asof": "2026-12-30"
-        }
-      }
-    },
-    {
-      "time": "23:45",
-      "priority": "info",
-      "title": "NZD/USD — Fundamental ESI Drag vs Retail Long Exposure",
-      "text": "NZD/USD trades at 0.5363, holding below its falling SMA20 at 0.5377 and SMA50 at 0.5483 in an intact downward trend structure. The pair faces sustained macro pressure via the Fed at 4.25% vs RBNZ at 3.0% rate differential, creating a +125bp carry premium in favor of the dollar and an overnight OIS spread of +122bp. Domestic macroeconomic momentum is weak, confirmed by an Economic Surprise Index reading of −22.9 driven by 17 data misses against just 7 beats over the trailing 90 days. Despite institutional specs running net short −19,913 contracts, retail sentiment on Retail sentiment data registers an extreme 88% long position, establishing a clear divergence where retail traders attempt to catch a falling market. Trade bias: Bearish NZD/USD; macro carry deficit and weak domestic surprises align against contrarian retail positioning. Catalyst: US Initial Jobless Claims at 13:30 UTC today. Risk: A decisive close above the SMA20 at 0.5377 that forces short-covering into 0.5450.",
-      "evidence": [
-        "Fed 4.25% vs RBNZ 3.0% — 125bp carry",
-        "NZD ESI: -22.9 (17 misses / 7 beats)",
-        "Retail sentiment: 88% long"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "NZD/USD",
-        "direction": -1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "fundamental votes point with it"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Bearish",
-          "conviction": "low",
-          "technical_alignment": "aligned",
           "asof": "2026-12-30"
         }
       }
