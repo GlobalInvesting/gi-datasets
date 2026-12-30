@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-30T13:00:14Z",
-  "generatedAt": "2026-12-30T13:00:14Z",
+  "lastUpdate": "2026-12-30T15:31:37Z",
+  "generatedAt": "2026-12-30T15:31:37Z",
   "fetchMode": "Calendar feed, backfilled",
   "timezoneNote": "All times UTC",
   "status": "ok",
@@ -909,9 +909,9 @@
       "std": 0.086603
     },
     "USD/eia crude oil stocks change": {
-      "n": 9,
-      "mean": 0.727556,
-      "std": 4.409606
+      "n": 10,
+      "mean": 0.9027,
+      "std": 4.194147
     },
     "USD/eia cushing crude oil stocks change": {
       "n": 9,
@@ -924,14 +924,14 @@
       "std": 1.385898
     },
     "USD/eia distillate fuel production change": {
-      "n": 9,
-      "mean": 0.043222,
-      "std": 0.180803
+      "n": 10,
+      "mean": 0.0585,
+      "std": 0.177177
     },
     "USD/eia distillates stocks change": {
-      "n": 9,
-      "mean": -0.529778,
-      "std": 2.765993
+      "n": 10,
+      "mean": -0.0638,
+      "std": 2.995328
     },
     "USD/eia gasoline production change": {
       "n": 9,
@@ -944,9 +944,9 @@
       "std": 0.432711
     },
     "USD/eia gasoline stocks change": {
-      "n": 9,
-      "mean": 1.473889,
-      "std": 2.566768
+      "n": 10,
+      "mean": 1.171,
+      "std": 2.602629
     },
     "USD/consumer inflation expectations": {
       "n": 2,
@@ -3372,6 +3372,11 @@
       "n": 3,
       "mean": 0.066667,
       "std": 2.902298
+    },
+    "CHF/kof economic barometer": {
+      "n": 2,
+      "mean": -0.55,
+      "std": 3.747666
     }
   },
   "events": [
@@ -108480,7 +108485,7 @@
       "flag": "🇨🇭",
       "event": "Switzerland KOF Economic Barometer",
       "impact": "medium",
-      "actual": null,
+      "actual": "103.9",
       "forecast": "107.1",
       "previous": "106.1"
     },
@@ -108870,7 +108875,7 @@
       "flag": "🇺🇸",
       "event": "United States EIA Crude Oil Stocks Change",
       "impact": "high",
-      "actual": null,
+      "actual": "4.961M",
       "forecast": "2.482M",
       "previous": "0.827M"
     },
@@ -108909,7 +108914,7 @@
       "flag": "🇺🇸",
       "event": "United States EIA Distillate Fuel Production Change",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.028M",
       "forecast": "-0.224M",
       "previous": "0.027M"
     },
@@ -108922,7 +108927,7 @@
       "flag": "🇺🇸",
       "event": "United States EIA Distillates Stocks Change",
       "impact": "low",
-      "actual": null,
+      "actual": "4.383M",
       "forecast": "0.253M",
       "previous": "1.661M"
     },
@@ -108961,7 +108966,7 @@
       "flag": "🇺🇸",
       "event": "United States EIA Gasoline Stocks Change",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.463M",
       "forecast": "1.092M",
       "previous": "0.877M"
     },
@@ -108974,7 +108979,7 @@
       "flag": "🇺🇸",
       "event": "United States EIA Refinery Crude Oil Daily Inputs Change",
       "impact": "low",
-      "actual": null,
+      "actual": "-0.225M",
       "forecast": null,
       "previous": "0.313M"
     },
@@ -110667,7 +110672,7 @@
       "impact": "high",
       "actual": null,
       "forecast": null,
-      "previous": null
+      "previous": "4.961M"
     },
     {
       "date": "6 Jan",
@@ -110706,7 +110711,7 @@
       "impact": "low",
       "actual": null,
       "forecast": null,
-      "previous": null
+      "previous": "-0.028M"
     },
     {
       "date": "6 Jan",
@@ -110719,7 +110724,7 @@
       "impact": "low",
       "actual": null,
       "forecast": null,
-      "previous": null
+      "previous": "4.383M"
     },
     {
       "date": "6 Jan",
@@ -110758,7 +110763,7 @@
       "impact": "low",
       "actual": null,
       "forecast": null,
-      "previous": null
+      "previous": "-0.463M"
     },
     {
       "date": "6 Jan",
@@ -110771,7 +110776,7 @@
       "impact": "low",
       "actual": null,
       "forecast": null,
-      "previous": null
+      "previous": "-0.225M"
     },
     {
       "date": "6 Jan",
