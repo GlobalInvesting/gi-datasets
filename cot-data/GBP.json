@@ -1,33 +1,22 @@
 {
-  "netPosition": -9640,
-  "longPositions": 52409,
-  "shortPositions": 62049,
+  "netPosition": -13530,
+  "longPositions": 46013,
+  "shortPositions": 59543,
   "positionCategory": "Leveraged Funds (speculative)",
   "secondaryCategory": "Asset Manager/Institutional",
   "tertiaryCategory": "Dealer/Intermediary",
   "assetClass": "currency",
   "displayName": null,
-  "openInterestTotal": 286001,
+  "openInterestTotal": 279888,
   "contractMultiplier": 62500,
   "contractUnit": "GBP",
-  "assetManagerNet": -35788,
-  "assetManagerLong": 69967,
-  "assetManagerShort": 105755,
-  "dealerNet": 69397,
-  "dealerLong": 106117,
-  "dealerShort": 36720,
+  "assetManagerNet": -23592,
+  "assetManagerLong": 75459,
+  "assetManagerShort": 99051,
+  "dealerNet": 62335,
+  "dealerLong": 105082,
+  "dealerShort": 42747,
   "history": [
-    {
-      "weekEnding": "2016-12-27",
-      "levNet": -39132,
-      "levLong": 28666,
-      "levShort": 67798,
-      "assetManagerNet": -66537,
-      "dealerNet": 132804,
-      "dealerLong": 137424,
-      "dealerShort": 4620,
-      "openInterestTotal": 240927
-    },
     {
       "weekEnding": "2017-01-03",
       "levNet": -46426,
@@ -5758,12 +5747,23 @@
       "dealerLong": 106117,
       "dealerShort": 36720,
       "openInterestTotal": 286001
+    },
+    {
+      "weekEnding": "2026-12-28",
+      "levNet": -13530,
+      "levLong": 46013,
+      "levShort": 59543,
+      "assetManagerNet": -23592,
+      "dealerNet": 62335,
+      "dealerLong": 105082,
+      "dealerShort": 42747,
+      "openInterestTotal": 279888
     }
   ],
   "sourceType": "options_futures_combined",
   "source": "CFTC Official",
   "sourceUrl": "https://www.cftc.gov/dea/options/financial_lof.htm",
-  "reportDate": "2026-12-29",
-  "lastUpdate": "2026-12-29",
-  "weekEnding": "2026-12-21"
+  "reportDate": "2026-12-31",
+  "lastUpdate": "2026-12-31",
+  "weekEnding": "2026-12-28"
 }
