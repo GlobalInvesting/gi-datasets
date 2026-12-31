@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T01:51:37Z",
+  "generatedAt": "2026-12-31T14:48:37Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 88,
+  "aliasCount": 82,
   "aliases": [
     {
       "currency": "CHF",
@@ -310,25 +310,6 @@
       }
     },
     {
-      "currency": "USD",
-      "primary_title": "Fed Industrial Production m/m",
-      "yahoo_title": "Philly Fed New Orders*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-16",
-          "forecast_primary": -0.1,
-          "forecast_yahoo": null,
-          "actual_primary": -0.1,
-          "actual_yahoo": 21.5,
-          "previous_primary": -0.4,
-          "previous_yahoo": -0.4,
-          "actual_yahoo_raw": "21.5",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.4"
-        }
-      }
-    },
-    {
       "currency": "NZD",
       "primary_title": "New Zealand GDP q/q",
       "yahoo_title": "GDP Prod Based QQ, SA",
@@ -401,120 +382,6 @@
           "actual_yahoo_raw": "2.9",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "2.65"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Philadelphia Fed Manufacturing Index",
-      "yahoo_title": "Philly Fed Business Indx*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 1.8,
-          "forecast_yahoo": null,
-          "actual_primary": 2.3,
-          "actual_yahoo": 2.3,
-          "previous_primary": 6.3,
-          "previous_yahoo": 6.3,
-          "actual_yahoo_raw": "2.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "6.3"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Philadelphia Fed Employment",
-      "yahoo_title": "Philly Fed Employment*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 5.8,
-          "forecast_yahoo": null,
-          "actual_primary": 5.3,
-          "actual_yahoo": 5.3,
-          "previous_primary": 11.6,
-          "previous_yahoo": 11.6,
-          "actual_yahoo_raw": "5.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "11.6"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Philadelphia Fed Business Conditions",
-      "yahoo_title": "Philly Fed 6M Index*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 50.5,
-          "forecast_yahoo": null,
-          "actual_primary": 26.4,
-          "actual_yahoo": 26.4,
-          "previous_primary": 33.6,
-          "previous_yahoo": 33.6,
-          "actual_yahoo_raw": "26.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "33.6"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Philadelphia Fed Prices Paid",
-      "yahoo_title": "Philly Fed Prices Paid*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 49.1,
-          "forecast_yahoo": null,
-          "actual_primary": 51.3,
-          "actual_yahoo": 51.3,
-          "previous_primary": 58.2,
-          "previous_yahoo": 58.2,
-          "actual_yahoo_raw": "51.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "58.2"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Philadelphia Fed New Orders",
-      "yahoo_title": "Philly Fed New Orders*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 19.5,
-          "forecast_yahoo": null,
-          "actual_primary": 21.5,
-          "actual_yahoo": 21.5,
-          "previous_primary": -0.4,
-          "previous_yahoo": -0.4,
-          "actual_yahoo_raw": "21.5",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "-0.4"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "Philadelphia Fed Capex Index",
-      "yahoo_title": "Philly Fed Capex Index*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-17",
-          "forecast_primary": 33.9,
-          "forecast_yahoo": null,
-          "actual_primary": 35.1,
-          "actual_yahoo": 35.1,
-          "previous_primary": 18.9,
-          "previous_yahoo": 18.9,
-          "actual_yahoo_raw": "35.1",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "18.9"
         }
       }
     },
@@ -705,6 +572,25 @@
           "actual_yahoo_raw": "0.1",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "0.9"
+        }
+      }
+    },
+    {
+      "currency": "NOK",
+      "primary_title": "Norway NAV Unemployment Rate n.s.a.",
+      "yahoo_title": "Reg'd Unemployment NSA*",
+      "evidence": {
+        "yahoo": {
+          "dateISO": "2026-12-18",
+          "forecast_primary": 2.1,
+          "forecast_yahoo": null,
+          "actual_primary": 2.0,
+          "actual_yahoo": 2.0,
+          "previous_primary": 2.0,
+          "previous_yahoo": 2.0,
+          "actual_yahoo_raw": "2",
+          "forecast_yahoo_raw": "-",
+          "previous_yahoo_raw": "2"
         }
       }
     },
