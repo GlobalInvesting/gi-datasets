@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-30",
+  "lastUpdate": "2026-12-31",
   "meetings": {
     "USD": {
       "nextMeeting": "27 Jan",
@@ -41,10 +41,10 @@
       "source": "federalreserve.gov",
       "bias": "hike",
       "biasSource": "Fed Funds futures, meeting-bracketed",
-      "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
+      "biasMethod": "ois-preserved",
       "cutProb": 0,
       "hikeProb": 100,
+      "biasUpdated": "2026-12-31",
       "fwdRate": 4.39
     },
     "EUR": {
@@ -106,10 +106,10 @@
       "bias": "hold",
       "biasSource": "ESTR futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
-      "cutProb": 0,
-      "hikeProb": 0,
-      "fwdRate": 2.75
+      "biasUpdated": "2026-12-31",
+      "cutProb": 0.0,
+      "hikeProb": 4.0,
+      "fwdRate": 2.76
     },
     "GBP": {
       "nextMeeting": "4 Feb",
@@ -151,13 +151,13 @@
         "16 Dec"
       ],
       "source": "bankofengland.co.uk",
-      "bias": "hike",
+      "bias": "hold",
       "biasSource": "SONIA futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
-      "cutProb": 0,
-      "hikeProb": 88,
-      "fwdRate": 4.2044
+      "biasUpdated": "2026-12-31",
+      "cutProb": 15,
+      "hikeProb": 0,
+      "fwdRate": 3.9481
     },
     "JPY": {
       "nextMeeting": "22 Jan",
@@ -199,13 +199,13 @@
         "17 Dec"
       ],
       "source": "boj.or.jp",
-      "bias": "hold",
+      "bias": "hike",
       "biasSource": "OIS TONA curve + BoJ daily spot rate",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
+      "biasUpdated": "2026-12-31",
       "cutProb": 0,
-      "hikeProb": 0,
-      "fwdRate": 1.5
+      "hikeProb": 50,
+      "fwdRate": 1.625
     },
     "AUD": {
       "nextMeeting": "9 Feb",
@@ -265,8 +265,8 @@
       "source": "rba.gov.au",
       "bias": "hold",
       "biasSource": "30-day Interbank Cash Rate futures",
-      "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
+      "biasMethod": "spread",
+      "biasUpdated": "2026-12-31",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 4.85
@@ -314,10 +314,10 @@
       "bias": "hold",
       "biasSource": "CORRA 1-Month futures, meeting-bracketed",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
+      "biasUpdated": "2026-12-31",
       "cutProb": 0,
       "hikeProb": 0,
-      "fwdRate": 2.82
+      "fwdRate": 2.83
     },
     "CHF": {
       "nextMeeting": "18 Mar",
@@ -354,7 +354,7 @@
       "bias": "hold",
       "biasSource": "OIS SARON curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
+      "biasUpdated": "2026-12-31",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 0.0
@@ -399,8 +399,8 @@
       "source": "rbnz.govt.nz",
       "bias": "hold",
       "biasSource": "OIS NZIONA curve, meeting-bracketed forward",
-      "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
+      "biasMethod": "spread",
+      "biasUpdated": "2026-12-31",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 3.0
@@ -447,8 +447,8 @@
       "source": "norges-bank.no",
       "bias": "hold",
       "biasSource": "OIS NOWA curve, meeting-bracketed forward",
-      "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
+      "biasMethod": "spread",
+      "biasUpdated": "2026-12-31",
       "cutProb": 0,
       "hikeProb": 0,
       "fwdRate": 4.5
@@ -496,10 +496,10 @@
       "bias": "hold",
       "biasSource": "OIS SWESTR curve, meeting-bracketed forward",
       "biasMethod": "ois",
-      "biasUpdated": "2026-12-30",
-      "cutProb": 0,
+      "biasUpdated": "2026-12-31",
+      "cutProb": 15,
       "hikeProb": 0,
-      "fwdRate": 2.0
+      "fwdRate": 1.9625
     }
   }
 }
