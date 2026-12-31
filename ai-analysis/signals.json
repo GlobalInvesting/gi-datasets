@@ -1,23 +1,41 @@
 {
-  "generated_at": "2026-12-31T13:07:55Z",
+  "generated_at": "2026-12-31T19:59:34Z",
   "signals": [
     {
-      "time": "12:58",
+      "time": "19:58",
       "priority": "critical",
-      "title": "USD/JPY — Crowded Carry vs Intervention Risk",
-      "text": "USD/JPY trades at 162.56, extending above its SMA20/50/200 cluster at 161.72/160.04/159.40 with an uptrend firmly intact. A 273bp OIS spread favoring USD (SOFR 4.21% vs TONA 1.48%) continues to anchor carry flows, but options markets are pricing acute asymmetric risk above 160.00. Saxo 1M 25d risk reversals print at -1.68 with IV at 6.9% against HV30 of 3.6%, generating an elevated +3.3% vol risk premium as downside protection demand spikes. Speculators added short exposure (JPY LF net -49,496 with WoW delta -24,367), leaving spot exposed to disorderly liquidation if official action materializes. VIX sits at 17.9 (normal volatility), confirming carry dominates over broader safe-haven flows while the Strait of Hormuz naval mine incidents escalate headline tail-risk. Trade bias: Long USD/JPY, carry-supported while holding above 161.72. Catalyst: next BoJ meeting — hold priced. Risk: MoF/BoJ FX intervention or sustained spot drop below the 160.04 SMA50 level.",
+      "title": "USD/SEK — G10 Bilateral Theme + Carry",
+      "text": "USD outperforms the G10 basket with a 1W average gain of +0.867% across 9 pairs, while SEK anchors the laggard board down -0.754% across 2 pairs, establishing a 1.621% spread. USD/SEK trades firmly bid at 10.65 above its rising SMA20/50/200 cluster at 10.498, 10.228, and 9.723. Fed policy rate at 4.25% versus Riksbank at 2.00% creates a +225bp nominal policy rate spread that underpins structural dollar dominance. Middle East geopolitical escalation and surging oil prices reinforce broader dollar demand into year-end illiquidity. Retail sentiment shows an extreme 98% short positioning, creating persistent short-squeeze dynamics against retail consensus. Trade bias: Long USD/SEK; broad dollar outperformance and wide carry spread favor trend continuation. Catalyst: next Riksbanknext CB meeting. Risk: a sharp de-escalation in Middle East tensions or broad risk rally compresses the leader-laggard gap below 0.80%.",
       "evidence": [
-        "USD/JPY: 162.56",
+        "USD 1W avg: +0.867% (n=9)",
+        "SEK 1W avg: -0.754% (n=2)",
+        "G10 spread: 1.621%"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "unverified",
+        "pair": "USD/SEK",
+        "direction": 1
+      }
+    },
+    {
+      "time": "19:55",
+      "priority": "critical",
+      "title": "USD/JPY — Crowded Carry + Downside Hedging Skew",
+      "text": "USD/JPY prints at 162.93, trading above its rising SMA20/50/200 cluster at 161.74, 160.05, and 159.40. A 273bp OIS carry advantage from SOFR at 4.21% versus TONA at 1.48% sustains structural long carry, reinforced by a Fed 4.25% versus BoJ 1.5% policy spread. However, Saxo 25-delta risk reversals print at -1.68 alongside an elevated vol risk premium of +3.3 points with 1M ATM IV at 6.9% versus HV30 at 3.6%. This reflects aggressive options hedging against abrupt spot pullbacks above 160.00 where verbal intervention warnings have historically emerged. CFTC leveraged funds hold net short -49,496 contracts in JPY, highlighting heavy carry positioning susceptible to sharp unwinds. Trade bias: Long USD/JPY; positive carry dominates while spot holds above technical support. Catalyst: next BoJ meeting (mkt: 50% hike priced). Risk: actual MoF intervention or a volatility spike forcing rapid long-carry liquidation below 160.00.",
+      "evidence": [
+        "Fed 4.25% vs BoJ 1.5% — 275bp",
         "USD/JPY 25d RR: -1.68",
         "USD/JPY VRP: +3.3% (IV 6.9% vs HV30 3.6%)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
-        "verdict": "unconfirmed",
+        "verdict": "confirmed",
         "pair": "USD/JPY",
         "direction": 1,
         "supports": [
-          "technical regime points with the stated direction"
+          "technical regime points with the stated direction",
+          "price moved 1.0 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
@@ -29,31 +47,14 @@
       }
     },
     {
-      "time": "12:55",
+      "time": "19:52",
       "priority": "warning",
-      "title": "USD/SEK — G10 Bilateral Theme + Carry",
-      "text": "G10 1W strength metrics flag USD as the dominant leader (+0.543%, n=9 pairs) while SEK lags the complex (-0.448%, n=2 pairs), yielding an active bilateral spread of 0.991%. USD/SEK spot trades at 10.584, holding above its SMA20/50/200 cluster at 10.494/10.226/9.723 in an established technical uptrend. A 225bp nominal policy rate spread favors USD (Fed 4.25% vs Riksbank 2.00%), sustaining bilateral divergence despite strong SEK domestic macro surprise prints (ESI +17.1). Retail positioning shows an acute extreme with 98% of retail accounts short USD/SEK, adding contrarian short-covering fuel on upside extensions. Trade bias: Long USD/SEK, trend continuation supported by the 0.991% G10 spread and 225bp carry buffer. Catalyst: US Initial Jobless Claims at 13:30 UTC. Risk: bilateral G10 spread compresses below 0.80% or spot breaks below SMA20 support at 10.494.",
-      "evidence": [
-        "USD 1W avg: +0.543% (n=9)",
-        "SEK 1W avg: -0.448% (n=2)",
-        "G10 spread: 0.991%"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "unverified",
-        "pair": "USD/SEK",
-        "direction": 1
-      }
-    },
-    {
-      "time": "12:51",
-      "priority": "warning",
-      "title": "EUR/USD — Crowded Spec Shorts + Rate Divergence",
-      "text": "EUR/USD trades at 1.0588, maintaining a persistent downtrend entirely below its falling SMA20/50/200 cluster at 1.0729/1.0925/1.1378. Leveraged funds hold an extreme net short position of -127,038 contracts, sitting at the 2nd percentile of its 52-week range (z = -1.82) with four-week selling accelerating by -35,548 contracts. Macro fundamentals reinforce the downward trajectory via a 151bp OIS carry advantage for the dollar (SOFR 4.21% vs €STR 2.70%) and a widening real yield gap (+2.09% US vs +0.55% EUR). Soft euro-area economic surprise prints (ESI -5.4) validate the institutional trend even as retail sentiment sits 77% long in a counter-trend posture. Trade bias: Bearish EUR/USD, structural downtrend underpinned by 151bp dollar carry. Catalyst: next ECB meeting — hold priced. Risk: Leveraged funds covering extreme short exposure above SMA20 resistance at 1.0729.",
+      "title": "EUR/USD — Trend Extension + Positioning Decile Extreme",
+      "text": "EUR/USD trades at 1.0549, tracking entirely below its falling SMA20/50/200 moving-average structure at 1.0727, 1.0924, and 1.1378. CFTC leveraged funds net short stands at -127,038 contracts, placing speculative euro exposure in the 2nd percentile of its 52-week range with a z-score of -1.82. SOFR at 4.21% versus €STR at 2.70% establishes a +151bp OIS carry spread in favor of the dollar, reinforced by the Fed 4.25% versus ECB 2.75% policy differential. Deteriorating European sentiment and weaker relative ESI data at -5.4 sustain continuous downside pressure. The heavy net short positioning leaves spot vulnerable to covering rallies, yet trend structure remains firmly bearish. Trade bias: Bearish EUR/USD; monetary divergence and downtrend structure limit sustained rebound potential. Catalyst: next ECB meeting (mkt: 96.0% hold priced). Risk: a technical close back above the 20-day moving average at 1.0727 prompts speculative short-covering.",
       "evidence": [
         "EUR COT LF net: -127,038 (pctl 2, z -1.82)",
-        "EUR/USD OIS carry: SOFR 4.21% vs €STR 2.70% (+151bp USD)",
-        "EUR/USD: 1.0588"
+        "Fed 4.25% vs ECB 2.75% — 150bp",
+        "EUR/USD: 1.0549 (below SMA20 1.0727)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -63,7 +64,7 @@
         "supports": [
           "technical regime points with the stated direction",
           "fundamental votes point with it",
-          "price moved 2.0 ATR with it over five sessions"
+          "price moved 2.6 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
@@ -75,14 +76,14 @@
       }
     },
     {
-      "time": "12:44",
+      "time": "19:48",
       "priority": "warning",
-      "title": "NZD/USD — Macro Deterioration + Retail Divergence",
-      "text": "NZD/USD trades at 0.5340, tracking below its descending SMA20/50/200 cluster at 0.5374/0.5476/0.5723 following a fresh close below the prior 10-day low. Institutional selling reflects severe growth and macro momentum headwinds, evidenced by an ESI reading of -22.9 representing persistent data misses. In contrast, retail positioning has pushed to an extreme 90% net long, directly fading the macro downmove and creating classic capitulation overhang. The dollar maintains a 125bp nominal policy rate buffer (Fed 4.25% vs RBNZ 3.0%), keeping upside structurally capped. Trade bias: Bearish NZD/USD, macro deterioration compounded by retail long overhang. Catalyst: next RBNZ meeting — hold priced. Risk: Retail liquidation pauses and spot clears immediate SMA20 resistance at 0.5374.",
+      "title": "NZD/USD — Data Disappointment + Retail Sentiment Divergence",
+      "text": "NZD/USD trades at 0.5323, suppressed beneath its SMA20/50/200 cluster at 0.5373, 0.5475, and 0.5723. New Zealand ESI registers severe deterioration at -22.9, reflecting persistent domestic economic data misses. The Fed 4.25% versus RBNZ 3.0% spread provides a +125bp nominal carry advantage that supports the dollar. Retail sentiment data retail sentiment displays an extreme 90% long reading, directly diverging from institutional short positioning where leveraged funds sit net short -16,596 contracts. This institutional-versus-retail divergence highlights clear downside vulnerability as retail longs face liquidation pressure during broader risk-off sessions. Trade bias: Bearish NZD/USD; weak data momentum and retail long overhang favor continued weakness. Catalyst: next RBNZ meeting (mkt: 100% hold priced). Risk: an upside reclaim of the SMA20 at 0.5373 triggers retail short squeezes and invalidates the immediate breakdown.",
       "evidence": [
         "NZD ESI: -22.9",
-        "NZD/USD Retail: 90% long / 10% short",
-        "Fed 4.25% vs RBNZ 3.0% — +125bp USD"
+        "Retail sentiment: 90% long",
+        "Fed 4.25% vs RBNZ 3.0% — 125bp"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -92,7 +93,7 @@
         "supports": [
           "technical regime points with the stated direction",
           "fundamental votes point with it",
-          "price moved 1.2 ATR with it over five sessions"
+          "price moved 1.6 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
