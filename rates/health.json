@@ -1,76 +1,76 @@
 {
-  "runTimestamp": "2026-12-31T20:46:56.066659Z",
-  "runDate": "2026-12-31",
+  "runTimestamp": "2027-01-01T01:48:35.841987Z",
+  "runDate": "2027-01-01",
   "crossCheckOk": true,
   "currencies": {
     "USD": {
-      "status": "ok",
+      "status": "fallback",
       "rate": "4.25",
-      "source": "NYFed-EFFR",
-      "date": "2026-12-30",
+      "source": "NYFed-EFFR (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "EUR": {
-      "status": "ok",
+      "status": "fallback",
       "rate": "2.75",
-      "source": "ECB-SDMX",
-      "date": "2026-12-23",
+      "source": "ECB-SDMX (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "GBP": {
-      "status": "ok",
+      "status": "fallback",
       "rate": "4",
-      "source": "BoE-CSV",
-      "date": "2026-12-30",
+      "source": "BoE-CSV (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "JPY": {
-      "status": "cached",
+      "status": "fallback",
       "rate": "1.5",
-      "source": "cached-file",
-      "date": "2026-12-01",
+      "source": "cached-file (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "CAD": {
-      "status": "ok",
+      "status": "fallback",
       "rate": "2.75",
-      "source": "BoC-Valet",
-      "date": "2026-12-24",
+      "source": "BoC-Valet (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "AUD": {
-      "status": "ok",
+      "status": "fallback",
       "rate": "4.85",
-      "source": "RBA-HTML",
-      "date": "2026-12-09",
+      "source": "RBA-HTML (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "CHF": {
       "status": "ok",
       "rate": "0.00",
       "source": "SNB-scraping",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "issues": []
     },
     "NZD": {
-      "status": "cached",
+      "status": "fallback",
       "rate": "3.0",
-      "source": "cached-file",
-      "date": "2026-12-01",
+      "source": "cached-file (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "NOK": {
-      "status": "cached",
+      "status": "fallback",
       "rate": "4.5",
-      "source": "cached-file",
-      "date": "2026-12-01",
+      "source": "cached-file (merged history)",
+      "date": "2027-01-01",
       "issues": []
     },
     "SEK": {
       "status": "fallback",
       "rate": "2.00",
       "source": "global-rates.com",
-      "date": "2026-12-01",
+      "date": "2027-01-01",
       "issues": []
     }
   },
