@@ -1,47 +1,47 @@
 {
-  "runTimestamp": "2027-01-01T01:48:35.841987Z",
+  "runTimestamp": "2027-01-01T12:23:16.280984Z",
   "runDate": "2027-01-01",
   "crossCheckOk": true,
   "currencies": {
     "USD": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "4.25",
-      "source": "NYFed-EFFR (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
     "EUR": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "2.75",
-      "source": "ECB-SDMX (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
     "GBP": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "4",
-      "source": "BoE-CSV (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
     "JPY": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "1.5",
-      "source": "cached-file (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
     "CAD": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "2.75",
-      "source": "BoC-Valet (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
     "AUD": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "4.85",
-      "source": "RBA-HTML (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
@@ -53,16 +53,16 @@
       "issues": []
     },
     "NZD": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "3.0",
-      "source": "cached-file (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
     "NOK": {
-      "status": "fallback",
+      "status": "cached",
       "rate": "4.5",
-      "source": "cached-file (merged history)",
+      "source": "cached-file",
       "date": "2027-01-01",
       "issues": []
     },
@@ -76,6 +76,11 @@
   },
   "issues": [],
   "warnings": [
+    "USD: kept cached 2027-01-01 value over older NYFed-EFFR candidate (2026-12-30) \u2014 likely a laggy fallback source",
+    "EUR: kept cached 2027-01-01 value over older ECB-SDMX candidate (2026-12-23) \u2014 likely a laggy fallback source",
+    "GBP: kept cached 2027-01-01 value over older BoE-CSV candidate (2026-12-30) \u2014 likely a laggy fallback source",
+    "CAD: kept cached 2027-01-01 value over older BoC-Valet candidate (2026-12-24) \u2014 likely a laggy fallback source",
+    "AUD: kept cached 2027-01-01 value over older RBA-HTML candidate (2026-12-09) \u2014 likely a laggy fallback source",
     "JPY: kept history value 1.5% over undated global-rates.com candidate 1.25% \u2014 a rate change must come from a dated source",
     "NZD: kept history value 3.0% over undated global-rates.com candidate 2.75% \u2014 a rate change must come from a dated source"
   ],
