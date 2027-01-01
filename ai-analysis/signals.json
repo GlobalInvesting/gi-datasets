@@ -1,15 +1,17 @@
 {
-  "generated_at": "2027-01-01T07:22:04Z",
+  "generated_at": "2027-01-01T23:33:21Z",
   "signals": [
     {
-      "time": "07:15",
+      "time": "22:36",
       "priority": "critical",
-      "title": "USD/SEK — G10 Bilateral Theme + Yield Divergence",
-      "text": "The G10 Currency Strength Scorecard establishes USD as the session leader at +0.865% across 9 pairs against SEK as the primary laggard at -0.734% across 2 pairs, producing an actionable bilateral spread of 1.599%. This divergence reflects structural policy differentiation alongside surging US yields, with the Fed benchmark at 4.25% versus the Riksbank at 2.00%, creating an unhedged +225bp nominal policy rate advantage for the dollar. Macro momentum reinforces this gap as US 10-year yields hold elevated at 5.20%, while DXY trades at 107.45 in an established uptrend above its SMA20 of 105.91 and SMA50 of 104.14. USD/SEK trades at 10.66, confirmed above its SMA20/50/200 stack at 10.498, 10.228, and 9.723 following a wide-range expansion bar that confirms ongoing trend extension. Retail positioning registers an extreme 94% short posture on USD/SEK, indicating persistent contrarian retail fighting of the institutional trend. Trade bias: Bullish USD/SEK, supported by widening yield advantage and bilateral G10 momentum. Catalyst: Riksbank policy meeting 3 Feb — hold bias prevailing. Risk: Bilateral G10 performance spread compresses below 0.80%, signaling exhaustion in dollar outperformance.",
+      "title": "USD/SEK — G10 Bilateral Theme + Geopolitical Shock",
+      "text": "Geopolitical escalation via expected US strikes on Iran drives safe-haven dollar demand into Monday's open, compounding the 1.599% G10 bilateral divergence between leader USD and laggard SEK. Soaring crude prices (+5.61% to $80.6) and elevated US yields reinforce the 225bp nominal policy rate advantage over the Riksbank (Fed 4.25% vs Riksbank 2.00%). The Sydney/Tokyo open resolves initial pricing of Middle East conflict risk across G10 pairs. Trade bias: Bullish USD/SEK into the open. Catalyst: Sydney open response to Middle East strike escalation. Risk: Immediate geopolitical de-escalation or crude retreat below $78.00.",
       "evidence": [
         "USD 1W avg: +0.865% (n=9)",
         "SEK 1W avg: -0.734% (n=2)",
-        "G10 spread: 1.599%"
+        "G10 spread: 1.599%",
+        "WTI Crude +5.61% to $80.6",
+        "Trump expected to authorize more strikes on Iran"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -19,42 +21,15 @@
       }
     },
     {
-      "time": "07:11",
+      "time": "20:58",
       "priority": "critical",
-      "title": "USD/JPY — Carry Premium + Options Hedging Skew",
-      "text": "USD/JPY prints at 162.55, sustaining its position well above the prior 160.00 verbal threshold where intervention risk historically accelerates. The structural carry backdrop remains dominant, anchored by a +272bp OIS carry premium favoring the dollar (SOFR 4.20% vs TONA 1.48%), alongside the nominal CB policy spread of Fed 4.25% vs BoJ 1.50% at +275bp. Intraday options pricing reflects acute downside demand despite spot strength, with 1M 25-delta Risk Reversals printing an extreme -1.68 put skew (Saxo Bank, 1M tenor, indicative mid) while Vol Risk Premium widens to +3.2% as IV at 6.9% outpaces HV30 at 3.7%. CFTC positioning shows Leveraged Funds net short JPY at -49,496 contracts after a WoW reduction of -24,367 contracts, confirming that while carry flows sustain the advance, options markets are heavily pricing asymmetric downside tail risk. Technical structure shows spot holding above the rising SMA20 at 161.75 and SMA50 at 160.05, maintaining an uninterrupted bull structure. Trade bias: Long USD/JPY, carry-supported while spot holds above key moving averages. Catalyst: BoJ policy decision 22 Jan — hike bias actively priced. Risk: A confirmed close below the SMA20 at 161.75 triggers an unwinding of leveraged carry positions.",
-      "evidence": [
-        "Fed 4.25% vs BoJ 1.5% — 275bp",
-        "USD/JPY 25d RR: -1.68 (1M ATM)",
-        "VRP: +3.2% (IV 6.9% vs HV30 3.7%)"
-      ],
-      "_source": "engine-ai-primary",
-      "bias_check": {
-        "verdict": "confirmed",
-        "pair": "USD/JPY",
-        "direction": 1,
-        "supports": [
-          "technical regime points with the stated direction",
-          "price moved 1.2 ATR with it over five sessions"
-        ],
-        "conflicts": [],
-        "read": {
-          "bias": "Mixed",
-          "conviction": null,
-          "technical_alignment": "technical_neutral",
-          "asof": "2026-12-31"
-        }
-      }
-    },
-    {
-      "time": "07:07",
-      "priority": "warning",
-      "title": "EUR/USD — Crowded Short + Policy Divergence",
-      "text": "EUR/USD trades at 1.0552, anchored below its falling SMA20 at 1.0726 and SMA50 at 1.0924, sitting 3.11 ATR units extended beneath its short-term trendline. CFTC data confirms heavy institutional selling, with Leveraged Funds net short EUR at -127,038 contracts, placing speculative positioning at the 2nd percentile of its 52-week range (z = -1.82). The OIS benchmark spread between SOFR at 4.20% and €STR at 2.70% preserves a +150bp carry differential supporting USD, reinforced by a real policy rate differential of +2.09% for USD against +0.55% for EUR. While the BEER model marks spot as undervalued at z = -1.60σ against a 1.0765 model estimate, negative Eurozone Economic Surprise readings at -5.4 continue to validate spot softness. Trade bias: Bearish EUR/USD, driven by restrictive US real rates and negative macro surprise momentum. Catalyst: Fed rate decision 27 Jan — hike bias priced. Risk: A daily close above the SMA20 at 1.0726 triggers short covering from crowded institutional positioning.",
+      "title": "EUR/USD — Crowded COT Short + Crude Energy Shock",
+      "text": "EUR COT LF net short of -127.0k contracts (27.3% long, 2nd percentile) anchors severe structural downside as EUR/USD closed Friday at 1.0544. Escalating Middle East conflict lifting crude oil 5.61% worsens Europe's terms of trade while the Fed's 150bp OIS carry advantage (SOFR 4.20% vs ESTR 2.70%) punishes euro bulls. The ECB meeting on 4 Feb and the upcoming Fed meeting on 27 Jan determine policy divergence trajectory. Trade bias: Bearish EUR/USD with 1.0500 psychological support targeted. Catalyst: Tokyo open crude oil follow-through. Risk: Short squeeze triggered by sudden de-escalation driving spot above the 20-day SMA at 1.0712.",
       "evidence": [
         "EUR COT LF net: -127,038 (pctl 2, z -1.82)",
-        "Fed 4.25% vs ECB 2.75% — 150bp",
-        "EUR/USD: 1.0552 (SMA20: 1.0726)"
+        "EUR/USD Friday close: 1.0544",
+        "OIS carry: +150bp favoring USD",
+        "Crude +5.61% to $80.6"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
@@ -64,43 +39,62 @@
         "supports": [
           "technical regime points with the stated direction",
           "fundamental votes point with it",
-          "price moved 2.8 ATR with it over five sessions"
+          "price moved 2.9 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
           "bias": "Bearish",
           "conviction": "low",
           "technical_alignment": "aligned",
-          "asof": "2026-12-31"
+          "asof": "2027-01-01"
         }
       }
     },
     {
-      "time": "06:58",
+      "time": "20:21",
       "priority": "warning",
-      "title": "NZD/USD — Macro Decoupling + Retail Divergence",
-      "text": "NZD/USD trades at 0.5319, printing below its downward-sloping SMA20 at 0.5372 and SMA50 at 0.5475. A substantial policy wedge continues to weigh on the pair, with the Fed rate at 4.25% against the RBNZ at 3.0%, yielding a +125bp carry advantage that favors USD (OIS carry differential at +120bp favoring SOFR 4.20% over NZD OCR 3.00%). The fundamental picture is compounded by a severely negative New Zealand Economic Surprise Index at -22.9, illustrating persistent high-impact data misses relative to consensus. In contrast to this macro softness, retail positioning has expanded to an extreme 89% long bias, directly diverging from the institutional flow where Leveraged Funds maintain a net short exposure of -16,596 contracts. Cross-asset dynamics show a breakdown in traditional equity co-movement, as NZD/USD versus the NZX 50 correlation shifts to +0.135 against a historical norm of -0.021 (z = +2.17σ). Trade bias: Bearish NZD/USD, aligned with macro deterioration and retail exhaustion. Catalyst: RBNZ policy decision 10 Feb — hold bias prevailing. Risk: A technical recovery and daily close above the SMA20 at 0.5372 invalidates the immediate downtrend.",
+      "title": "USD/JPY — Squeeze Vulnerability + Yield Gap Divergence",
+      "text": "JPY COT LF net short expanded by -24.4k WoW to -49.5k contracts, leaving specs heavily exposed to sharp squeeze risk despite USD/JPY closing Friday at 162.55. A substantial 272bp OIS carry buffer (SOFR 4.20% vs TONA 1.48%) and a 289bp 2Y yield advantage continue to support the dollar uptrend, yet options 25-delta risk reversals exhibit strong put skew (-1.53) alongside elevated implied volatility (IV 6.9% vs HV30 3.7%, VRP +3.3%). The BoJ meeting on 22 Jan determines whether tightening pressure forces a disorderly positioning unwind. Trade bias: Neutral to cautiously bearish USD/JPY due to extreme intervention and squeeze sensitivity. Catalyst: BoJ meeting on 22 Jan. Risk: US 10Y yield extension beyond 5.25% overriding short-squeeze pressure.",
       "evidence": [
-        "NZD ESI: -22.9 (strong negative)",
-        "Fed 4.25% vs RBNZ 3.0% — 125bp",
-        "NZD/USD retail: 89% long (contrarian short)"
+        "JPY COT LF net: -49,496 (WoW -24,367)",
+        "USD/JPY Friday close: 162.55",
+        "USD/JPY 25d RR: -1.53 put skew",
+        "VRP: +3.3% (IV 6.9% vs HV30 3.7%)",
+        "OIS carry: +272bp favoring USD"
+      ],
+      "_source": "engine-ai-primary",
+      "bias_check": {
+        "verdict": "not_directional",
+        "pair": "USD/JPY"
+      }
+    },
+    {
+      "time": "02:06",
+      "priority": "info",
+      "title": "USD/CAD — Macro Divergence + Oil Drag Neutralization",
+      "text": "CAD COT LF net short sits at -62.8k contracts (30.4% long) as USD/CAD closed Friday at 1.4464 above all major daily moving averages. Robust crude oil gains (+5.61%) offer nominal support for the loonie, but the Fed's 133bp OIS carry advantage (SOFR 4.20% vs CORRA 2.87%) and widening 2Y yield spreads (-150bp vs US) keep the broader pair structure firmly bullish. The BoC meeting on 27 Jan serves as the catalyst testing policy divergence limits. Trade bias: Bullish USD/CAD on dips. Catalyst: BoC meeting on 27 Jan. Risk: WTI crude surge extending above $85.00/bbl.",
+      "evidence": [
+        "CAD COT LF net: -62,777",
+        "USD/CAD Friday close: 1.4464",
+        "OIS carry: +133bp favoring USD",
+        "WTI Crude: $80.6 (+5.61%)"
       ],
       "_source": "engine-ai-primary",
       "bias_check": {
         "verdict": "confirmed",
-        "pair": "NZD/USD",
-        "direction": -1,
+        "pair": "USD/CAD",
+        "direction": 1,
         "supports": [
           "technical regime points with the stated direction",
           "fundamental votes point with it",
-          "price moved 1.8 ATR with it over five sessions"
+          "price moved 1.9 ATR with it over five sessions"
         ],
         "conflicts": [],
         "read": {
-          "bias": "Bearish",
+          "bias": "Bullish",
           "conviction": "medium",
           "technical_alignment": "aligned",
-          "asof": "2026-12-31"
+          "asof": "2027-01-01"
         }
       }
     }
