@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T02:00:12Z",
+  "generatedAt": "2027-01-01T15:15:03Z",
   "scriptVersion": "1.9",
   "matchTolerance": 0.05,
   "dateWindowDays": 1,
-  "aliasCount": 76,
+  "aliasCount": 66,
   "aliases": [
     {
       "currency": "NZD",
@@ -405,82 +405,6 @@
       }
     },
     {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Retail Sales MoM",
-      "yahoo_title": "Retail Sales MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": -0.3,
-          "forecast_yahoo": null,
-          "actual_primary": 0.3,
-          "actual_yahoo": 0.3,
-          "previous_primary": 0.6,
-          "previous_yahoo": 0.7,
-          "actual_yahoo_raw": "0.3",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.7"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Retail Sales YoY",
-      "yahoo_title": "Retail Sales YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": 2.4,
-          "forecast_yahoo": null,
-          "actual_primary": 2.7,
-          "actual_yahoo": 2.7,
-          "previous_primary": 1.9,
-          "previous_yahoo": 2.3,
-          "actual_yahoo_raw": "2.7",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "2.3"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Retail Sales ex Fuel YoY",
-      "yahoo_title": "Retail Sales Ex-Fuel YY",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": 2.6,
-          "forecast_yahoo": null,
-          "actual_primary": 2.9,
-          "actual_yahoo": 2.9,
-          "previous_primary": 2.1,
-          "previous_yahoo": 2.5,
-          "actual_yahoo_raw": "2.9",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "2.5"
-        }
-      }
-    },
-    {
-      "currency": "GBP",
-      "primary_title": "United Kingdom Retail Sales ex Fuel MoM",
-      "yahoo_title": "Retail Sales Ex-Fuel MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": -0.5,
-          "forecast_yahoo": null,
-          "actual_primary": 0.1,
-          "actual_yahoo": 0.1,
-          "previous_primary": 0.9,
-          "previous_yahoo": 0.9,
-          "actual_yahoo_raw": "0.1",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.9"
-        }
-      }
-    },
-    {
       "currency": "NOK",
       "primary_title": "Norway NAV Unemployment Rate n.s.a.",
       "yahoo_title": "Reg'd Unemployment NSA*",
@@ -496,120 +420,6 @@
           "actual_yahoo_raw": "2",
           "forecast_yahoo_raw": "-",
           "previous_yahoo_raw": "2"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada Retail Sales m/m",
-      "yahoo_title": "Retail Sales MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": 0.0,
-          "forecast_yahoo": null,
-          "actual_primary": -1.0,
-          "actual_yahoo": -1.0,
-          "previous_primary": 0.8,
-          "previous_yahoo": 0.8,
-          "actual_yahoo_raw": "-1",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "0.8"
-        }
-      }
-    },
-    {
-      "currency": "CAD",
-      "primary_title": "Canada Core Retail Sales m/m",
-      "yahoo_title": "Retail Sales Ex-Autos MM",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": -0.1,
-          "forecast_yahoo": null,
-          "actual_primary": -0.4,
-          "actual_yahoo": -0.4,
-          "previous_primary": 1.0,
-          "previous_yahoo": 1.0,
-          "actual_yahoo_raw": "-0.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "1"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Michigan Consumer Sentiment",
-      "yahoo_title": "U Mich Sentiment Final*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": 55.7,
-          "forecast_yahoo": null,
-          "actual_primary": 56.4,
-          "actual_yahoo": 56.4,
-          "previous_primary": 55.7,
-          "previous_yahoo": 55.7,
-          "actual_yahoo_raw": "56.4",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "55.7"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Michigan Consumer Expectations",
-      "yahoo_title": "U Mich Expectations Final*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": 58.8,
-          "forecast_yahoo": null,
-          "actual_primary": 58.7,
-          "actual_yahoo": 58.7,
-          "previous_primary": 58.8,
-          "previous_yahoo": 58.8,
-          "actual_yahoo_raw": "58.7",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "58.8"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Michigan Current Conditions",
-      "yahoo_title": "U Mich Conditions Final*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": 50.8,
-          "forecast_yahoo": null,
-          "actual_primary": 52.9,
-          "actual_yahoo": 52.9,
-          "previous_primary": 50.8,
-          "previous_yahoo": 50.8,
-          "actual_yahoo_raw": "52.9",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "50.8"
-        }
-      }
-    },
-    {
-      "currency": "USD",
-      "primary_title": "United States Michigan 5-Year Inflation Expectations",
-      "yahoo_title": "U Mich 5-Yr Inf Final*",
-      "evidence": {
-        "yahoo": {
-          "dateISO": "2026-12-18",
-          "forecast_primary": 3.2,
-          "forecast_yahoo": null,
-          "actual_primary": 3.2,
-          "actual_yahoo": 3.2,
-          "previous_primary": 3.2,
-          "previous_yahoo": 3.2,
-          "actual_yahoo_raw": "3.2",
-          "forecast_yahoo_raw": "-",
-          "previous_yahoo_raw": "3.2"
         }
       }
     },
